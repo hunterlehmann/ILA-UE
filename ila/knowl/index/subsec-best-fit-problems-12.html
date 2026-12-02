@@ -50,18 +50,16 @@ x^2 + By^2 + Cxy + Dx + Ey + F = 0\text{.}
 <div class="para">This is an <em class="emphasis">implicit equation</em>: the ellipse is the set of all solutions of the equation, just like the unit circle is the set of solutions of <span class="process-math">\(x^2+y^2=1.\)</span>  To say that our data points lie on the ellipse means that the above equation is satisfied for the given values of <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{:}\)</span>
 </div>
 <div class="displaymath process-math">
-\begin{gather}
-\def\eqline#1#2{(#1)^2 + B(#2)^2 + C(#1)(#2) + D(#1) + E(#2) + F = 0}
-\edef\eqs{\eqline02;
-\eqline21;
-\eqline1{-1};
-\eqline{-1}{-2};
-\eqline{-3}1;
-\eqline{-1}{-1}
-}
-\spalignsysdelims..
-\expandafter\syseq\expandafter{\eqs\rlap.}\tag{6.5.4}
-\end{gather}
+\begin{align}
+\begin{alignedat}{6}
+(0)^2  &amp;{}+{}&amp; B(2)^2  &amp;{}+{}&amp; C(0)(2)   &amp;{}+{}&amp; D(0)  &amp;{}+{}&amp; E(2)  &amp;{}+{}&amp; F &amp;{}= 0\\
+(2)^2  &amp;{}+{}&amp; B(1)^2  &amp;{}+{}&amp; C(2)(1)   &amp;{}+{}&amp; D(2)  &amp;{}+{}&amp; E(1)  &amp;{}+{}&amp; F &amp;{}= 0\\
+(1)^2  &amp;{}+{}&amp; B(-1)^2 &amp;{}+{}&amp; C(1)(-1)  &amp;{}+{}&amp; D(1)  &amp;{}+{}&amp; E(-1) &amp;{}+{}&amp; F &amp;{}= 0\\
+(-1)^2 &amp;{}+{}&amp; B(-2)^2 &amp;{}+{}&amp; C(-1)(-2) &amp;{}+{}&amp; D(-1) &amp;{}+{}&amp; E(-2) &amp;{}+{}&amp; F &amp;{}= 0\\
+(-3)^2 &amp;{}+{}&amp; B(1)^2  &amp;{}+{}&amp; C(-3)(1)  &amp;{}+{}&amp; D(-3) &amp;{}+{}&amp; E(1)  &amp;{}+{}&amp; F &amp;{}= 0\\
+(-1)^2 &amp;{}+{}&amp; B(-1)^2 &amp;{}+{}&amp; C(-1)(-1) &amp;{}+{}&amp; D(-1) &amp;{}+{}&amp; E(-1) &amp;{}+{}&amp; F &amp;{}= 0.
+\end{alignedat}\tag{6.5.4}
+\end{align}
 </div>
 <div class="para">To put this in matrix form, we move the constant terms to the right-hand side of the equals sign; then we can write this as <span class="process-math">\(Ax=b\)</span> for</div>
 <div class="displaymath process-math">
@@ -162,23 +160,21 @@ x^2 + \frac{405}{266} y^2 -\frac{89}{133} xy + \frac{201}{133}x
 </div></details>
 </div>
 <div class="para logical">
-<div class="para">Now we consider the question of what quantity is minimized by this ellipse.  The least-squares solution <span class="process-math">\(\hat x\)</span> minimizes the sum of the squares of the entries of the vector <span class="process-math">\(b-A\hat x\text{,}\)</span> or equivalently, of <span class="process-math">\(A\hat x-b\text{.}\)</span>  The vector <span class="process-math">\(-b\)</span> contains the constant terms of the left-hand sides of <a href="sec-least-squares.html#leastsquares-ellipse-eq" class="internal" title="Display Mathematics [STRUCT].[NUM]">Display Mathematics [NUM]</a>, and</div>
+<div class="para">Now we consider the question of what quantity is minimized by this ellipse.  The least-squares solution <span class="process-math">\(\hat x\)</span> minimizes the sum of the squares of the entries of the vector <span class="process-math">\(b-A\hat x\text{,}\)</span> or equivalently, of <span class="process-math">\(A\hat x-b\text{.}\)</span>  The vector <span class="process-math">\(-b\)</span> contains the constant terms of the left-hand sides of <a href="sec-least-squares.html#subsec-best-fit-problems-12-5-1-6" class="xref" data-knowl="./knowl/xref/leastsquares-ellipse-eq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.5.4">(6.5.4)</a>, and</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/leastsquares-ellipse-eq.html ./knowl/xref/leastsquares-ellipse-eq.html">
-\begin{gather*}
-\def\eqline#1#2{\frac{405}{266}(#2)^2 - \frac{89}{133}(#1)(#2) + \frac{201}{133}(#1) - \frac{123}{266}(#2) - \frac{687}{133}}
-\edef\eqs{\eqline02;
-\eqline21;
-\eqline1{-1};
-\eqline{-1}{-2};
-\eqline{-3}1;
-\eqline{-1}{-1}
-}
-\spalignsysdelims()
+\begin{align*}
 A\hat x =
-\expandafter\syseq\expandafter{\eqs}
-\end{gather*}
+\left(\begin{alignedat}{5}
+\tfrac{405}{266}(2)^2  &amp;{}-{}&amp; \tfrac{89}{133}(0)(2)   &amp;{}+{}&amp; \tfrac{201}{133}(0)  &amp;{}-{}&amp; \tfrac{123}{266}(2)  &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+\tfrac{405}{266}(1)^2  &amp;{}-{}&amp; \tfrac{89}{133}(2)(1)   &amp;{}+{}&amp; \tfrac{201}{133}(2)  &amp;{}-{}&amp; \tfrac{123}{266}(1)  &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+\tfrac{405}{266}(-1)^2 &amp;{}-{}&amp; \tfrac{89}{133}(1)(-1)  &amp;{}+{}&amp; \tfrac{201}{133}(1)  &amp;{}-{}&amp; \tfrac{123}{266}(-1) &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+\tfrac{405}{266}(-2)^2 &amp;{}-{}&amp; \tfrac{89}{133}(-1)(-2) &amp;{}+{}&amp; \tfrac{201}{133}(-1) &amp;{}-{}&amp; \tfrac{123}{266}(-2) &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+\tfrac{405}{266}(1)^2  &amp;{}-{}&amp; \tfrac{89}{133}(-3)(1)  &amp;{}+{}&amp; \tfrac{201}{133}(-3) &amp;{}-{}&amp; \tfrac{123}{266}(1)  &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+\tfrac{405}{266}(-1)^2 &amp;{}-{}&amp; \tfrac{89}{133}(-1)(-1) &amp;{}+{}&amp; \tfrac{201}{133}(-1) &amp;{}-{}&amp; \tfrac{123}{266}(-1) &amp;{}-{}&amp; \tfrac{687}{133} &amp;
+\end{alignedat}\right)
+\end{align*}
 </div>
-<div class="para">contains the rest of the terms on the left-hand side of <a href="sec-least-squares.html#leastsquares-ellipse-eq" class="internal" title="Display Mathematics [STRUCT].[NUM]">Display Mathematics [NUM]</a>.  Therefore, the entries of <span class="process-math">\(A\hat x-b\)</span> are the quantities obtained by evaluating the function</div>
+<div class="para">contains the rest of the terms on the left-hand side of <a href="sec-least-squares.html#subsec-best-fit-problems-12-5-1-6" class="xref" data-knowl="./knowl/xref/leastsquares-ellipse-eq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.5.4">(6.5.4)</a>.  Therefore, the entries of <span class="process-math">\(A\hat x-b\)</span> are the quantities obtained by evaluating the function</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/leastsquares-ellipse-eq.html ./knowl/xref/leastsquares-ellipse-eq.html">
 \begin{gather*}
 f(x,y) = x^2 + \frac{405}{266} y^2 -\frac{89}{133} xy + \frac{201}{133}x

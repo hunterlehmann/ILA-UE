@@ -50,13 +50,12 @@ y = Bx^2 + Cx + D\text{.}
 <div class="para">If the four points were to lie on this parabola, then the following equations would be satisfied:</div>
 <div class="displaymath process-math">
 \begin{align}
-\spalignsysdelims..
 \left\{\begin{alignedat}{2}
 \dfrac12 \amp {}={} \amp B(-1)^2 + C(-1) + D \amp {} \\
 -1 \amp {}={} \amp B(1)^2 + C(1) + D \amp {} \\
 -\dfrac12 \amp {}={} \amp B(2)^2 + C(2) + D \amp {} \\
 2 \amp {}={} \amp B(3)^2 + C(3) + D \amp .
-\end{alignedat}\right\text{.}\tag{6.5.2}
+\end{alignedat}\right.\text{.}\tag{6.5.2}
 \end{align}
 </div>
 <div class="para">We treat this as a system of equations in the unknowns <span class="process-math">\(B,C,D\text{.}\)</span>  In matrix form, we can write this as <span class="process-math">\(Ax=b\)</span> for</div>
@@ -105,13 +104,13 @@ A^Tb = \begin{pmatrix}
 35 \amp 15 \amp 5 \amp 7/2 \\
 15 \amp 5 \amp 4 \amp 1
 \end{array}\right)
-\rref
+\amp\rref
 \left(\begin{array}{rrr|r}
 1 \amp 0 \amp 0 \amp 53/88 \\
 0 \amp 1 \amp 0 \amp -379/440 \\
 0 \amp 0 \amp 1 \amp -41/44
-\end{array}\right)
-\implies
+\end{array}\right)\\
+\amp\implies
 \hat x = \begin{pmatrix}
 53/88 \\
 -379/440 \\
@@ -139,7 +138,7 @@ y = \frac{53}{88}x^2 - \frac{379}{440}x - \frac{41}{44}\text{.}
 </div></details>
 </div>
 <div class="para logical">
-<div class="para">Now we consider what exactly the parabola <span class="process-math">\(y = f(x)\)</span> is minimizing.  The least-squares solution <span class="process-math">\(\hat x\)</span> minimizes the sum of the squares of the entries of the vector <span class="process-math">\(b-A\hat x\text{.}\)</span>  The vector <span class="process-math">\(b\)</span> is the left-hand side of <a href="sec-least-squares.html#leastsquares-parabola-eq" class="internal" title="Display Mathematics [STRUCT].[NUM]">Display Mathematics [NUM]</a>, and</div>
+<div class="para">Now we consider what exactly the parabola <span class="process-math">\(y = f(x)\)</span> is minimizing.  The least-squares solution <span class="process-math">\(\hat x\)</span> minimizes the sum of the squares of the entries of the vector <span class="process-math">\(b-A\hat x\text{.}\)</span>  The vector <span class="process-math">\(b\)</span> is the left-hand side of <a href="sec-least-squares.html#subsec-best-fit-problems-6-4-1-2" class="xref" data-knowl="./knowl/xref/leastsquares-parabola-eq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.5.2">(6.5.2)</a>, and</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/leastsquares-parabola-eq.html">
 \begin{gather*}
 A\hat x
