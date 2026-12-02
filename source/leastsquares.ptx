@@ -835,8 +835,8 @@ u_m)
 <mrow>y = Mx + B</mrow>
 </md>.
         If our three data points were to lie on this line, then the following equations would be satisfied:
-        <md xml:id="leastsquares-line-eq" number="yes">
-<mrow>\begin{split}
+        <md >
+<mrow xml:id="leastsquares-line-eq" number="yes">\begin{split}
           6 \amp= M\cdot 0 + B \\
           0 \amp= M\cdot 1 + B \\
           0 \amp= M\cdot 2 + B.
@@ -931,18 +931,7 @@ f(2)
   \draw[thick, seq-red] (-2/3,7) --
     node[sloped,above=1pt] {$y=-3x+5$} (7/3,-2);
   \node[text=seq-blue] at (1,-3.2)
-    {$b - A\hat x = \begin{pmatrix}
-6 \\
-0 \\
-0
-\end{pmatrix} - A\begin{pmatrix}
--3 \\
-5
-\end{pmatrix} = \begin{pmatrix}
--1 \\
-2 \\
--1
-\end{pmatrix}$};
+    {$b - A\hat x = \begin{pmatrix}6 \\0 \\0\end{pmatrix} - A\begin{pmatrix}-3 \\5\end{pmatrix} = \begin{pmatrix}-1 \\2 \\-1\end{pmatrix}$};
 \end{tikzpicture}
         </latex-image>
 </image>
@@ -1020,14 +1009,14 @@ f(2)
 <mrow>y = Bx^2 + Cx + D</mrow>
 </md>.
           If the four points were to lie on this parabola, then the following equations would be satisfied:
-          <md xml:id="leastsquares-parabola-eq" number="yes">
-<mrow>\spalignsysdelims..
+          <md >
+<mrow xml:id="leastsquares-parabola-eq" number="yes">
             \left\{\begin{alignedat}{2}
 \dfrac12 \amp {}={} \amp B(-1)^2 + C(-1) + D \amp {} \\
 -1 \amp {}={} \amp B(1)^2 + C(1) + D \amp {} \\
 -\dfrac12 \amp {}={} \amp B(2)^2 + C(2) + D \amp {} \\
 2 \amp {}={} \amp B(3)^2 + C(3) + D \amp .
-\end{alignedat}\right</mrow>
+\end{alignedat}\right.</mrow>
 </md>.
           We treat this as a system of equations in the unknowns <m>B,C,D</m>.  In matrix form, we can write this as <m>Ax=b</m> for
           <md>
@@ -1070,13 +1059,15 @@ D
 35 \amp 15 \amp 5 \amp 7/2 \\
 15 \amp 5 \amp 4 \amp 1
 \end{array}\right)
-            \rref
+            \amp\rref
             \left(\begin{array}{rrr|r}
 1 \amp 0 \amp 0 \amp 53/88 \\
 0 \amp 1 \amp 0 \amp -379/440 \\
 0 \amp 0 \amp 1 \amp -41/44
 \end{array}\right)
-            \implies
+</mrow>
+<mrow>
+            \amp\implies
             \hat x = \begin{pmatrix}
 53/88 \\
 -379/440 \\
@@ -1250,12 +1241,12 @@ f(3)
 </md>.
           We want to solve the following system of equations in the unknowns <m>B,C,D</m>:
           <md xml:id="leastsquares-linear-eq" number="yes">
-<mrow>\spalignsysdelims..\left\{\begin{alignedat}{5}
+<mrow>\left\{\begin{alignedat}{5}
 B(1) \amp {}+{} \amp C(0) \amp {}+{} \amp D \amp {} \amp {} \amp {}={} \amp 0 \amp {} \\
 B(0) \amp {}+{} \amp C(1) \amp {}+{} \amp D \amp {} \amp {} \amp {}={} \amp 1 \amp {} \\
 B( \amp {}-{} \amp 1) \amp {}+{} \amp C(0) \amp {}+{} \amp D \amp {}={} \amp 3 \amp {} \\
 B(0) \amp {}+{} \amp C( \amp {}-{} \amp 1) \amp {}+{} \amp D \amp {}={} \amp 4 \amp .
-\end{alignedat}\right</mrow>
+\end{alignedat}\right.</mrow>
 </md>.
           In matrix form, we can write this as <m>Ax=b</m> for
           <md>
@@ -1294,9 +1285,6 @@ D
 <mrow>f(x,y) = -\frac 32x - \frac32y + 2</mrow>
 </md>.
           Here is a picture of the graph of <m>f(x,y)</m>:
-          <latex-code mode="bare">
-            \usetikzlibrary{math}
-          </latex-code>
           </p>
 <p component="1553">
           The general equation for a linear function in two variables is
@@ -1304,13 +1292,13 @@ D
 <mrow>f(x,y) = Bx + Cy + D</mrow>
 </md>.
           We want to solve the following system of equations in the unknowns <m>B,C,D</m>:
-          <md xml:id="leastsquares-linear-eq" number="yes">
-<mrow>\spalignsysdelims..\left\{\begin{alignedat}{5}
+          <md >
+<mrow xml:id="leastsquares-linear-eq" number="yes">\left\{\begin{alignedat}{5}
 B(1) \amp {}+{} \amp C(0) \amp {}+{} \amp D \amp {} \amp {} \amp {}={} \amp 0 \amp {} \\
 B(0) \amp {}+{} \amp C(1) \amp {}+{} \amp D \amp {} \amp {} \amp {}={} \amp 1 \amp {} \\
 B( \amp {}-{} \amp 1) \amp {}+{} \amp C(0) \amp {}+{} \amp D \amp {}={} \amp 3 \amp {} \\
 B(0) \amp {}+{} \amp C( \amp {}-{} \amp 1) \amp {}+{} \amp D \amp {}={} \amp 4 \amp .
-\end{alignedat}\right</mrow>
+\end{alignedat}\right.</mrow>
 </md>.
           In matrix form, we can write this as <m>Ax=b</m> for
           <md>
@@ -1372,9 +1360,6 @@ D
 <mrow>f(x,y) = -\frac 32x - \frac32y + 2</mrow>
 </md>.
           Here is a picture of the graph of <m>f(x,y)</m>:
-          <latex-code mode="bare">
-            \usetikzlibrary{math}
-          </latex-code>
           </p>
 <image width="60%">
 <shortdescription>
@@ -1507,7 +1492,8 @@ D
         <p>
           What is the best-fit function of the form
           <md>
-<mrow>y=B+C\cos(x)+D\sin(x)+E\cos(2x)+F\sin(2x)+G\cos(3x)+H\sin(3x)</mrow>
+<mrow>y=B+\amp C\cos(x)+D\sin(x)+E\cos(2x)</mrow>
+<mrow>+\amp F\sin(2x)+G\cos(3x)+H\sin(3x)</mrow>
 </md>
           passing through the points
           <md>
@@ -1530,7 +1516,8 @@ D
             \begin{pmatrix}
 0 \\
 1
-\end{pmatrix},\;
+\end{pmatrix},</mrow>
+<mrow>
             \begin{pmatrix}
 1 \\
 -1
@@ -1546,10 +1533,20 @@ D
             \begin{pmatrix}
 4 \\
 -1
-\end{pmatrix}?</mrow>
-</md>
-          <latex-code>
-\def\labeledpt(#1)#2{\point["{$(#1)$}" #2] at (#1)}
+\end{pmatrix}</mrow>
+</md>?
+</p>
+<image xml:id="img-bestfit-trig-points" width="90%">
+  <shortdescription>
+    <!-- TODO: alt text -->
+  </shortdescription>
+  <description>
+    <p>
+      <!-- TODO description -->
+    </p>
+  </description>
+  <latex-image>
+    \def\labeledpt(#1)#2{\point["{$(#1)$}" #2] at (#1)}
 \begin{tikzpicture}[scale=1.35, thin border nodes, whitebg nodes]
   \draw[grid lines] (-5,-2) grid (5,2);
   \draw[->] (-5,0) -- (5,0);
@@ -1566,46 +1563,43 @@ D
   \labeledpt(4,-1){above};
 
 \end{tikzpicture}
-          </latex-code>
-        </p>
+  </latex-image>
+</image>
       </statement>
       <solution>
         <p>
           We want to solve the system of equations
-          <latex-code>
-            \small\[
-            \spalignsysdelims..
-            \left\{\begin{alignedat}{2}
--1 \amp {}={} \amp B + C\cos(-4) + D\sin(-4) + E\cos(-8) + F\sin(-8) + G\cos(-12) + H\sin(-12) \amp {} \\
-0 \amp {}={} \amp B + C\cos(-3) + D\sin(-3) + E\cos(-6) + F\sin(-6) + G\cos(-9) + H\sin(-9) \amp {} \\
--1.5 \amp {}={} \amp B + C\cos(-2) + D\sin(-2) + E\cos(-4) + F\sin(-4) + G\cos(-6) + H\sin(-6) \amp {} \\
-0.5 \amp {}={} \amp B + C\cos(-1) + D\sin(-1) + E\cos(-2) + F\sin(-2) + G\cos(-3) + H\sin(-3) \amp {} \\
-1 \amp {}={} \amp B + C\cos(0) + D\sin(0) + E\cos(0) + F\sin(0) + G\cos(0) + H\sin(0) \amp {} \\
--1 \amp {}={} \amp B + C\cos(1) + D\sin(1) + E\cos(2) + F\sin(2) + G\cos(3) + H\sin(3) \amp {} \\
--0.5 \amp {}={} \amp B + C\cos(2) + D\sin(2) + E\cos(4) + F\sin(4) + G\cos(6) + H\sin(6) \amp {} \\
-2 \amp {}={} \amp B + C\cos(3) + D\sin(3) + E\cos(6) + F\sin(6) + G\cos(9) + H\sin(9) \amp {} \\
--1 \amp {}={} \amp B + C\cos(4) + D\sin(4) + E\cos(8) + F\sin(8) + G\cos(12) + H\sin(12) \amp .
-\end{alignedat}\right.\]
-          </latex-code>
+          <md>
+            <mrow>\footnotesize
+            \begin{array}{r@{}c@{}l@{}c@{}l@{}c@{}l@{}c@{}l@{}c@{}l@{}c@{}l@{}c@{}l}
+             -1 \amp {}={} \amp B \amp {}+{} \amp C\cos(-4) \amp {}+{} \amp D\sin(-4) \amp {}+{} \amp E\cos(-8) \amp {}+{} \amp F\sin(-8) \amp {}+{} \amp G\cos(-12) \amp {}+{} \amp H\sin(-12) \\
+
+             0 \amp {}={} \amp B \amp {}+{} \amp C\cos(-3) \amp {}+{} \amp D\sin(-3) \amp {}+{} \amp E\cos(-6) \amp {}+{} \amp F\sin(-6) \amp {}+{} \amp G\cos(-9) \amp {}+{} \amp H\sin(-9) \\
+
+            -1.5 \amp {}={} \amp B \amp {}+{} \amp C\cos(-2) \amp {}+{} \amp D\sin(-2) \amp {}+{} \amp E\cos(-4) \amp {}+{} \amp F\sin(-4) \amp {}+{} \amp G\cos(-6) \amp {}+{} \amp H\sin(-6) \\
+
+            0.5 \amp {}={} \amp B \amp {}+{} \amp C\cos(-1) \amp {}+{} \amp D\sin(-1) \amp {}+{} \amp E\cos(-2) \amp {}+{} \amp F\sin(-2) \amp {}+{} \amp G\cos(-3) \amp {}+{} \amp H\sin(-3) \\
+
+            1 \amp {}={} \amp B \amp {}+{} \amp C\cos(0) \amp {}+{} \amp D\sin(0) \amp {}+{} \amp E\cos(0) \amp {}+{} \amp F\sin(0) \amp {}+{} \amp G\cos(0) \amp {}+{} \amp H\sin(0) \\
+
+            -1 \amp {}={} \amp B \amp {}+{} \amp C\cos(1) \amp {}+{} \amp D\sin(1) \amp {}+{} \amp E\cos(2) \amp {}+{} \amp F\sin(2) \amp {}+{} \amp G\cos(3) \amp {}+{} \amp H\sin(3) \\
+
+            -0.5 \amp {}={} \amp B \amp {}+{} \amp C\cos(2) \amp {}+{} \amp D\sin(2) \amp {}+{} \amp E\cos(4) \amp {}+{} \amp F\sin(4) \amp {}+{} \amp G\cos(6) \amp {}+{} \amp H\sin(6) \\
+
+            2 \amp {}={} \amp B \amp {}+{} \amp C\cos(3) \amp {}+{} \amp D\sin(3) \amp {}+{} \amp E\cos(6) \amp {}+{} \amp F\sin(6) \amp {}+{} \amp G\cos(9) \amp {}+{} \amp H\sin(9) \\ 
+
+            -1 \amp {}={} \amp B \amp {}+{} \amp C\cos(4) \amp {}+{} \amp D\sin(4) \amp {}+{} \amp E\cos(8) \amp {}+{} \amp F\sin(8) \amp {}+{} \amp G\cos(12) \amp {}+{} \amp H\sin(12). 
+            
+            \end{array}</mrow>
+            </md>
           All of the terms in these equations are <em>numbers</em>, except for the unknowns <m>B,C,D,E,F,G,H</m>:
-          <latex-code>
-            \small\[
-            \spalignsysdelims..
-            \left\{\begin{alignedat}{2}
--1 \amp {}={} \amp B - 0.6536C + 0.7568D - 0.1455E - 0.9894F + 0.8439G + 0.5366H \amp {} \\
-0 \amp {}={} \amp B - 0.9900C - 0.1411D + 0.9602E + 0.2794F - 0.9111G - 0.4121H \amp {} \\
--1.5 \amp {}={} \amp B - 0.4161C - 0.9093D - 0.6536E + 0.7568F + 0.9602G + 0.2794H \amp {} \\
-0.5 \amp {}={} \amp B + 0.5403C - 0.8415D - 0.4161E - 0.9093F - 0.9900G - 0.1411H \amp {} \\
-1 \amp {}={} \amp B + C \. + E \. + G \amp {} \\
--1 \amp {}={} \amp B + 0.5403C + 0.8415D - 0.4161E + 0.9093F - 0.9900G + 0.1411H \amp {} \\
--0.5 \amp {}={} \amp B - 0.4161C + 0.9093D - 0.6536E - 0.7568F + 0.9602G - 0.2794H \amp {} \\
-2 \amp {}={} \amp B - 0.9900C + 0.1411D + 0.9602E - 0.2794F - 0.9111G + 0.4121H \amp {} \\
--1 \amp {}={} \amp B - 0.6536C - 0.7568D - 0.1455E + 0.9894F + 0.8439G - 0.5366H \amp .
-\end{alignedat}\right.\]
-          </latex-code>
+          <md>
+            \footnotesize
+            \begin{array}{r@{}c@{}r@{}c@{}r@{}c@{}r@{}c@{}r@{}c@{}r@{}c@{}r@{}c@{}r@{}c@{}r} -1 \amp {}={} \amp B \amp {}-{} \amp 0.6536C \amp {}+{} \amp 0.7568D \amp {}-{} \amp 0.1455E \amp {}-{} \amp 0.9894F \amp {}+{} \amp 0.8439G \amp {}+{} \amp 0.5366H \\ 0 \amp {}={} \amp B \amp {}-{} \amp 0.9900C \amp {}-{} \amp 0.1411D \amp {}+{} \amp 0.9602E \amp {}+{} \amp 0.2794F \amp {}-{} \amp 0.9111G \amp {}-{} \amp 0.4121H \\ -1.5 \amp {}={} \amp B \amp {}-{} \amp 0.4161C \amp {}-{} \amp 0.9093D \amp {}-{} \amp 0.6536E \amp {}+{} \amp 0.7568F \amp {}+{} \amp 0.9602G \amp {}+{} \amp 0.2794H \\ 0.5 \amp {}={} \amp B \amp {}+{} \amp 0.5403C \amp {}-{} \amp 0.8415D \amp {}-{} \amp 0.4161E \amp {}-{} \amp 0.9093F \amp {}-{} \amp 0.9900G \amp {}-{} \amp 0.1411H \\ 1 \amp {}={} \amp B \amp {}+{} \amp C \amp \amp \amp {}+{} \amp E \amp \amp \amp {}+{} \amp G \amp \amp \\ -1 \amp {}={} \amp B \amp {}+{} \amp 0.5403C \amp {}+{} \amp 0.8415D \amp {}-{} \amp 0.4161E \amp {}+{} \amp 0.9093F \amp {}-{} \amp 0.9900G \amp {}+{} \amp 0.1411H \\ -0.5 \amp {}={} \amp B \amp {}-{} \amp 0.4161C \amp {}+{} \amp 0.9093D \amp {}-{} \amp 0.6536E \amp {}-{} \amp 0.7568F \amp {}+{} \amp 0.9602G \amp {}-{} \amp 0.2794H \\ 2 \amp {}={} \amp B \amp {}-{} \amp 0.9900C \amp {}+{} \amp 0.1411D \amp {}+{} \amp 0.9602E \amp {}-{} \amp 0.2794F \amp {}-{} \amp 0.9111G \amp {}+{} \amp 0.4121H \\ -1 \amp {}={} \amp B \amp {}-{} \amp 0.6536C \amp {}-{} \amp 0.7568D \amp {}-{} \amp 0.1455E \amp {}+{} \amp 0.9894F \amp {}+{} \amp 0.8439G \amp {}-{} \amp 0.5366H\rlap{.} \end{array}
+          </md>
           Hence we want to solve the least-squares problem
-          <latex-code>
-            \small\[
+          <md>
+            \footnotesize
             \begin{pmatrix}
 1 \amp -0.6536 \amp 0.7568 \amp -0.1455 \amp -0.9894 \amp 0.8439 \amp 0.5366 \\
 1 \amp -0.9900 \amp -0.1411 \amp 0.9602 \amp 0.2794 \amp -0.9111 \amp -0.4121 \\
@@ -1636,12 +1630,11 @@ H
 -0.5 \\
 2 \\
 -1
-\end{pmatrix}.
-            \]
-          </latex-code>
+\end{pmatrix}
+          </md>.
           We find the least-squares solution with the aid of a computer:
-          <latex-code>
-            \small\[
+          <md>
+            \footnotesize
             \hat x \approx \begin{pmatrix}
 -0.1435 \\
 0.2611 \\
@@ -1650,17 +1643,26 @@ H
 -0.5997 \\
 -0.2767 \\
 0.1076
-\end{pmatrix}.
-            \]
-          </latex-code>
+\end{pmatrix}
+          </md>.
           Therefore, the best-fit function is
           <md>
 <mrow>y \amp\approx
             -0.1435 + 0.2611\cos(x) -0.2337\sin(x)  + 1.116\cos(2x) -0.5997\sin(2x)</mrow>
 <mrow>\amp\qquad\qquad -0.2767\cos(3x) +  0.1076\sin(3x)</mrow>
 </md>.
-          <latex-code>
-\def\labeledpt(#1)#2{\point["{$(#1)$}" #2] at (#1)}
+</p>
+<image xml:id="img-bestfit-trig-solution" width="90%">
+  <shortdescription>
+    <!-- TODO: alt text -->
+  </shortdescription>
+  <description>
+    <p>
+      <!-- TODO description -->
+    </p>
+  </description>
+  <latex-image>
+    \def\labeledpt(#1)#2{\point["{$(#1)$}" #2] at (#1)}
 \begin{tikzpicture}[scale=1.35, thin border nodes, whitebg nodes]
   \draw[grid lines] (-5,-2) grid (5,2);
   \draw[->] (-5,0) -- (5,0);
@@ -1685,7 +1687,8 @@ H
     {$y\approx -0.14 + 0.26\cos(x) - 0.23\sin(x) + 1.11\cos(2x)
       - 0.60\sin(2x) - 0.28\cos(3x) + 0.11\sin(3x)$};
 \end{tikzpicture}
-          </latex-code>
+  </latex-image>
+</image><p>
           As in the previous examples, the best-fit function minimizes the sum of the squares of the vertical distances from the graph of <m>y = f(x)</m> to the data points.
         </p>
         <figure>
@@ -1765,17 +1768,17 @@ H
 <mrow>x^2 + By^2 + Cxy + Dx + Ey + F = 0</mrow>
 </md>.
           This is an <em>implicit equation</em>: the ellipse is the set of all solutions of the equation, just like the unit circle is the set of solutions of <m>x^2+y^2=1.</m>  To say that our data points lie on the ellipse means that the above equation is satisfied for the given values of <m>x</m> and <m>y</m>:
-          <md xml:id="leastsquares-ellipse-eq" number="yes">
-<mrow>\def\eqline#1#2{(#1)^2 + B(#2)^2 + C(#1)(#2) + D(#1) + E(#2) + F = 0}
-\edef\eqs{\eqline02;
-  \eqline21;
-  \eqline1{-1};
-  \eqline{-1}{-2};
-  \eqline{-3}1;
-  \eqline{-1}{-1}
-}
-\spalignsysdelims..
-\expandafter\syseq\expandafter{\eqs\rlap.}</mrow>
+          <md>
+  <mrow xml:id="leastsquares-ellipse-eq" number="yes">
+    \begin{alignedat}{6}
+    (0)^2  &amp;{}+{}&amp; B(2)^2  &amp;{}+{}&amp; C(0)(2)   &amp;{}+{}&amp; D(0)  &amp;{}+{}&amp; E(2)  &amp;{}+{}&amp; F &amp;{}= 0\\
+    (2)^2  &amp;{}+{}&amp; B(1)^2  &amp;{}+{}&amp; C(2)(1)   &amp;{}+{}&amp; D(2)  &amp;{}+{}&amp; E(1)  &amp;{}+{}&amp; F &amp;{}= 0\\
+    (1)^2  &amp;{}+{}&amp; B(-1)^2 &amp;{}+{}&amp; C(1)(-1)  &amp;{}+{}&amp; D(1)  &amp;{}+{}&amp; E(-1) &amp;{}+{}&amp; F &amp;{}= 0\\
+    (-1)^2 &amp;{}+{}&amp; B(-2)^2 &amp;{}+{}&amp; C(-1)(-2) &amp;{}+{}&amp; D(-1) &amp;{}+{}&amp; E(-2) &amp;{}+{}&amp; F &amp;{}= 0\\
+    (-3)^2 &amp;{}+{}&amp; B(1)^2  &amp;{}+{}&amp; C(-3)(1)  &amp;{}+{}&amp; D(-3) &amp;{}+{}&amp; E(1)  &amp;{}+{}&amp; F &amp;{}= 0\\
+    (-1)^2 &amp;{}+{}&amp; B(-1)^2 &amp;{}+{}&amp; C(-1)(-1) &amp;{}+{}&amp; D(-1) &amp;{}+{}&amp; E(-1) &amp;{}+{}&amp; F &amp;{}= 0.
+    \end{alignedat}
+  </mrow>
 </md>
           To put this in matrix form, we move the constant terms to the right-hand side of the equals sign; then we can write this as <m>Ax=b</m> for
           <md>
@@ -1889,17 +1892,15 @@ F
         <p>
           Now we consider the question of what quantity is minimized by this ellipse.  The least-squares solution <m>\hat x</m> minimizes the sum of the squares of the entries of the vector <m>b-A\hat x</m>, or equivalently, of <m>A\hat x-b</m>.  The vector <m>-b</m> contains the constant terms of the left-hand sides of <xref ref="leastsquares-ellipse-eq"/>, and
           <md>
-<mrow>\def\eqline#1#2{\frac{405}{266}(#2)^2 - \frac{89}{133}(#1)(#2) + \frac{201}{133}(#1) - \frac{123}{266}(#2) - \frac{687}{133}}
-\edef\eqs{\eqline02;
-  \eqline21;
-  \eqline1{-1};
-  \eqline{-1}{-2};
-  \eqline{-3}1;
-  \eqline{-1}{-1}
-}
-\spalignsysdelims()
-A\hat x =
-\expandafter\syseq\expandafter{\eqs}</mrow>
+<mrow>A\hat x =
+    \left(\begin{alignedat}{5}
+    \tfrac{405}{266}(2)^2  &amp;{}-{}&amp; \tfrac{89}{133}(0)(2)   &amp;{}+{}&amp; \tfrac{201}{133}(0)  &amp;{}-{}&amp; \tfrac{123}{266}(2)  &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+    \tfrac{405}{266}(1)^2  &amp;{}-{}&amp; \tfrac{89}{133}(2)(1)   &amp;{}+{}&amp; \tfrac{201}{133}(2)  &amp;{}-{}&amp; \tfrac{123}{266}(1)  &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+    \tfrac{405}{266}(-1)^2 &amp;{}-{}&amp; \tfrac{89}{133}(1)(-1)  &amp;{}+{}&amp; \tfrac{201}{133}(1)  &amp;{}-{}&amp; \tfrac{123}{266}(-1) &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+    \tfrac{405}{266}(-2)^2 &amp;{}-{}&amp; \tfrac{89}{133}(-1)(-2) &amp;{}+{}&amp; \tfrac{201}{133}(-1) &amp;{}-{}&amp; \tfrac{123}{266}(-2) &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+    \tfrac{405}{266}(1)^2  &amp;{}-{}&amp; \tfrac{89}{133}(-3)(1)  &amp;{}+{}&amp; \tfrac{201}{133}(-3) &amp;{}-{}&amp; \tfrac{123}{266}(1)  &amp;{}-{}&amp; \tfrac{687}{133} &amp;\\
+    \tfrac{405}{266}(-1)^2 &amp;{}-{}&amp; \tfrac{89}{133}(-1)(-1) &amp;{}+{}&amp; \tfrac{201}{133}(-1) &amp;{}-{}&amp; \tfrac{123}{266}(-1) &amp;{}-{}&amp; \tfrac{687}{133} &amp;
+    \end{alignedat}\right)</mrow>
 </md>
           contains the rest of the terms on the left-hand side of <xref ref="leastsquares-ellipse-eq"/>.  Therefore, the entries of <m>A\hat x-b</m> are the quantities obtained by evaluating the function
           <md>

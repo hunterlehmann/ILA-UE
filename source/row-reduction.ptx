@@ -714,7 +714,7 @@ x \amp {}-{} \amp y \amp {}={} \amp 0 \amp {} \\
       </p>
       </statement>
       <solution>
-        <image>
+        <image xml:id="img-row-reduction-long-example" width="90%">
 <shortdescription>
 <!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
 </shortdescription>
@@ -725,9 +725,6 @@ x \amp {}-{} \amp y \amp {}={} \amp 0 \amp {} \\
 </description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[all nodes={font=\small}]
-  \ifpdfvers
-  \begin{scope}[transform canvas={scale=.8}]
-  \fi
   \tikzset{
     my matrix/.style={
       matrix, math matrix,
@@ -884,11 +881,6 @@ x \amp {}-{} \amp y \amp {}={} \amp 0 \amp {} \\
   \draw[->, contrastBlue, rounded corners]
     let \p1=($(expl8.north west) + (5mm,0)$) in
       (\p1) |- (bm10-1-2.west);
-
-  \ifpdfvers
-  \end{scope}
-  \useasboundingbox (-3.5cm,.7cm) rectangle (8cm,-19.3cm);
-  \fi
 \end{tikzpicture}
             ]]></latex-image>
 </image>
@@ -910,8 +902,23 @@ x \amp {} \amp {} \amp {} \amp {} \amp {}={} \amp 1 \amp {} \\
       The reduced row echelon form of the matrix tells us that the only solution is <m>(x,y,z) = (1,-2,3).</m>
       </p>
       <figure>
-        <caption>Animated slideshow of the row reduction in this example.</caption>
-        <mathbox source="demos/rowred2.html" height="500px"/>
+        <caption>
+          Animated slideshow of the row reduction in this example.
+        </caption>
+        <interactive xml:id="demo-row-red-animation"
+                    iframe="iframes/rowred2-if.html"
+                    width="90%"
+                    aspect="4:3">
+          <shortdescription>
+            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+          </shortdescription>
+          <description>
+            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
+             <p>
+              
+             </p>
+          </description>
+        </interactive>
       </figure>
     </solution>
     </example>
@@ -1613,7 +1620,7 @@ y \amp {}+{} \amp 2z \amp {}={} \amp -1. \amp {}
   <exercise>
     <statement>
       <p>
-        Extra practice with row reduction that you can check using the interactive row reducer.  Put the following matrix into reduced row echelon form (RREF).
+        Extra practice with row reduction that you can check using the <url href="https://textbooks.math.gatech.edu/ila/demos/rrinter.html">interactive row reducer</url>.  Put the following matrix into reduced row echelon form (RREF).
         <md><mrow>\left(\begin{array}{rrr|r}1 \amp 2 \amp 3 \amp 9 \\ 2 \amp -1 \amp 1 \amp 8 \\ 3 \amp 0 \amp -1 \amp 3\end{array}\right)</mrow></md>
       </p>
     </statement>

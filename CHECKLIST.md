@@ -8,9 +8,9 @@ This file keeps track of which sections have been carefully edited for matching 
 | Contributors |  | N/A | N/A |
 | Variants |  | N/A | N/A |
 | History | Yes |  N/A | N/A |
-| Overview | Yes, but not valid PreTeXt | Yes | N/A |
+| Overview | Yes, moved to Ch 0 | Yes | N/A |
 | Section 1.1 | Yes | Yes | Yes |
-| Section 1.2 | Yes |  |  |
+| Section 1.2 | Example 1.2.13 needs fix |  |  |
 | Section 1.3 | Yes |  |  |
 | Section 2.1 |  |  | N/A |
 | Section 2.2 |  |  |  |

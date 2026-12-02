@@ -356,7 +356,7 @@ the license is included in gfdl.xml.
       </figure>
     </example>
 
-    <p>In the above examples, it was useful from a psychological perspective to replace a list of four numbers (representing traffic flow) or of 841 numbers (representing a QR code) by a single piece of data: a point in some <m>\R^n</m>.  This is a powerful concept;   starting in <xref provisional="spans"/>, we will almost exclusively record solutions of systems of linear equations in this way.</p>
+    <p>In the above examples, it was useful from a psychological perspective to replace a list of four numbers (representing traffic flow) or of 841 numbers (representing a QR code) by a single piece of data: a point in some <m>\R^n</m>.  This is a powerful concept;   starting in <xref ref="sec-spans" text="type-global"/>, we will almost exclusively record solutions of systems of linear equations in this way.</p>
   </subsection>
   <subsection xml:id="subsec-systems-eqns-pictures">
     <title>Pictures of Solution Sets</title>
@@ -437,7 +437,7 @@ the license is included in gfdl.xml.
 
     <problem>
       <p>
-        The equation <m>x+y+z+w=1</m> defines a <q><m>3</m>-plane</q> in <m>4</m>-space, and more generally, a single linear equation in <m>n</m> variables defines an <q><m>(n-1)</m>-plane</q> in <m>n</m>-space.  We will make these statements precise in <xref provisional="dimension"/>.
+        The equation <m>x+y+z+w=1</m> defines a <q><m>3</m>-plane</q> in <m>4</m>-space, and more generally, a single linear equation in <m>n</m> variables defines an <q><m>(n-1)</m>-plane</q> in <m>n</m>-space.  We will make these statements precise in <xref ref="sec-dimension" text="type-global"/>.
       </p>
     </problem>
 

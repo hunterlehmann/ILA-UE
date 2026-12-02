@@ -14,6 +14,7 @@
 
     
     <!-- Chapters -->
+    <xi:include href="./overview.ptx" />
     <chapter xml:id="chap-algebra">
       <title>Systems of Linear Equations: Algebra</title>
 

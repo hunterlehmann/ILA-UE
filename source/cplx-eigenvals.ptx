@@ -676,9 +676,6 @@ r \amp 0 \\
       <solution>
         <p>
           This is a rotation-scaling matrix with <m>a=b=1</m>.  Therefore, it scales by a factor of <m>\sqrt{\det(A)} = \sqrt 2</m> and rotates counterclockwise by <m>45^\circ</m>:
-          <latex-code mode="bare">
-            \usetikzlibrary{angles}
-          </latex-code>
           </p>
 <image width="60%">
 <shortdescription>
@@ -706,8 +703,18 @@ r \amp 0 \\
 </image>
 <p>
           Here is a picture of <m>A</m>:
-          <latex-code>
-\def\theo{\includegraphics[width=3.7cm]{theo5.jpg}}
+</p>
+<image>
+  <shortdescription>
+    <!-- TODO: fill alt text -->
+  </shortdescription>
+  <description>
+    <p>
+    <!-- TODO: fill accessibility description -->
+    </p>
+  </description>
+          <latex-image>
+\def\theo{\includegraphics[width=3.7cm]{external/images/theo5.jpg}}
 \begin{tikzpicture}[scale=1.3]
   \begin{scope}
     \clip (0,0) circle[radius=1];
@@ -739,7 +746,9 @@ r \amp 0 \\
     ($(r)+(-3mm,3mm)$);
 
 \end{tikzpicture}
-          </latex-code>
+          </latex-image>
+</image>
+<p>
           An interactive figure is included below.
         </p>
       <figure>
@@ -784,9 +793,6 @@ r \amp 0 \\
       <solution>
         <p>
           This is a rotation-scaling matrix with <m>a=-\sqrt3</m> and <m>b=1</m>.  Therefore, it scales by a factor of <m>\sqrt{\det(A)}=\sqrt{3+1}=2</m> and rotates counterclockwise by the angle <m>\theta</m> in the picture:
-          <latex-code mode="bare">
-            \usetikzlibrary{angles}
-          </latex-code>
           </p>
 <image width="60%">
 <shortdescription>
@@ -798,13 +804,13 @@ r \amp 0 \\
 </p>
 </description>
 <latex-image>
+            \usetikzlibrary{angles}
 \begin{tikzpicture}[thin border nodes]
   \draw[->] (-2.5,0) -- (2.5,0);
   \draw[->] (0,-.5) -- (0,2);
   \coordinate (v) at ({-sqrt(3)}, 1);
   \draw[vector] (0, 0) -- (v) node[above] {$\begin{pmatrix}
--\sqrt \\
-3 \\
+-\sqrt{3} \\
 1
 \end{pmatrix}$};
   \coordinate (o) at (0,0);
@@ -827,13 +833,13 @@ r \amp 0 \\
 </p>
 </description>
 <latex-image>
+            \usetikzlibrary{angles}
 \begin{tikzpicture}[thin border nodes, scale=1.3]
   \draw[->] (-2.5,0) -- (1.75,0);
   \draw[->] (0,-.5) -- (0,2);
   \coordinate (v) at ({-sqrt(3)}, 1);
   \draw[vector] (0, 0) -- (v) node[above] {$\begin{pmatrix}
--\sqrt \\
-3 \\
+-\sqrt{3} \\
 1
 \end{pmatrix}$};
   \coordinate (o) at (0,0);
@@ -855,8 +861,18 @@ r \amp 0 \\
 </image>
 <p>
           Therefore, <m>A</m> rotates counterclockwise by <m>5\pi/6</m> and scales by a factor of <m>2</m>.
-          <latex-code>
-\def\theo{\includegraphics[width=6cm]{theo1.jpg}}
+</p>
+<image width="60%">
+<shortdescription>
+<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+</shortdescription>
+<description>
+<p>
+<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+</p>
+</description>
+<latex-image>
+           \def\theo{\includegraphics[width=6cm]{external/images/theo1.jpg}}
 \begin{tikzpicture}[scale=1.3]
   \begin{scope}
     \clip (0,0) circle[radius=1];
@@ -888,7 +904,9 @@ r \amp 0 \\
     ($(r)+(-9mm,3mm)$);
 
 \end{tikzpicture}
-          </latex-code>
+          </latex-image>
+</image>
+          <p>
           An interactive figure is included below.
         </p>
       <figure>
@@ -920,9 +938,6 @@ r \amp 0 \\
       The matrix in the second example has second column <m>{-\sqrt 3\choose 1}</m>, which is rotated counterclockwise from the positive <m>x</m>-axis by an angle of <m>5\pi/6</m>.  This rotation angle is <em>not</em> equal to
       <m>\tan\inv\bigl(1/(-\sqrt3)\bigr) = -\frac\pi 6.</m>
       The problem is that arctan always outputs values between <m>-\pi/2</m> and <m>\pi/2</m>: it does not account for points in the second or third quadrants.  This is why we drew a triangle and used its (positive) edge lengths to compute the angle <m>\varphi</m>:
-      <latex-code mode="bare">
-        \usetikzlibrary{angles}
-      </latex-code>
       </p>
 <image width="60%">
 <shortdescription>
@@ -934,13 +949,13 @@ r \amp 0 \\
 </p>
 </description>
 <latex-image>
+        \usetikzlibrary{angles}
 \begin{tikzpicture}[thin border nodes, scale=1.3]
   \draw[->] (-2.5,0) -- (1.75,0);
   \draw[->] (0,-.5) -- (0,2);
   \coordinate (v) at ({-sqrt(3)}, 1);
   \draw[vector] (0, 0) -- (v) node[above] {$\begin{pmatrix}
--\sqrt \\
-3 \\
+-\sqrt{3} \\
 1
 \end{pmatrix}$};
   \coordinate (o) at (0,0);

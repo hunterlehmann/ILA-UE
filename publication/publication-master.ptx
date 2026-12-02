@@ -118,7 +118,7 @@
     <!-- @part-structure is "decorative" (the default) or              -->
     <!-- "structural"; the latter restarts chapter numbering within    -->
     <!-- each part.  Parts only matter if your book has them.          -->
-      <!--<divisions level="2" chapter-start="1" part-structure="decorative" />-->
+      <divisions chapter-start="0" part-structure="decorative" />
 
     <!-- How many levels deep the numbering of these items runs.  Values -->
     <!-- may not exceed the divisions @level above.  Defaults depend on  -->
