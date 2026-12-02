@@ -1,0 +1,47 @@
+# Section Progress
+
+This file keeps track of which sections have been carefully edited for matching the original ILA material, adding alt text, and checking exercises.
+
+| Section | Text Checked | Alt Text | Exercises |
+| --- | --- | --- | --- |
+| Colophon |  | N/A | N/A |
+| Contributors |  | N/A | N/A |
+| Variants |  | N/A | N/A |
+| History | Yes |  N/A | N/A |
+| Overview | Yes, but not valid PreTeXt | Yes | N/A |
+| Section 1.1 | Yes | Yes | Yes |
+| Section 1.2 | Yes |  |  |
+| Section 1.3 | Yes |  |  |
+| Section 2.1 |  |  | N/A |
+| Section 2.2 |  |  |  |
+| Section 2.3 |  |  |  |
+| Section 2.4 |  |  |  |
+| Section 2.5 |  |  |  |
+| Section 2.6 |  |  |  |
+| Section 2.7 |  |  |  |
+| Section 2.8 |  |  |  |
+| Section 2.9 |  |  |  |
+| Section 3.1 |  |  |  |
+| Section 3.2 |  |  |  |
+| Section 3.3 |  |  |  |
+| Section 3.4 |  |  |  |
+| Section 3.5 |  |  |  |
+| Section 3.6 |  |  |  |
+| Section 4.1 |  |  |  |
+| Section 4.2 |  |  |  |
+| Section 4.3 |  |  |  |
+| Section 5.1 |  |  |  |
+| Section 5.2 |  |  |  |
+| Section 5.3 |  |  |  |
+| Section 5.4 |  |  |  |
+| Section 5.5 |  |  |  |
+| Section 5.6 |  |  |  |
+| Section 6.1 |  |  |  |
+| Section 6.2 |  |  |  |
+| Section 6.3 |  |  |  |
+| Section 6.4 |  |  |  |
+| Section 6.5 |  |  |  |
+| Complex Numbers |  |  |  |
+| Notation |  |  |  |
+| License | Yes | N/A | N/A |
+| Colophon | Yes | N/A | N/A |
