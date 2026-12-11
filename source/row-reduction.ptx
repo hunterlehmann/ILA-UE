@@ -620,11 +620,11 @@ x \amp {}-{} \amp y \amp {}={} \amp 0 \amp {} \\
           </p>
 <image xml:id="img-pivot-history" width="60%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Three lines intersecting at a single point, with one line pivoting around the intersection point to become a horizontal line.
 </shortdescription>
 <description>
 <p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+  The lines <m>x-y=0</m> and <m>x+y=2</m> intersect at the point <m>(1,1)</m>. The line <m>x+y=2</m> pivots around this point to become the horizontal line <m>y=1</m>.
 </p>
 </description>
 <latex-image><![CDATA[
@@ -714,176 +714,178 @@ x \amp {}-{} \amp y \amp {}={} \amp 0 \amp {} \\
       </p>
       </statement>
       <solution>
-        <image xml:id="img-row-reduction-long-example" width="90%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+        <p>
+          <md>
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      \mhb{\boxed{0}} &amp; -7 &amp; -4 &amp; 2 \\
+      2 &amp; 4 &amp; 6 &amp; 12 \\
+      3 &amp; 1 &amp; -1 &amp; -2
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Step 1a: Row swap to make this nonzero.}}\\
+      \amp R_1 \longleftrightarrow R_2
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      \mhb{\boxed{\mh{2}}} &amp; 4 &amp; 6 &amp; 12 \\
+      0 &amp; -7 &amp; -4 &amp; 2 \\
+      3 &amp; 1 &amp; -1 &amp; -2
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Step 1b: Scale to make this }1\text{.}}\\
+      \amp R_1 = R_1 \div 2
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      \mh{1} &amp; 2 &amp; 3 &amp; 6 \\
+      0 &amp; -7 &amp; -4 &amp; 2 \\
+      \mhb{\boxed{3}} &amp; 1 &amp; -1 &amp; -2
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Step 1c: Subtract a multiple of}}\\
+      \amp \mhb{\text{the first row to clear this.}}\\
+      \amp R_3 = R_3 - 3R_1
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      1 &amp; 2 &amp; 3 &amp; 6 \\
+      0 &amp; -7 &amp; -4 &amp; 2 \\
+      \mh{0} &amp; -5 &amp; -10 &amp; -20
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Optional: swap rows }2\text{ and }3}\\
+      \amp \mhb{\text{to make Step 2b easier next.}}\\
+      \amp R_2 \longleftrightarrow R_3
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      1 &amp; 2 &amp; 3 &amp; 6 \\
+      0 &amp; \mhb{\boxed{-5}} &amp; -10 &amp; -20 \\
+      0 &amp; -7 &amp; -4 &amp; 2
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Step 2a: This is already nonzero.}}\\
+      \amp \mhb{\text{Step 2b: Scale to make this }1\text{.}}\\
+      \amp R_2 = R_2 \div (-5)
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      1 &amp; 2 &amp; 3 &amp; 6 \\
+      0 &amp; \mh{1} &amp; 2 &amp; 4 \\
+      0 &amp; \mhb{\boxed{-7}} &amp; -4 &amp; 2
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Note how Step 2b doesn't create fractions.}}\\
+      \amp \mhb{\text{Step 2c: Add }7\text{ times the second row}}\\
+      \amp \mhb{\text{to clear this.}}\\
+      \amp R_3 = R_3 + 7R_2
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      1 &amp; 2 &amp; 3 &amp; 6 \\
+      0 &amp; 1 &amp; 2 &amp; 4 \\
+      0 &amp; \mh{0} &amp; \mhb{\boxed{10}} &amp; 30
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Step 3a: This is already nonzero.}}\\
+      \amp \mhb{\text{Step 3b: Scale to make this }1\text{.}}\\
+      \amp R_3 = R_3 \div 10
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      1 &amp; 2 &amp; \mhb{\boxed{3}} &amp; 6 \\
+      0 &amp; 1 &amp; \mhb{\boxed{2}} &amp; 4 \\
+      0 &amp; 0 &amp; \mh{1} &amp; 3
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Last step: add multiples of}}\\
+      \amp \mhb{\text{the third row to clear these.}}\\
+      \amp R_2 = R_2 - 2R_3
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      1 &amp; 2 &amp; 3 &amp; 6 \\
+      0 &amp; 1 &amp; \mh{0} &amp; -2 \\
+      0 &amp; 0 &amp; 1 &amp; 3
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp R_1 = R_1 - 3R_3
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      1 &amp; \mhb{\boxed{2}} &amp; \mh{0} &amp; -3 \\
+      0 &amp; 1 &amp; 0 &amp; -2 \\
+      0 &amp; 0 &amp; 1 &amp; 3
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    \begin{aligned}
+      \amp \mhb{\text{Last step: add }-2\text{ times}}\\
+      \amp \mhb{\text{the second row to clear this.}}\\
+      \amp R_1 = R_1 - 2R_2
+    \end{aligned}
+  </mrow>
+
+  <mrow>
+    \left[\begin{array}{rrr|r}
+      1 &amp; \mh{0} &amp; 0 &amp; 1 \\
+      0 &amp; 1 &amp; 0 &amp; -2 \\
+      0 &amp; 0 &amp; 1 &amp; 3
+    \end{array}\right]
+    \amp
+    \amp
+    \amp
+    {}
+  </mrow>
+</md>
 </p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}[all nodes={font=\small}]
-  \tikzset{
-    my matrix/.style={
-      matrix, math matrix,
-      every node/.append style={anchor=base east}},
-      column sep={2.5em,between origins},
-    blue box/.style={
-      draw,thick,rounded corners,contrastBlue,fit=#1,inner xsep=.8mm}
-    };
-
-  \path node[my matrix] (m1) {
-    0 \& -7 \& -4 \&[.2em] 2  \\
-    2 \&  4 \&  6 \& 12 \\
-    3 \&  1 \& -1 \& -2 \\
-  } (m1.east) ++(3.5cm,0) node[my matrix, anchor=west] (m2) {
-    |[red]| 2 \&  4 \&  6 \&[.2em] 12 \\
-    0 \& -7 \& -4 \& 2  \\
-    3 \&  1 \& -1 \& -2 \\
-  } ++(0,-2.4cm) node[my matrix, anchor=west] (m3) {
-    |[red]| 1 \&  2 \&  3 \&[.2em] 6 \\
-    0 \& -7 \& -4 \& 2  \\
-    3 \&  1 \& -1 \& -2 \\
-  } ++(0,-2.9cm) node[my matrix, anchor=west] (m4) {
-    1 \&  2 \&  3 \&[.2em] 6 \\
-    0 \& -7 \& -4 \& 2  \\
-    |[red]|0 \&  -5 \& -10 \&[.2em] -20 \\
-  } ++(0,-2cm) node[my matrix, anchor=west,
-        row 1/.style={color=light gray},
-        column 1/.style={color=light gray}] (m5) {
-    1 \&  2 \&  3 \&[.2em] 6 \\
-    0 \&  -5 \& -10 \& -20 \\
-    0 \& -7 \& -4 \& 2  \\
-  } ++(0,-2.8cm) node[my matrix, anchor=west,
-        row 1/.style={color=light gray},
-        column 1/.style={color=light gray}] (m6) {
-    1 \&  2 \&  3 \&[.2em] 6 \\
-    0 \& |[red]| 1 \&  2 \& 4 \\
-    0 \& -7 \& -4 \& 2  \\
-  } ++(0,-2.8cm) node[my matrix, anchor=west,
-        row 1/.style={color=light gray},
-        row 2/.style={color=light gray},
-        column 1/.style={color=light gray},
-        column 2/.style={color=light gray}] (m7) {
-    1 \&  2 \&  3 \&[.2em] 6 \\
-    0 \& 1 \&  2 \& 4 \\
-    0 \& 0 \& 10 \& 30  \\
-  } ++(0,-2.8cm) node[my matrix, anchor=west] (m8) {
-    1 \&  2 \&  3 \&[.2em] 6 \\
-    0 \& 1 \&  2 \& 4 \\
-    0 \& 0 \& |[red]|1 \& 3  \\
-  } ++(0,-2.8cm) node[my matrix, anchor=west] (m9) {
-    1 \&  2 \&  3 \&[.2em] 6 \\
-    0 \& 1 \& |[red]|0 \& -2 \\
-    0 \& 0 \& 1 \& 3  \\
-  } ++(0,-2cm) node[my matrix, anchor=west] (m10) {
-    1 \&  2 \& |[red]|0 \&[.2em] -3 \\
-    0 \& 1 \& 0 \& -2 \\
-    0 \& 0 \& 1 \& 3  \\
-  } ++(0,-2.8cm) node[my matrix, anchor=west] (m11) {
-    1 \&  |[red]|0 \& 0 \&[.2em] 1 \\
-    0 \& 1 \& 0 \& -2 \\
-    0 \& 0 \& 1 \& 3  \\
-  }
-  ;
-
-  \def\rowop #1 $#2${
-    \node[left=1em of #1.west, anchor=south east] (op#1) {$#2$};
-    \draw[->, decorate, decoration={snake, amplitude=.4mm,%
-          segment length=1mm, post length=1mm}] (op#1.south west) -- (op#1.south east)
-  }
-
-  \rowop m2  $R_1 \longleftrightarrow R_2$;
-  \rowop m3  $R_1 = R_1 \div 2$;
-  \rowop m4  $R_3 = R_3 - 3R_1$;
-  \rowop m5  $R_2 \longleftrightarrow R_3$;
-  \rowop m6  $R_2 = R_2 \div -5$;
-  \rowop m7  $R_3 = R_3 + 7R_2$;
-  \rowop m8  $R_3 = R_3 \div 10$;
-  \rowop m9  $R_2 = R_2 - 2R_3$;
-  \rowop m10 $R_1 = R_1 - 3R_3$;
-  \rowop m11 $R_1 = R_1 - 2R_2$;
-
-  \foreach \i in {1,...,11} {
-    \draw ([xshift=0.5em]m\i-1-3.north east-|m\i-3-3.south east) -|
-          ([xshift=0.5em]m\i-3-3.south east);
-  }
-
-  \node [blue box=(m1-1-1)] (bm1-1-1) {};
-  \node [contrastBlue, below=1.5mm of m1-3-1, anchor=north west, xshift=-1.3cm, align=left]
-    (expl1) {Step 1a: Row swap\\to make this nonzero.};
-  \draw[->, contrastBlue, rounded corners]
-    let \p1=($(expl1.north west) + (5mm,0)$) in
-    (\p1) |- (bm1-1-1.west);
-
-  \node [blue box=(m2-1-1)] (bm2-1-1) {};
-  \node [contrastBlue, below=1.5mm of m2-3-1, anchor=north west, xshift=-1.3cm] (expl2)
-    {Step 1b: Scale to make this $1$.};
-  \draw[->, contrastBlue, rounded corners]
-    let \p1=($(expl2.north west) + (5mm,0)$) in
-      (\p1) |- (bm2-1-1.west);
-
-  \node [blue box=(m3-3-1)] (bm3-3-1) {};
-  \node [contrastBlue, below=1.5mm of m3-3-1, anchor=north west, xshift=-1.3cm, align=left]
-    (expl3) {Step 1c: Subtract a multiple of\\
-      ~the first row to clear this.};
-  \draw[->, contrastBlue, rounded corners]
-    let \p1=($(expl3.north west) + (5mm,0)$) in
-      (\p1) |- (bm3-3-1.west);
-
-  \node [contrastBlue, left=4cm of m4.west, anchor=east, align=left]
-    {Optional: swap rows $2$\\
-     and $3$ to make Step 2b\\
-     easier next.};
-
-  \node [blue box=(m5-2-2)] (bm5-2-2) {};
-  \node [contrastBlue, below=1.5mm of m5-3-1, anchor=north west, xshift=-1.3cm, align=left]
-    (expl4) {Step 2a: This is already nonzero.\\
-             Step 2b: Scale to make this $1$.};
-  \draw[->, contrastBlue, rounded corners]
-    let \p1=($(expl4.north west) + (5mm,0)$) in
-      (\p1) |- (bm5-2-2.west);
-
-  \node [contrastBlue, left=4cm of m6.west, anchor=east, align=left]
-    {Note how Step 2b\\doesn't create fractions.};
-
-  \node [blue box=(m6-3-2)] (bm6-3-2) {};
-  \node [contrastBlue, below=1.5mm of m6-3-1, anchor=north west, xshift=-1.3cm, align=left]
-    (expl5)
-    {Step 2c: Add $7$ times\\
-      ~the second row to clear this.};
-  \draw[->, contrastBlue, rounded corners]
-    let \p1=($(expl5.north west) + (5mm,0)$) in
-      (\p1) |- (bm6-3-2.west);
-
-  \node [blue box=(m7-3-3)] (bm7-3-3) {};
-  \node [contrastBlue, below=1.5mm of m7-3-1, anchor=north west, xshift=-1.3cm, align=left]
-    (expl6) {Step 3a: This is already nonzero.\\
-             Step 3b: Scale to make this $1$.};
-  \draw[->, contrastBlue, rounded corners]
-    let \p1=($(expl6.north west) + (5mm,0)$) in
-      (\p1) |- (bm7-3-3.west);
-
-  \node [blue box=(m8-1-3) (m8-2-3)] (bm8-3) {};
-  \node [contrastBlue, below=1.5mm of m8-3-1, anchor=north west, xshift=-1.3cm, align=left]
-    (expl7) {Last step: add multiples of\\
-             the third row to clear these.};
-  \draw[->, contrastBlue, rounded corners]
-    let \p1=($(expl7.north west) + (5mm,0)$) in
-      (\p1) |- (bm8-3.west);
-
-  \node [blue box=(m10-1-2)] (bm10-1-2) {};
-  \node [contrastBlue, below=1.5mm of m10-3-1, anchor=north west, xshift=-1.3cm, align=left]
-    (expl8) {Last step: add $-2$ times\\
-             the third row to clear this.};
-  \draw[->, contrastBlue, rounded corners]
-    let \p1=($(expl8.north west) + (5mm,0)$) in
-      (\p1) |- (bm10-1-2.west);
-\end{tikzpicture}
-            ]]></latex-image>
-</image>
 <p>
       The reduced row echelon form of the matrix is
       <md>
@@ -901,7 +903,7 @@ x \amp {} \amp {} \amp {} \amp {} \amp {}={} \amp 1 \amp {} \\
 </md>
       The reduced row echelon form of the matrix tells us that the only solution is <m>(x,y,z) = (1,-2,3).</m>
       </p>
-      <figure>
+      <!-- <figure>
         <caption>
           Animated slideshow of the row reduction in this example.
         </caption>
@@ -910,16 +912,10 @@ x \amp {} \amp {} \amp {} \amp {} \amp {}={} \amp 1 \amp {} \\
                     width="90%"
                     aspect="4:3">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Slideshow showing the steps individually of the reduction above.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-             <p>
-              
-             </p>
-          </description>
         </interactive>
-      </figure>
+      </figure> -->
     </solution>
     </example>
 
@@ -928,13 +924,8 @@ x \amp {} \amp {} \amp {} \amp {} \amp {}={} \amp 1 \amp {} \\
     </p>
 <image>
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Sequence of row operations on a matrix describing the goal of each step.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}
   \tikzset{

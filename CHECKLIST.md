@@ -4,13 +4,13 @@ This file keeps track of which sections have been carefully edited for matching 
 
 | Section | Text Checked | Alt Text | Exercises |
 | --- | --- | --- | --- |
-| Colophon |  | N/A | N/A |
+| Colophon | Yes | N/A | N/A |
 | Contributors |  | N/A | N/A |
-| Variants |  | N/A | N/A |
+| Variants | Yes | N/A | N/A |
 | History | Yes |  N/A | N/A |
 | Overview | Yes, moved to Ch 0 | Yes | N/A |
 | Section 1.1 | Yes | Yes | Yes |
-| Section 1.2 | Example 1.2.13 needs fix |  |  |
+| Section 1.2 | Yes - removed slideshow | Yes | row reducer tool needs rebuilding |
 | Section 1.3 | Yes |  |  |
 | Section 2.1 |  |  | N/A |
 | Section 2.2 |  |  |  |
@@ -42,6 +42,5 @@ This file keeps track of which sections have been carefully edited for matching 
 | Section 6.4 |  |  |  |
 | Section 6.5 |  |  |  |
 | Complex Numbers |  |  |  |
-| Notation |  |  |  |
 | License | Yes | N/A | N/A |
 | Colophon | Yes | N/A | N/A |

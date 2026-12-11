@@ -24,6 +24,9 @@ the license is included in gfdl.xml.
     <p>During the first half of this textbook, we will be primarily concerned with understanding the solutions of systems of linear equations.</p>
 
     <definition>
+      <title>Linear Equation</title>
+      
+      
       <idx><h>Linear equation</h><h>definition of</h></idx>
       <statement>
         <p>An equation in the unknowns <m>x,y,z,\ldots</m> is called <term>linear</term> if both sides of the equation are a sum of (constant) multiples of <m>x,y,z,\ldots</m>, plus an optional constant.</p>
@@ -93,6 +96,9 @@ the license is included in gfdl.xml.
     </p>
 
     <definition>
+      <title>Consistent and Inconsistent</title>
+      
+      
       <idx><h>System of linear equations</h><h>inconsistent</h></idx>
       <idx><h>System of linear equations</h><h>consistent</h></idx>
       <idx><h>Consistent</h><see>System of linear equations</see></idx>
@@ -119,6 +125,7 @@ the license is included in gfdl.xml.
     </p>
 
     <definition>
+      <title>Real <m>n</m>-space</title>
       <idx><h>Real <m>n</m>-space</h></idx>
       <idx><h>Real <m>n</m>-space</h><h>point of</h></idx>
       <notation>

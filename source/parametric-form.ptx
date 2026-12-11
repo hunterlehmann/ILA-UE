@@ -44,7 +44,7 @@ x \amp {}+{} \amp 2y \amp {}+{} \amp 9z \amp {}={} \amp -1 \amp .
 \end{array}\right)
           \quad\xrightarrow{R_1 \longleftrightarrow R_2}\quad
           \amp\left(\begin{array}{rrr|r}
-\mh{1} \amp 2 \amp 9 \amp -1 \\
+\mh{\boxed{1}} \amp 2 \amp 9 \amp -1 \\
 2 \amp 1 \amp 12 \amp 1
 \end{array}\right)
           \amp\amp\mhb{\text{(Optional)}}
@@ -53,7 +53,7 @@ x \amp {}+{} \amp 2y \amp {}+{} \amp 9z \amp {}={} \amp -1 \amp .
           {}\quad\xrightarrow{R_2=R_2-2R_1}\quad
           \amp\left(\begin{array}{rrr|r}
 1 \amp 2 \amp 9 \amp -1 \\
-\mh{0} \amp -3 \amp -6 \amp 3
+\mh{\boxed{0}} \amp -3 \amp -6 \amp 3
 \end{array}\right)
           \amp\amp\mhb{\text{(Step 1c)}}
         </mrow>
@@ -61,14 +61,14 @@ x \amp {}+{} \amp 2y \amp {}+{} \amp 9z \amp {}={} \amp -1 \amp .
           {}\quad\xrightarrow{R_2=R_2\div -3}\quad
           \amp\left(\begin{array}{rrr|r}
 1 \amp 2 \amp 9 \amp -1 \\
-0 \amp \mh{1} \amp 2 \amp -1
+0 \amp \mh{\boxed{1}} \amp 2 \amp -1
 \end{array}\right)
           \amp\amp\mhb{\text{(Step 2b)}}
         </mrow>
         <mrow>
           {}\quad\xrightarrow{R_1=R_1-2R_2}\quad
           \amp\left(\begin{array}{rrr|r}
-1 \amp \mh{0} \amp 5 \amp 1 \\
+1 \amp \mh{\boxed{0}} \amp 5 \amp 1 \\
 0 \amp 1 \amp 2 \amp -1
 \end{array}\right)
           \amp\amp\mhb{\text{(Step 2c)}}
@@ -134,6 +134,7 @@ z \amp {}={} \amp z \amp {}
 
 
     <definition>
+      <title>Free Variable</title>
       <idx><h>Free variable</h></idx>
       <statement>
         <p>Consider a <em>consistent</em> system of equations in the variables <m>x_1,x_2,\ldots,x_n</m>.  Let <m>A</m> be a row echelon form of the augmented matrix for this system.</p>

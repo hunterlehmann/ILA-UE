@@ -1,253 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="initial-scale=1, maximum-scale=1">
-  <title>Row Reducing a Matrix</title>
-  <!-- ILA slideshow styles: external/iframes/css/slideshow.css -->
-  <link rel="stylesheet" href="css/slideshow.css">
-  <style>
-    html, body { margin: 0; height: 100%; background: white; overflow: hidden; }
-    body { text-align: center; }
-    /* Fixed 800px layout from ILA, scaled down to fit the iframe width */
-    #stage { width: 800px; display: inline-block; transform-origin: top center; }
-    #mathbox { width: 800px; height: 300px; margin: 0; border: 0; position: relative; display: inline-block; }
-    .centered { width: 800px; display: inline-block; }
-    .my-turn { width: 30%; text-align: center; }
-    /* Keyboard-operable slideshow controls */
-    .control-button[role="button"] { cursor: pointer; }
-    .control-button[aria-disabled="true"] { cursor: default; }
-    :focus-visible { outline: 2px solid #0066cc; outline-offset: 2px; }
-  </style>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Row Reducing a Matrix</title>
+<script src="js/mathjax-setup.js"></script>
+<link rel="stylesheet" href="css/slideshow.css">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:sans-serif}
+#demo{width:100%;height:100%;display:flex!important;flex-flow:row nowrap!important;align-items:center;padding:8px 12px;gap:14px}
+#matrix-panel{flex:0 1 42%;min-width:260px;display:flex;align-items:center;justify-content:center}
+#matrix{font-size:clamp(20px,2.5vw,29px);min-width:0;display:flex;align-items:center;justify-content:center}
+/* Compact brackets: only 5px of horizontal room outside the entries. */
+.matrix-wrap{position:relative;display:inline-block;padding:2px 5px}
+.matrix-wrap::before,.matrix-wrap::after{content:"";position:absolute;top:4px;bottom:4px;width:6px;border-top:1.5px solid #222;border-bottom:1.5px solid #222}
+.matrix-wrap::before{left:0;border-left:1.5px solid #222}.matrix-wrap::after{right:0;border-right:1.5px solid #222}
+.matrix-table{border-collapse:separate;border-spacing:clamp(6px,1.2vw,13px) 7px;font-size:1em;line-height:1}
+.matrix-table caption,.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.matrix-table td{min-width:1.55em;text-align:center;vertical-align:middle;padding:0;white-space:nowrap;transition:color .25s ease,opacity .2s ease,transform .25s ease}
+.matrix-table td.aug{border-left:1.5px solid #222;padding-left:clamp(8px,1vw,15px)}
+.matrix-table mjx-container{display:inline-block!important;margin:0!important;font-size:1em!important}
+.matrix-table tr.swap-hidden{visibility:hidden}
+/* Swap animation is drawn in an overlay, independent of table-row/table-cell transform behavior. */
+.swap-ghost{position:fixed;z-index:50;pointer-events:none;display:grid;align-items:center;background:#fff;will-change:transform}
+.swap-ghost .gcell{display:flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;height:100%}
+.swap-ghost .gcell.aug{border-left:1.5px solid #222}
+#right{flex:1 1 58%;min-width:0;display:flex;flex-direction:column;align-items:stretch;justify-content:center}
+#right .slideshow.rrmat{width:100%!important;margin:0 0 12px!important;display:grid!important;grid-template-columns:minmax(156px,190px) minmax(0,1fr)!important;align-items:center!important;gap:10px!important}
+#right .slideshow .controls{display:block!important;text-align:center!important}
+#right .slideshow .caption{display:block!important;float:none!important;width:auto!important;height:auto!important;min-height:72px!important;margin:0!important;padding:4px 6px!important;text-align:left!important;line-height:1.35!important;overflow:visible!important;white-space:normal!important;color:#353535!important}
+#right .slideshow .pages{width:100px}.my-turn{width:100%;text-align:center;margin-top:4px}.my-turn button{font:inherit;padding:4px 9px}
+.nav-button{border:0;background:transparent;padding:0;width:56px;height:56px;vertical-align:middle;position:relative}.nav-button:not(:disabled){cursor:pointer}.nav-button:focus-visible,.my-turn button:focus-visible{outline:2px solid #0066cc;outline-offset:2px}.nav-button .icon-arrow,.nav-button .icon-repeat{pointer-events:none}
+@media(max-width:640px){#demo{padding:4px 6px;gap:6px}#matrix-panel{flex:0 1 46%;min-width:190px}#right{flex:1 1 54%;min-width:0}#right .slideshow.rrmat{grid-template-columns:minmax(110px,145px) minmax(0,1fr)!important;gap:2px!important}#right .slideshow .caption{min-height:48px!important;font-size:.82em!important}.nav-button{transform:scale(.76);margin:-7px}.my-turn{font-size:.8em}.matrix-table{border-spacing:5px 5px;font-size:.88em}}
+@media(prefers-reduced-motion:reduce){.matrix-table td{transition:none!important;animation:none!important}}
+</style></head>
 <body>
-  <div id="stage">
-    <!-- Matrix drawn by MathBox; the caption below carries the narration -->
-    <div id="mathbox" aria-hidden="true"></div>
-    <div class="centered">
-      <div class="slideshow rrmat">
-        <div class="controls">
-          <span class="control-button">
-            <span class="icon-arrow prev-button inactive"><span></span><span></span></span>
-          </span>
-          <span class="control-button">
-            <span class="icon-repeat reload-button inactive"><span></span><span></span><span></span><span></span></span>
-          </span>
-          <span class="control-button" id="next-button">
-            <span class="icon-arrow next-button"><span></span><span></span></span>
-          </span><br>
-          <span class="pages"></span>
-        </div>
-        <div class="caption" aria-live="polite">Let's row reduce this matrix.</div>
-      </div>
-      <div class="my-turn">
-        <button class="slideshow-button">Let me take it from here (opens in a new window).</button>
-      </div>
-    </div>
-  </div>
+<div id="demo"><div id="matrix-panel"><div id="matrix"><div class="matrix-wrap"><table class="matrix-table"><caption>Current 3 by 4 augmented matrix. The vertical separator precedes the augmented column.</caption><tbody id="matrix-body"></tbody></table></div></div></div>
+<div id="right"><div class="slideshow rrmat" aria-label="Row reduction slideshow"><div class="controls">
+<button class="nav-button" id="prev-control" type="button" aria-label="Previous step" disabled><span aria-hidden="true" class="icon-arrow prev-button inactive"><span></span><span></span></span></button>
+<button class="nav-button" id="reload-control" type="button" aria-label="Restart slideshow" disabled><span aria-hidden="true" class="icon-repeat reload-button inactive"><span></span><span></span><span></span><span></span></span></button>
+<button class="nav-button" id="next-control" type="button" aria-label="Next step" disabled><span aria-hidden="true" class="icon-arrow next-button"><span></span><span></span></span></button><br><span class="pages" aria-hidden="true"></span></div><div class="caption"></div></div>
+<div class="my-turn"><button type="button">Let me take it from here.</button></div><div id="step-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div></div></div>
+<script>
+"use strict";
+var RED='#B5121F',BLUE='#385B8A',DIM='#777777';
+function clone(m){return m.map(function(r){return r.slice();});}
+function swap(m,a,b){var t=m[a];m[a]=m[b];m[b]=t;}
+function mult(m,r,k){m[r]=m[r].map(function(x){return x*k;});}
+function rep(m,src,k,dst){m[dst]=m[dst].map(function(x,j){return x+k*m[src][j];});}
+var m0=[[0,-7,-4,2],[2,4,6,12],[3,1,-1,-2]],m=clone(m0),steps=[];
+function add(caption,hi,op){steps.push({m:clone(m),caption:caption,hi:hi||{},op:op||{type:'none'}});}
+add("Let's row reduce this matrix.");
+add('<b>Step 1a:</b> These are the pivots in the first column.',{'1,0':RED,'2,0':RED},{type:'pulse',cells:[[1,0],[2,0]]});
+add('<b>Step 1a:</b> We need to move one of them to the first row.',{'1,0':RED,'2,0':RED},{type:'pulse',cells:[[1,0],[2,0]]});
+swap(m,0,1);add('Swap rows 1 and 2.',{}, {type:'swap',rows:[0,1]});
+add('<b>Step 1b:</b> Make this entry a 1 by dividing row 1 by 2.',{'0,0':RED},{type:'pulse',cells:[[0,0]]});
+mult(m,0,.5);add('Row 1 has been divided by 2.',{}, {type:'change',rows:[0]});
+add('<b>Step 1c:</b> Kill this entry by subtracting 3 times row 1.',{'2,0':BLUE},{type:'pulse',cells:[[2,0]]});
+rep(m,0,-3,2);add('The first column is clear below its pivot.',{dim:['0,0','0,1','0,2','0,3','1,0','2,0']},{type:'change',rows:[2]});
+add('<b>Step 2a</b> (optional): Both remaining entries in column 2 are pivots.',{'1,1':RED,'2,1':RED},{type:'pulse',cells:[[1,1],[2,1]]});
+swap(m,1,2);add('Use the bottom entry as the pivot, so switch rows 2 and 3.',{}, {type:'swap',rows:[1,2]});
+add('<b>Step 2b:</b> Divide row 2 by -5 to make this pivot a 1.',{'1,1':RED},{type:'pulse',cells:[[1,1]]});
+mult(m,1,-.2);add('Row 2 has been divided by -5.',{}, {type:'change',rows:[1]});
+add('<b>Step 2c:</b> Kill this entry by adding 7 times row 2 to row 3.',{'2,1':BLUE},{type:'pulse',cells:[[2,1]]});
+rep(m,1,7,2);add('The second column is clear below its pivot.',{dim:['0,0','0,1','0,2','0,3','1,1','1,2','1,3','2,1']},{type:'change',rows:[2]});
+add('<b>Step 3a:</b> The first nonzero entry of the last row is a pivot.',{'2,2':RED},{type:'pulse',cells:[[2,2]]});
+add('<b>Step 3b:</b> Divide row 3 by 10 to make it equal to 1.',{'2,2':RED},{type:'pulse',cells:[[2,2]]});
+mult(m,2,.1);add('The matrix is now in <i>row echelon form</i>.',{}, {type:'change',rows:[2]});
+add('To obtain <i>reduced</i> row echelon form, clear the entries above the pivots.',{'0,1':BLUE,'0,2':BLUE,'1,2':BLUE},{type:'pulse',cells:[[0,1],[0,2],[1,2]]});
+rep(m,2,-2,1);rep(m,2,-3,0);add('<b>Last step:</b> Clear the third column using row replacement.',{'1,1':RED,'2,2':RED},{type:'change',rows:[0,1]});
+rep(m,1,-2,0);add('<b>Last step:</b> Clear the second column in the same way.',{'1,1':RED},{type:'change',rows:[0]});
+add('The matrix is now in reduced row echelon form!',{'0,0':RED,'1,1':RED,'2,2':RED},{type:'pulse',cells:[[0,0],[1,1],[2,2]]});
 
-  <!-- ILA slideshow bundle (MathBox + RRMatrix): external/iframes/js/slideshow.js -->
-  <script src="js/slideshow.js"></script>
-  <script>
-  "use strict";
-  // Book palette (same values as js/demo-theme.js; that file needs demo.js's Color)
-  var THEME = { red: '#B5121F', blue: '#385B8A', green: '#376529' };
-
-  // ── Fit the fixed-width stage to the iframe ───────────────────────────────
-  (function() {
-    var stage = document.getElementById('stage');
-    function fit() {
-      var s = Math.min(1, window.innerWidth / 800, window.innerHeight / stage.offsetHeight);
-      stage.style.transform = 'scale(' + s + ')';
-    }
-    window.addEventListener('resize', fit);
-    window.addEventListener('load', fit);
-    fit();
-  })();
-
-  DomReady.ready(function() {
-    var augment, blink, camera, height, mathbox, ortho, three, view, width;
-    ortho = 10000;
-    width = 800;
-    height = 300;
-    mathbox = window.mathbox = mathBox({
-      element: document.getElementById("mathbox"),
-      size: { width: width, height: height },
-      plugins: ['core'],
-      mathbox: { warmup: 2, splash: true, inspect: false },
-      splash: { fancy: true, color: "blue" },
-      camera: { near: ortho / 4, far: ortho * 4, lookAt: -width / 4 }
-    });
-    if (mathbox.fallback) throw "WebGL not supported";
-    three = mathbox.three;
-    three.renderer.setClearColor(new THREE.Color(0xFFFFFF), 1.0);
-    camera = mathbox.camera({
-      proxy: false,
-      position: [0, 0, ortho],
-      fov: Math.atan(height / ortho) * 360 / Math.PI,
-      lookAt: [width / 4, 0, 0]
-    });
-    view = mathbox.cartesian({
-      range: [[-width / 2, width / 2], [-height / 2, height / 2], [-50, 50]],
-      scale: [width, height, 100]
-    });
-    mathbox.set('focus', ortho);
-    window.rrmat = new RRMatrix(3, 4, view, mathbox, { augmentCol: 2, startAugmented: true });
-    window.blink = blink = function(color, entries, times) {
-      var arr = [], delay = 0, last, i;
-      if (!times) times = 2;
-      for (i = 0; i < times; i++) {
-        arr.push({ color: color, transform: "scale(2,2)", entries: entries, duration: 0.4, delay: delay });
-        delay += 0.4;
-        last = { color: "black", transform: "", entries: entries, duration: 0.4, delay: delay };
-        delay += 0.4;
-        arr.push(last);
-      }
-      delete last.color;
-      return arr;
-    };
-    augment = null;
-    rrmat.setMatrix([[0, -7, -4, 2], [2, 4, 6, 12], [3, 1, -1, -2]]);
-    window.slideshow = rrmat.slideshow()
-      .caption("<b>Step 1a:</b> These are the pivots in the first column.")
-      .setStyle(blink(THEME.red, [[1, 0], [2, 0]]))
-      .caption("<b>Step 1a:</b> These are the pivots in the first column. We need to move one of them to the first row.")
-      ["break"]()
-      .setStyle({ color: "black", entries: [[2, 0]], duration: 0.2 })
-      .rowSwap(0, 1)
-      ["break"]()
-      .caption("<b>Step 1b:</b> Make this entry a 1 by dividing by 2.")
-      .setStyle(blink(THEME.red, [[0, 0]], 1))
-      .rowMult(0, 1 / 2)
-      ["break"]()
-      .caption("Let's get rid of this distracting line.")
-      .unAugment()
-      ["break"]()
-      .caption("<b>Step 1c:</b> We kill this entry...")
-      .setStyle(blink(THEME.blue, [[2, 0]], 1))
-      .caption("<b>Step 1c:</b> We kill this entry by subtracting 3 times the first row.")
-      .rowRep(0, -3, 2)
-      .setStyle({ color: "black", entries: [[2, 0]], duration: 0.2 })
-      ["break"]()
-      .caption("Now that the first column is clear except for the pivot in\nthe first row, we can ignore the first row and the first\ncolumn and concentrate on the rest of the matrix.")
-      .setStyle({ color: "rgb(200,200,200)", entries: [[0, 0], [0, 1], [0, 2], [0, 3], [1, 0], [2, 0]], duration: 0.5 })
-      ["break"]()
-      .caption("<b>Step 2a</b> (optional):\nBoth of the remaining entries in\nthe second column are pivots.")
-      .setStyle(blink(THEME.red, [[1, 1], [2, 1]]))
-      ["break"]()
-      .caption("<b>Step 2a</b> (optional):\nWe'll use the bottom entry as our pivot...")
-      .setStyle({ color: "black", entries: [[1, 1]], duration: 1 })
-      .caption("<b>Step 2a</b> (optional):\nWe'll use the bottom entry as our pivot,\nso we have to switch rows.")
-      .rowSwap(1, 2)
-      ["break"]()
-      .caption("<b>Step 2b:</b> Divide row 2 by -5 to make this pivot a 1.")
-      .rowMult(1, -1 / 5)
-      .caption("<b>Step 2b:</b> Divide row 2 by -5 to make this pivot a 1.\n(The other entries in this row are divisible by 5; that's why we\nused this row as the pivot row.)")
-      ["break"]()
-      .caption("<b>Step 2c:</b> To kill this entry...")
-      .setStyle(blink(THEME.blue, [[2, 1]], 1))
-      .caption("<b>Step 2c:</b>\nTo kill this entry, we add 7 times row 2 to row 3.")
-      .rowRep(1, 7, 2)
-      .setStyle({ color: "black", entries: [[2, 1]], duration: 0.2 })
-      ["break"]()
-      .caption("Now the second column (the part we care about) is clear\nexcept for the pivot in the pivot, so we can ignore the\nsecond column and second row.")
-      .setStyle({ color: "rgb(200,200,200)", entries: [[1, 1], [1, 2], [1, 3], [2, 1]], duration: 1 })
-      ["break"]()
-      .caption("<b>Step 3a:</b>\nThe first nonzero entry of the last row is a pivot.")
-      .setStyle(blink(THEME.red, [[2, 2]]))
-      ["break"]()
-      .caption("<b>Step 3b:</b> We divide by 10 to make it equal to 1.")
-      .rowMult(2, 1 / 10)
-      ["break"]()
-      .caption("Notice that the matrix is now in <i>row echelon form</i>.")
-      // (The ILA source listed duplicate keys here; this is the style that took effect.)
-      .setStyle([{
-        color: "black", entries: [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]], duration: 1
-      }])
-      ["break"]()
-      .caption("To put the matrix in <i>reduced</i> row echelon form, we\nneed to clear the entries in\n<span style=\"color: " + THEME.blue + ";\">blue</span>.")
-      .setStyle([{ color: "black", entries: [[0, 0], [1, 1], [2, 2]], duration: 1 }]
-                .concat(blink(THEME.blue, [[0, 1], [0, 2], [1, 2]], 1)))
-      ["break"]()
-      .caption("<b>Last step:</b>\nWe do this by taking advantage of the pivots in each column\nand doing row replacement.")
-      .setStyle(blink(THEME.red, [[1, 1], [2, 2]]))
-      ["break"]()
-      .caption("<b>Last step:</b> First we clear the third column...")
-      .setStyle([{ color: "black", entries: [[0, 1], [1, 1]], duration: 1 }]
-                .concat(blink(THEME.red, [[2, 2]], 1)).concat(blink(THEME.blue, [[0, 2], [1, 2]], 1)))
-      .caption("<b>Last step:</b>\nFirst we clear the third column using row replacement.")
-      .rowRep(2, -2, 1)
-      .rowRep(2, -3, 0)
-      ["break"]()
-      .caption("<b>Last step:</b> Then we clear the second column...")
-      .setStyle([{ color: "black", entries: [[0, 2], [1, 2], [2, 2]], duration: 1 }]
-                .concat(blink(THEME.red, [[1, 1]], 1)).concat(blink(THEME.blue, [[0, 1]], 1)))
-      .caption("<b>Last step:</b>\nThen we clear the second column in the same way.")
-      .rowRep(1, -2, 0)
-      ["break"]()
-      .caption("The matrix is now in reduced row echelon form!")
-      .setStyle([{
-        color: THEME.red, entries: [[0, 0], [1, 1], [2, 2]], duration: 1
-      }])
-      ["break"]()
-      .caption("Add back the divider...")
-      .reAugment()
-      .caption("Add back the divider, and we're done!")
-      .setStyle({
-        transform: "rotate(360deg)",
-        entries: [[0, 0], [0, 1], [0, 2], [0, 3], [1, 0], [1, 1], [1, 2], [1, 3], [2, 0], [2, 1], [2, 2], [2, 3]],
-        duration: 1.5,
-        timing: 'linear'
-      })
-      ["break"]();
-
-    document.querySelector(".my-turn button").onclick = function() {
-      var mat = slideshow.states[0].matrix, rows = [], i, j, row, nd, ops, str;
-      for (i = 0; i < mat.length; i++) {
-        row = [];
-        for (j = 0; j < mat[0].length; j++) {
-          nd = RRMatrix.approxFraction(mat[i][j]);
-          row.push(nd[1] !== 1 ? nd[0] + "%2F" + nd[1] : String(nd[0]));
-        }
-        rows.push(row.join(","));
-      }
-      function getOps(slide) {
-        if (slide.slides) {
-          var ret = [];
-          for (var k = 0; k < slide.slides.length; k++) ret = ret.concat(getOps(slide.slides[k]));
-          return ret;
-        }
-        return slide.data.shortOp ? [slide.data.shortOp] : [];
-      }
-      ops = [];
-      for (i = 0; i < slideshow.currentSlideNum; i++) ops = ops.concat(getOps(slideshow.slides[i]));
-      str = "rrinter.html?mat=" + rows.join(":") + "&ops=" + ops.join(",") + "&cur=" + ops.length;
-      if (augment != null) str += "&augment=" + augment;
-      return window.open(str);
-    };
-
-    // ── WCAG 2.1.1: make the slideshow's span controls keyboard-operable ────
-    [['.prev-button', 'Previous step'], ['.reload-button', 'Restart'], ['.next-button', 'Next step']]
-      .forEach(function(a) {
-        var icon = document.querySelector(a[0]);
-        if (!icon) return;
-        var btn = icon.closest('.control-button') || icon;
-        btn.setAttribute('role', 'button');
-        btn.setAttribute('tabindex', '0');
-        btn.setAttribute('aria-label', a[1]);
-        function update() {
-          btn.setAttribute('aria-disabled', icon.classList.contains('inactive') ? 'true' : 'false');
-        }
-        update();
-        new MutationObserver(update).observe(icon, { attributes: true, attributeFilter: ['class'] });
-        btn.addEventListener('keydown', function(e) {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            icon.click();
-          }
-        });
-      });
-  }); // end DomReady.ready
-  </script>
-</body>
-</html>
+var at=0,body=document.getElementById('matrix-body'),caption=document.querySelector('.caption'),pages=document.querySelector('.pages'),status=document.getElementById('step-status');
+var prev=document.getElementById('prev-control'),reload=document.getElementById('reload-control'),next=document.getElementById('next-control');
+var cells=[[],[],[]],mathCache=new Map(),ready=false,reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,busy=false;
+function makeTable(){for(var r=0;r<3;r++){var tr=document.createElement('tr');for(var c=0;c<4;c++){var td=document.createElement('td');if(c===3)td.className='aug';tr.appendChild(td);cells[r][c]=td;}body.appendChild(tr);}}
+function displayValue(v){if(Math.abs(v)<1e-10)v=0;return String(Math.round(v));}
+function colorFor(s,r,c){var k=r+','+c;if(s.hi[k])return s.hi[k];if(s.hi.dim&&s.hi.dim.indexOf(k)>=0)return DIM;return '';}
+function buildMathCache(){var values=[];steps.forEach(function(s){for(var r=0;r<3;r++)for(var c=0;c<4;c++){var v=displayValue(s.m[r][c]);if(values.indexOf(v)<0)values.push(v);}});return mathJaxReady.then(function(){return Promise.all(values.map(function(v){MathJax.texReset();return MathJax.tex2chtmlPromise(v,{display:false}).then(function(node){mathCache.set(v,node);});}));});}
+function writeState(s){for(var r=0;r<3;r++)for(var c=0;c<4;c++){var td=cells[r][c],v=displayValue(s.m[r][c]);if(td.dataset.value!==v){td.replaceChildren(mathCache.get(v).cloneNode(true));td.dataset.value=v;}td.style.color=colorFor(s,r,c);}}
+function updateControls(){prev.disabled=!ready||busy||at===0;reload.disabled=!ready||busy||at===0;next.disabled=!ready||busy||at===steps.length-1;prev.querySelector('.icon-arrow').classList.toggle('inactive',prev.disabled);reload.querySelector('.icon-repeat').classList.toggle('inactive',reload.disabled);next.querySelector('.icon-arrow').classList.toggle('inactive',next.disabled);pages.textContent=(at+1)+' / '+steps.length;}
+function showText(){var s=steps[at];caption.innerHTML=s.caption;updateControls();status.textContent='Step '+(at+1)+' of '+steps.length+'. '+caption.textContent;}
+function runAnimation(el,frames,opts){if(reduced||!el.animate)return Promise.resolve();return el.animate(frames,opts).finished.catch(function(){});}
+function makeRowGhost(row){
+  var tr=cells[row][0].parentNode,rr=tr.getBoundingClientRect(),ghost=document.createElement('div'),widths=[];
+  ghost.className='swap-ghost';ghost.setAttribute('aria-hidden','true');ghost.style.left=rr.left+'px';ghost.style.top=rr.top+'px';ghost.style.width=rr.width+'px';ghost.style.height=rr.height+'px';
+  for(var c=0;c<4;c++)widths.push(cells[row][c].getBoundingClientRect().width+'px');ghost.style.gridTemplateColumns=widths.join(' ');
+  for(var c=0;c<4;c++){var gc=document.createElement('div');gc.className='gcell'+(c===3?' aug':'');gc.style.color=cells[row][c].style.color;gc.appendChild(cells[row][c].firstElementChild.cloneNode(true));ghost.appendChild(gc);}
+  document.body.appendChild(ghost);return {el:ghost,rect:rr,tr:tr};
+}
+function animateSwap(after,rows){
+  if(reduced){writeState(after);return Promise.resolve();}
+  var a=rows[0],b=rows[1],ga=makeRowGhost(a),gb=makeRowGhost(b),delta=gb.rect.top-ga.rect.top;
+  ga.tr.classList.add('swap-hidden');gb.tr.classList.add('swap-hidden');writeState(after);
+  return Promise.all([
+    runAnimation(ga.el,[{transform:'translateY(0)'},{transform:'translateY('+delta+'px)'}],{duration:650,easing:'ease-in-out',fill:'forwards'}),
+    runAnimation(gb.el,[{transform:'translateY(0)'},{transform:'translateY('+(-delta)+'px)'}],{duration:650,easing:'ease-in-out',fill:'forwards'})
+  ]).then(function(){ga.el.remove();gb.el.remove();ga.tr.classList.remove('swap-hidden');gb.tr.classList.remove('swap-hidden');});
+}
+function animateTransition(fromIndex,toIndex){
+  var before=steps[fromIndex],after=steps[toIndex],op=toIndex>fromIndex?after.op:before.op;
+  if(op&&op.type==='swap'&&op.rows)return animateSwap(after,op.rows);
+  writeState(after);if(reduced||!op)return Promise.resolve();
+  if(op.type==='change'&&op.rows){var jobs=[];op.rows.forEach(function(r){for(var c=0;c<4;c++)if(before.m[r][c]!==after.m[r][c])jobs.push(runAnimation(cells[r][c],[{opacity:.25,transform:'scale(.82)'},{opacity:1,transform:'scale(1)'}],{duration:420,easing:'ease-out'}));});return Promise.all(jobs);}
+  if(op.type==='pulse'&&op.cells)return Promise.all(op.cells.map(function(rc){return runAnimation(cells[rc[0]][rc[1]],[{transform:'scale(1)'},{transform:'scale(1.5)'},{transform:'scale(1)'}],{duration:650,easing:'ease-in-out'});}));
+  return Promise.resolve();
+}
+function go(n){if(!ready||busy||n<0||n>=steps.length||n===at)return;var old=at;at=n;busy=true;showText();animateTransition(old,at).then(function(){busy=false;updateControls();});}
+prev.addEventListener('click',function(){go(at-1);});next.addEventListener('click',function(){go(at+1);});reload.addEventListener('click',function(){go(0);});
+document.querySelector('.my-turn button').addEventListener('click',function(){window.open('rrinter-if.html?mat=0,-7,-4,2:2,4,6,12:3,1,-1,-2','_blank');});
+makeTable();updateControls();buildMathCache().then(function(){writeState(steps[0]);ready=true;showText();}).catch(function(err){console.error('Matrix MathJax preload failed:',err);});
+</script></body></html>

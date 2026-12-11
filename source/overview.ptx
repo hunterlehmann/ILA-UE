@@ -567,7 +567,7 @@ the license is included in gfdl.xml.
             <caption>A demo showing the fitting of a quadratic to a set of data points in the plane.</caption>
             <interactive xml:id="demo-bestfit-implicit"
              iframe="iframes/bestfit-implicit-if.html?func=x^2+A*y^2+B*x*y+C*x+D*y+EE&amp;v1=0,2&amp;v2=2,1&amp;v3=1,-1&amp;v4=-1,-2&amp;v5=-3,1&amp;v6=-1,1&amp;range=5&amp;rangez=25&amp;camera1=-2.14,.814,1.69"
-             width="90%" aspect="2:1">
+             width="90%" aspect="4:3">
              <shortdescription>
                 Demo with two panels: the left shows a set of points in the plane with an interpolating quadratic surface, and the right shows the curve of best fit in the plane
              </shortdescription>

@@ -130,7 +130,7 @@
           The <url href="/ila/1553">version for math 1553</url> is fine-tuned to contain only the material covered in Math 1553 at Georgia Tech.
         </li>
       </ul>
-      The section numbering is consistent across versions.  This explains why Section 6.3 does not exist in the Math 1553 version, for example.
+      The section numbering is <em>not</em> consistent across versions.  In the version for math 1553, some sections are omitted, and the numbering of subsequent sections in the chapter is adjusted accordingly.  For example, section 5.6 in the master version is section 5.5 in the version for math 1553.
     </p>
 
     <p component="default">
