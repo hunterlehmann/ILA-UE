@@ -42,7 +42,7 @@ lang: "en-US",
 <meta name="twitter:description" content="An introduction to matrix algebra with an emphasis on geometric intuition.">
 <meta property="og:description" content="An introduction to matrix algebra with an emphasis on geometric intuition.">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.58"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.58"></script><!--** eBookCongig is necessary to configure interactive       **-->
 <!--** Runestone components to run locally in reader's browser **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
@@ -64,14 +64,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.4';
+eBookConfig.runestone_version = '8.4.5';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><link rel="icon" type="image/png" sizes="32x32" href="external/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="external/favicon/favicon-16x16.png">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
@@ -887,7 +887,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 \end{pmatrix}\text{.}
 \end{align*}
 </div>
-<div class="para">This is true if and only if <span class="process-math">\(A\)</span> has a <a href="sec-row-reduction.html#defn-pivot-pos" class="xref" data-knowl="./knowl/xref/defn-pivot-pos.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.15: Pivots">pivot position</a> in every column.</div>
+<div class="para">This is true if and only if <span class="process-math">\(A\)</span> has a <a href="sec-row-reduction.html#defn-pivot-pos" class="xref" data-knowl="./knowl/xref/defn-pivot-pos.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.14: Pivots">pivot position</a> in every column.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#linindep-matrix-cols-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="linindep-matrix-cols-4">Solving the matrix equatiion <span class="process-math">\(Ax=0\)</span> will either verify that the columns <span class="process-math">\(v_1,v_2,\ldots,v_k\)</span> are linearly independent, or will produce a linear dependence relation by substituting any nonzero values for the free variables.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#linindep-matrix-cols-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1496,7 +1496,7 @@ x_1\begin{pmatrix}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Proof 2.5.25.1"><a tabindex="-1" href="#linindep-pivot-cols-2" title="Copy heading and permalink for Proof 2.5.25.1" aria-label="Copy heading and permalink for Proof 2.5.25.1">🔗</a></div>
 </article></details>
-<div class="para" id="subsec-linear-dependence-and-free-variables-4">Note that it is necessary to row reduce <span class="process-math">\(A\)</span> to find which are its <a href="sec-row-reduction.html#defn-pivot-pos" class="xref" data-knowl="./knowl/xref/defn-pivot-pos.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.15: Pivots">pivot columns</a>.  However, the span of the columns of the row reduced matrix is generally <em class="emphasis">not</em> equal to the span of the columns of <span class="process-math">\(A\text{:}\)</span> one must use the pivot columns of the <em class="emphasis">original</em> matrix.  See <a href="sec-dimension.html#dimension-basis-colspace" class="xref" data-knowl="./knowl/xref/dimension-basis-colspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.10">Theorem 10 of Section 2.7</a> for a restatement of the above theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-dependence-and-free-variables-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-linear-dependence-and-free-variables-4">Note that it is necessary to row reduce <span class="process-math">\(A\)</span> to find which are its <a href="sec-row-reduction.html#defn-pivot-pos" class="xref" data-knowl="./knowl/xref/defn-pivot-pos.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.14: Pivots">pivot columns</a>.  However, the span of the columns of the row reduced matrix is generally <em class="emphasis">not</em> equal to the span of the columns of <span class="process-math">\(A\text{:}\)</span> one must use the pivot columns of the <em class="emphasis">original</em> matrix.  See <a href="sec-dimension.html#dimension-basis-colspace" class="xref" data-knowl="./knowl/xref/dimension-basis-colspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.10">Theorem 10 of Section 2.7</a> for a restatement of the above theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-dependence-and-free-variables-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <details id="subsec-linear-dependence-and-free-variables-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.5.26</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>

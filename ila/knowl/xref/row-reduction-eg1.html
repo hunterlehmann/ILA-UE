@@ -38,10 +38,148 @@
 <h3 class="heading">
 <span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;">
-<img src="generated/latex-image/img-row-reduction-long-example.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="img-row-reduction-long-example-description" style="width: 88.89%; margin-left: 5.56%;">
-<div class="para" id="img-row-reduction-long-example-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-row-reduction-long-example-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{align*}
+\left[\begin{array}{rrr|r}
+\mhb{\boxed{0}} &amp; -7 &amp; -4 &amp; 2 \\
+2 &amp; 4 &amp; 6 &amp; 12 \\
+3 &amp; 1 &amp; -1 &amp; -2
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Step 1a: Row swap to make this nonzero.}}\\
+\amp R_1 \longleftrightarrow R_2
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+\mhb{\boxed{\mh{2}}} &amp; 4 &amp; 6 &amp; 12 \\
+0 &amp; -7 &amp; -4 &amp; 2 \\
+3 &amp; 1 &amp; -1 &amp; -2
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Step 1b: Scale to make this }1\text{.}}\\
+\amp R_1 = R_1 \div 2
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+\mh{1} &amp; 2 &amp; 3 &amp; 6 \\
+0 &amp; -7 &amp; -4 &amp; 2 \\
+\mhb{\boxed{3}} &amp; 1 &amp; -1 &amp; -2
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Step 1c: Subtract a multiple of}}\\
+\amp \mhb{\text{the first row to clear this.}}\\
+\amp R_3 = R_3 - 3R_1
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+1 &amp; 2 &amp; 3 &amp; 6 \\
+0 &amp; -7 &amp; -4 &amp; 2 \\
+\mh{0} &amp; -5 &amp; -10 &amp; -20
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Optional: swap rows }2\text{ and }3}\\
+\amp \mhb{\text{to make Step 2b easier next.}}\\
+\amp R_2 \longleftrightarrow R_3
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+1 &amp; 2 &amp; 3 &amp; 6 \\
+0 &amp; \mhb{\boxed{-5}} &amp; -10 &amp; -20 \\
+0 &amp; -7 &amp; -4 &amp; 2
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Step 2a: This is already nonzero.}}\\
+\amp \mhb{\text{Step 2b: Scale to make this }1\text{.}}\\
+\amp R_2 = R_2 \div (-5)
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+1 &amp; 2 &amp; 3 &amp; 6 \\
+0 &amp; \mh{1} &amp; 2 &amp; 4 \\
+0 &amp; \mhb{\boxed{-7}} &amp; -4 &amp; 2
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Note how Step 2b doesn't create fractions.}}\\
+\amp \mhb{\text{Step 2c: Add }7\text{ times the second row}}\\
+\amp \mhb{\text{to clear this.}}\\
+\amp R_3 = R_3 + 7R_2
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+1 &amp; 2 &amp; 3 &amp; 6 \\
+0 &amp; 1 &amp; 2 &amp; 4 \\
+0 &amp; \mh{0} &amp; \mhb{\boxed{10}} &amp; 30
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Step 3a: This is already nonzero.}}\\
+\amp \mhb{\text{Step 3b: Scale to make this }1\text{.}}\\
+\amp R_3 = R_3 \div 10
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+1 &amp; 2 &amp; \mhb{\boxed{3}} &amp; 6 \\
+0 &amp; 1 &amp; \mhb{\boxed{2}} &amp; 4 \\
+0 &amp; 0 &amp; \mh{1} &amp; 3
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Last step: add multiples of}}\\
+\amp \mhb{\text{the third row to clear these.}}\\
+\amp R_2 = R_2 - 2R_3
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+1 &amp; 2 &amp; 3 &amp; 6 \\
+0 &amp; 1 &amp; \mh{0} &amp; -2 \\
+0 &amp; 0 &amp; 1 &amp; 3
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp R_1 = R_1 - 3R_3
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+1 &amp; \mhb{\boxed{2}} &amp; \mh{0} &amp; -3 \\
+0 &amp; 1 &amp; 0 &amp; -2 \\
+0 &amp; 0 &amp; 1 &amp; 3
+\end{array}\right]
+\amp
+\amp
+\amp
+\begin{aligned}
+\amp \mhb{\text{Last step: add }-2\text{ times}}\\
+\amp \mhb{\text{the second row to clear this.}}\\
+\amp R_1 = R_1 - 2R_2
+\end{aligned}\\
+\left[\begin{array}{rrr|r}
+1 &amp; \mh{0} &amp; 0 &amp; 1 \\
+0 &amp; 1 &amp; 0 &amp; -2 \\
+0 &amp; 0 &amp; 1 &amp; 3
+\end{array}\right]
+\amp
+\amp
+\amp
+{}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#row-reduction-eg1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical">
 <div class="para">The reduced row echelon form of the matrix is</div>
@@ -64,14 +202,7 @@ x \amp {} \amp {} \amp {} \amp {} \amp {}={} \amp 1 \amp {} \\
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#row-reduction-eg1-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<figure class="figure figure-like"><div class="interactive-iframe-container">
-<iframe src="external/iframes/rowred2-if.html" id="demo-row-red-animation" style="width:540px; height:405px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="demo-row-red-animation-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="demo-row-red-animation-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#demo-row-red-animation-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
-<div class="interactive-iframe-container__opener"><a href="demo-row-red-animation.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.14<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Animated slideshow of the row reduction in this example.<div class="autopermalink" aria-hidden="true" data-description="Figure 1.2.14"><a tabindex="-1" href="#row-reduction-eg1-2-3" title="Copy heading and permalink for Figure 1.2.14" aria-label="Copy heading and permalink for Figure 1.2.14">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Solution 1.2.13.1"><a tabindex="-1" href="#row-reduction-eg1-2" title="Copy heading and permalink for Solution 1.2.13.1" aria-label="Copy heading and permalink for Solution 1.2.13.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.2.13.1"><a tabindex="-1" href="#row-reduction-eg1-2" title="Copy heading and permalink for Solution 1.2.13.1" aria-label="Copy heading and permalink for Solution 1.2.13.1">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 1.2.13"><a tabindex="-1" href="#row-reduction-eg1" title="Copy heading and permalink for Example 1.2.13" aria-label="Copy heading and permalink for Example 1.2.13">🔗</a></div>
 </article><span class="incontext"><a class="internal" href="sec-row-reduction.html#row-reduction-eg1">In Context</a></span>
