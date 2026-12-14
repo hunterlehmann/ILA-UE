@@ -114,12 +114,11 @@ z \amp {}={} \amp z \amp {}
                     width="90%"
                     aspect="4:3">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Plot showing two planes and their line of intersection, the solution set of the linear system.
           </shortdescription>
           <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
             <p>
-              
+              Plot of the planes <m>2x+y+12=1</m> and <m>x+2y+9z=-1</m> along with their intersection, the line of solutions to the linear system.  The line has a unique solution for every value of <m>z</m>. 
             </p>
           </description>
           <instructions>
@@ -278,14 +277,8 @@ x_3 \amp {}={} \amp -1 - 4x_4 \amp .
                     width="90%"
                     aspect="4:3">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Plot of a plane with two parameters.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
               Move the sliders to change the parameterized point.
@@ -339,6 +332,8 @@ x_3 \amp {}={} \amp -1 - 4x_4 \amp .
     </ol>
     </p>
   </subsection>
+
+
 <exercises>
   <exercise>
     <statement correct="no">
@@ -424,38 +419,66 @@ x_3 \amp {}={} \amp -1 - 4x_4 \amp .
     <solution>
       <p>
         <md>
-          <mrow>\left(\begin{array}{rrr|r}-5 \amp 6 \amp -5 \amp 17</mrow>
-          <mrow>0 \amp 2 \amp 0 \amp 4</mrow>
-          <mrow>-2 \amp 2 \amp -2 \amp 6\end{array}\right)
-            \amp
-              \xrightarrow[]{R_1 \leftrightarrow R_3}
-              \left(\begin{array}{rrr|r}-2 \amp 2 \amp -2 \amp 6</mrow>
-          <mrow>0 \amp 2 \amp 0 \amp 4</mrow>
-          <mrow>-5 \amp 6 \amp -5 \amp 17\end{array}\right)
-              \xrightarrow[]{R_1 = \frac{-R_1}{2}}
-              \left(\begin{array}{rrr|r}1 \amp -1 \amp 1 \amp -3</mrow>
-          <mrow>0 \amp 2 \amp 0 \amp 4</mrow>
-          <mrow>-5 \amp 6 \amp -5 \amp 17\end{array}\right)</mrow>
-          <mrow>\amp
-              \xrightarrow[]{R_3= R_3 + 5R_1} \left(\begin{array}{rrr|r}1 \amp -1 \amp 1 \amp -3</mrow>
-          <mrow>0 \amp 2 \amp 0 \amp 4</mrow>
-          <mrow>0 \amp 1 \amp 0 \amp 2\end{array}\right)
-              \xrightarrow[]{R_2 = \frac{R_2}{2}} \left(\begin{array}{rrr|r}1 \amp -1 \amp 1 \amp -3</mrow>
-          <mrow>0 \amp 1 \amp 0 \amp 2</mrow>
-          <mrow>0 \amp 1 \amp 0 \amp 2\end{array}\right)</mrow>
-          <mrow>\amp
-              \xrightarrow[]{R_3 = R_3 - R_2}
-              \left(\begin{array}{rrr|r}1 \amp 0 \amp 1 \amp -1</mrow>
-          <mrow>0 \amp 1 \amp 0 \amp 2</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow>
+          <mrow>
+            \left(\begin{array}{rrr|r}
+              -5 \amp 6 \amp -5 \amp 17 \\
+              0 \amp 2 \amp  0 \amp 4 \\
+              -2 \amp 2 \amp -2 \amp 6
+            \end{array}\right)
+            \xrightarrow[]{R_1 \leftrightarrow R_3} \amp
+            \left(\begin{array}{rrr|r}
+              -2 \amp 2 \amp -2 \amp 6 \\
+              0 \amp 2 \amp  0 \amp 4 \\
+              -5 \amp 6 \amp -5 \amp 17
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_1 = \frac{-R_1}{2}} \amp
+            \left(\begin{array}{rrr|r}
+              1 \amp -1 \amp 1 \amp -3 \\
+              0 \amp  2 \amp 0 \amp  4 \\
+            -5 \amp  6 \amp -5 \amp 17
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_3 = R_3 + 5R_1} \amp
+            \left(\begin{array}{rrr|r}
+              1 \amp -1 \amp 1 \amp -3 \\
+              0 \amp  2 \amp 0 \amp  4 \\
+              0 \amp  1 \amp 0 \amp  2
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_2 = \frac{R_2}{2}} \amp
+            \left(\begin{array}{rrr|r}
+              1 \amp -1 \amp 1 \amp -3 \\
+              0 \amp  1 \amp 0 \amp  2 \\
+              0 \amp  1 \amp 0 \amp  2
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_3 = R_3 - R_2} \amp
+            \left(\begin{array}{rrr|r}
+              1 \amp -1 \amp 1 \amp -3 \\
+              0 \amp  1 \amp 0 \amp  2 \\
+              0 \amp  0 \amp 0 \amp  0
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_1 = R_1 + R_2} \amp
+            \left(\begin{array}{rrr|r}
+              1 \amp 0 \amp 1 \amp -1 \\
+              0 \amp 1 \amp 0 \amp  2 \\
+              0 \amp 0 \amp 0 \amp  0
+            \end{array}\right)
+          </mrow>
         </md>
         The first two columns are the pivot columns, so the system is
           consistent and <m>x_3</m> is free.  The first equation is
           <m>x_1 + x_3 = -1</m> and the second is <m>x_2 = 2</m>, so
-        <md><mrow>x_1 = -1-x_3, \qquad x_2 = 2, \qquad x_3 = x_3 \quad \textup{
-              (<m>x_3</m> any real number)}</mrow></md>.
-        Equivalently, \
-          <m>(x_1, x_2, x_3) = (-1 - x_3, \ 2, \ x_3) \ \textup{ where</m>x_3<m>is any real number}.</m>
+        <md><mrow>x_1 = -1-x_3, \qquad x_2 = 2, \qquad x_3 = x_3 \quad (x_3\textup{ any real number)}</mrow></md>.
+        Equivalently, 
+          <md>(x_1, x_2, x_3) = (-1 - x_3, \ 2, \ x_3)</md>  where <m>x_3</m> is any real number.
       </p>
     </solution>
   </exercise>
@@ -481,8 +504,12 @@ x_3 \amp {}={} \amp -1 - 4x_4 \amp .
         Putting the free variables to the right hand side in the equations
         <m>x_1 - 2x_2 - 2x_4 + 4x_5 = 3</m> and <m>x_3-2x_4+3x_5 = 1</m>, we get the
         equations below where <m>x_2</m>, <m>x_4</m>, and <m>x_5</m> are any real numbers:
-        <md><mrow>x_1 = 3 + 2x_2 + 2x_4 -4x_5 \qquad x_2 = x_2 \qquad x_3 = 1 + 2x_4 -
-          3x_5 \qquad x_4 = x_4 \qquad x_5 = x_5</mrow></md>.
+        <md>
+          <mrow>x_1 \amp = 3 + 2x_2 + 2x_4 -4x_5 </mrow>
+          <mrow> x_2 \amp = x_2 </mrow>
+          <mrow> x_3 \amp = 1 + 2x_4 -3x_5 </mrow>
+          <mrow> x_4 \amp = x_4 </mrow>
+          <mrow> x_5 \amp = x_5</mrow></md>.
         Equivalently,
         <md><mrow>(x_1, x_2, x_3, x_4, x_5) = (3 + 2x_2 + 2x_4 -4x_5, \ x_2, \ 1 +
           2x_4 - 3x_5, \ x_4, \ x_5)</mrow></md>
@@ -507,43 +534,71 @@ x_3 \amp {}={} \amp -1 - 4x_4 \amp .
     <solution>
       <p>
         <md>
-          <mrow>\left(\begin{array}{rrrr|r}1 \amp 1 \amp -2 \amp 3 \amp 4</mrow>
-          <mrow>-2 \amp 3 \amp 0 \amp 1 \amp 1</mrow>
-          <mrow>3 \amp 8 \amp -10 \amp 16 \amp 21</mrow>
-          <mrow>-5 \amp 5 \amp 2 \amp -1 \amp -2\end{array}\right)
-            \xrightarrow[R_3 = R_3 -3R_1, \ R_4 = R_4 + 5R_1]{R_2 = R_2 + 2R_1}
+          <mrow>
+           { \small
+            \left(\begin{array}{rrrr|r}
+              1 \amp 1 \amp -2 \amp 3 \amp 4 \\
+              -2 \amp 3 \amp 0 \amp 1 \amp 1 \\
+              3 \amp 8 \amp -10 \amp 16 \amp 21 \\
+              -5 \amp 5 \amp 2 \amp -1 \amp -2
+            \end{array}\right)}
+            \xrightarrow[
+    R_4 = R_4 + 5R_1]{
+  \substack{
+    R_2 = R_2 + 2R_1 \\
+    R_3 = R_3 - 3R_1
+  }
+}
             \amp
-              \left(\begin{array}{rrrr|r}1 \amp 1 \amp -2 \amp 3 \amp 4</mrow>
-          <mrow>0 \amp 5 \amp -4 \amp 7 \amp 9</mrow>
-          <mrow>0 \amp 5 \amp -4 \amp 7 \amp 9</mrow>
-          <mrow>0 \amp 10 \amp -8 \amp 14 \amp 18\end{array}\right)</mrow>
-          <mrow>\xrightarrow[R_4 = R_4 - 2R_2]{R_3 = R_3 - R_2}
+            \small
+            \left(\begin{array}{rrrr|r}
+              1 \amp 1 \amp -2 \amp 3 \amp 4 \\
+              0 \amp 5 \amp -4 \amp 7 \amp 9 \\
+              0 \amp 5 \amp -4 \amp 7 \amp 9 \\
+              0 \amp 10 \amp -8 \amp 14 \amp 18
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[R_4 = R_4 - 2R_2]
+              {R_3 = R_3 - R_2}
             \amp
-              \left(\begin{array}{rrrr|r}1 \amp 1 \amp -2 \amp 3 \amp 4</mrow>
-          <mrow>0 \amp 5 \amp -4 \amp 7 \amp 9</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 0 \amp 0</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow>
-          <mrow>\xrightarrow[]{R_2 = R_2/5}
+            \small
+            \left(\begin{array}{rrrr|r}
+              1 \amp 1 \amp -2 \amp 3 \amp 4 \\
+              0 \amp 5 \amp -4 \amp 7 \amp 9 \\
+              0 \amp 0 \amp 0 \amp 0 \amp 0 \\
+              0 \amp 0 \amp 0 \amp 0 \amp 0
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_2 = R_2/5}
+            \amp \small
+            \left(\begin{array}{rrrr|r}
+              1 \amp 1 \amp -2 \amp 3 \amp 4 \\
+              0 \amp 1 \amp -4/5 \amp 7/5 \amp 9/5 \\
+              0 \amp 0 \amp 0 \amp 0 \amp 0 \\
+              0 \amp 0 \amp 0 \amp 0 \amp 0
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_1 = R_1 - R_2}
             \amp
-              \left(\begin{array}{rrrr|r}1 \amp 1 \amp -2 \amp 3 \amp 4</mrow>
-          <mrow>0 \amp 1 \amp -4/5 \amp 7/5 \amp 9/5</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 0 \amp 0</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow>
-          <mrow>\xrightarrow[]{R_1 = R_1 - R_2}
-            \amp
-              \left(\begin{array}{rrrr|r}1 \amp 0 \amp -6/5 \amp 8/5 \amp 11/5</mrow>
-          <mrow>0 \amp 1 \amp -4/5 \amp 7/5 \amp 9/5</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 0 \amp 0</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow>
+            {\small\left(\begin{array}{rrrr|r}
+              1 \amp 0 \amp -6/5 \amp 8/5 \amp 11/5 \\
+              0 \amp 1 \amp -4/5 \amp 7/5 \amp 9/5 \\
+              0 \amp 0 \amp 0 \amp 0 \amp 0 \\
+              0 \amp 0 \amp 0 \amp 0 \amp 0
+            \end{array}\right)}
+          </mrow>
         </md>.
         The system is consistent, with free variables <m>x_3</m> and <m>x_4</m>:
-        <md><mrow>x_1 = \dfrac{11}{5} + \dfrac{6}{5} x_3 - \dfrac{8}{5} x_4
-            \qquad
-            x_2 = \dfrac{9}{5} + \dfrac{4}{5} x_2 - \dfrac{7}{5} x_4
-            \qquad
-            x_3 = x_3
-            \qquad
-            x_4 = x_4</mrow></md>.
+        <md><mrow>x_1 \amp = \dfrac{11}{5} + \dfrac{6}{5} x_3 - \dfrac{8}{5} x_4
+        </mrow><mrow>
+            x_2 \amp = \dfrac{9}{5} + \dfrac{4}{5} x_2 - \dfrac{7}{5} x_4
+        </mrow><mrow>
+            x_3 \amp = x_3
+        </mrow><mrow>
+            x_4 \amp = x_4</mrow></md>.
       </p>
     </solution>
   </exercise>
@@ -599,6 +654,9 @@ x_3 \amp {}={} \amp -1 - 4x_4 \amp .
           so that the system of equations is inconsistent.</p>
       </statement>
       <solution>
+      <p>
+        <md><mrow>\left(\begin{array}{rr|r}3 \amp -2 \amp 4 \\ 6 \amp h \amp k\end{array}\right) \xrightarrow[]{R_2=R_2-2R_1} \left(\begin{array}{rr|r}3 \amp -2 \amp 4 \\ 0 \amp h+4 \amp k-8\end{array}\right)</mrow></md>.
+      </p>
         <p>
           The system is inconsistent if and only if the right
             column is a pivot column.  Therefore, we need <m>h+4 = 0</m> and
@@ -619,19 +677,14 @@ x_3 \amp {}={} \amp -1 - 4x_4 \amp .
             variable AND the rightmost column cannot be a pivot colum, so the
             entire second row above must be zero.  Thus <m>h+4=0</m> and <m>k-8=0</m>.
           <md><mrow>h= -4 \qquad k = 8</mrow></md>.
-          *** In both parts, we are finding <m>h</m> and <m>k</m> so that the lines
+          In both parts, we are finding <m>h</m> and <m>k</m> so that the lines
             given by each equation are parallel.  In (a), we solve so that we
-            get two \textit{different} parallel lines.  In (b), each equation
-            gives the \textit{same} line since the second row is two times the
+            get two <em>different</em> parallel lines.  In (b), each equation
+            gives the <em>same</em> line since the second row is two times the
             first row.
         </p>
       </solution>
     </task>
-    <solution>
-      <p>
-        <md><mrow>\left(\begin{array}{rr|r}3 \amp -2 \amp 4 \\ 6 \amp h \amp k\end{array}\right) \xrightarrow[]{R_2=R_2-2R_1} \left(\begin{array}{rr|r}3 \amp -2 \amp 4 \\ 0 \amp h+4 \amp k-8\end{array}\right)</mrow></md>.
-      </p>
-    </solution>
   </exercise>
   <exercise>
     <statement>

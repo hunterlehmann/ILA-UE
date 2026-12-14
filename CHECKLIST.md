@@ -10,8 +10,8 @@ This file keeps track of which sections have been carefully edited for matching 
 | History | Yes |  N/A | N/A |
 | Overview | Yes, moved to Ch 0 | Yes | N/A |
 | Section 1.1 | Yes | Yes | Yes |
-| Section 1.2 | Yes - removed slideshow | Yes | row reducer tool needs rebuilding |
-| Section 1.3 | Yes |  |  |
+| Section 1.2 | Yes - removed slideshow | Yes | Yes; row reducer tool may need rebuilding |
+| Section 1.3 | Yes | Yes | Yes |
 | Section 2.1 |  |  | N/A |
 | Section 2.2 |  |  |  |
 | Section 2.3 |  |  |  |
