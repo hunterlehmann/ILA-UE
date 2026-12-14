@@ -96,7 +96,7 @@
     </contributors>
 
     <p>
-      Rabinoff contributed all of the original figures, demos, and technical aspects of the project, as detailed below. Hunter Lehmann worked to update the project to the latest version of PreTeXt and add accessibility features throughout the text.
+      Rabinoff contributed all of the original figures, demos, and technical aspects of the project, as detailed below. Hunter Lehmann worked to update the project to the latest version of PreTeXt instead of the original compilation pathway and added accessibility features throughout the text.
       <ul>
         <li>
           The textbook was originally written in XML and compiled using a variant of Robert Beezer's <url href="https://mathbook.pugetsound.edu/">MathBook XML</url>, as heavily modified by Rabinoff.
@@ -112,7 +112,7 @@
     </p>
 
     <p>
-      Larry Rolen wrote many of the exercises.
+      Chris Jankowski wrote the exercises.
     </p>
 
   </preface>

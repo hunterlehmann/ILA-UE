@@ -10,7 +10,9 @@ To preview your output, run `pretext view master-web`.
 
 To deploy your output to GitHub pages, run `pretext deploy`.
 
-To compile a pdf, run `pretext build print`.
+To compile a pdf, run `pretext build print` (as of 12/14/26 the print build does not compile yet).
+
+To compile a single section of the book for rapid testing, edit the `divisions` attribute of the `test` target in `project.ptx` to the `xml:id` of the division you want to build, then run `pretext build test` and `pretext view test`.
 
 ---
 
