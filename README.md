@@ -1,12 +1,12 @@
 # Interactive Linear Algebra - Updated Edition
 
-This is the source code repository for the online textbook Introduction to Linear Algebra.
+This is the source code repository for the updated edition of the online textbook Introduction to Linear Algebra.  This edition moves the core build of the book to modern PreTeXt, updates the interactive demos to include keyboard controls and short descriptions, and adds exercises to the book.
 
 The main source file is `source/main.ptx`.  This includes the other chapters of the book.
 
-To compile the book as an accessible website, run `pretext build web` in a terminal from any directory of this project.
+To compile the book as an accessible website, run `pretext build master-web` in a terminal from the base directory of the project containing `project.ptx`.
 
-To preview your output, run `pretext view web`.
+To preview your output, run `pretext view master-web`.
 
 To deploy your output to GitHub pages, run `pretext deploy`.
 
