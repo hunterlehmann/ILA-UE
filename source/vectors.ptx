@@ -33,15 +33,10 @@ the license is included in gfdl.xml.
       <statement>
         <p>Again, a <term>point</term> in <m>\R^n</m> is drawn as a dot.
         </p>
-<image width="50%">
+<image width="40%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Point (1,3) in R2 drawn as a dot
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
     \begin{tikzpicture}[scale=1, every pin/.style={whitebg, thin border}]
     \draw[grid lines] (-1,-1) grid (4, 4);
@@ -56,9 +51,9 @@ the license is included in gfdl.xml.
 <p>
         A <term>vector</term> is a point in <m>\R^n</m>, drawn as an arrow.
         </p>
-<image width="50%">
+<image width="40%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Vector (1,3) drawn as an arrow from the origin to the point (1,3)
 </shortdescription>
 <description>
 <p>
@@ -69,7 +64,7 @@ the license is included in gfdl.xml.
     \begin{tikzpicture}[scale=1, every pin/.style={whitebg, thin border}]
     \draw[grid lines] (-1,-1) grid (4, 4);
       \draw[thick vector, green!50!black] (0,0)
-        -- node[midway, pin={[right]-10:the vector $1\choose3$}] {} (1,3);
+        -- node[midway, pin={[right]-10:the vector $\begin{pmatrix} 1 \\ 3 \end{pmatrix}$}] {} (1,3);
   \end{tikzpicture}
               ]]></latex-image>
 </image>
@@ -87,14 +82,8 @@ the license is included in gfdl.xml.
             width="90%"
             aspect="4:5">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Vector drawn as an arrow in R3 and decomposed into its components
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
               Drag the arrow head and tail.
@@ -112,7 +101,7 @@ the license is included in gfdl.xml.
 \end{pmatrix}</mrow>
 </md>.
     We will also write <m>0</m> for the zero vector.
-    <notation><usage><m>{1\choose 2}</m></usage><description>A vector</description></notation>
+    <notation><usage><m>\begin{pmatrix} 1 \\ 2 \end{pmatrix}</m></usage><description>A vector</description></notation>
     <notation><usage><m>0</m></usage><description>The zero vector</description></notation>
     </p>
 
@@ -121,15 +110,10 @@ the license is included in gfdl.xml.
 2
 \end{pmatrix}}</m>.
     </p>
-<image width="50%">
+<image width="33%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Three arrows representing (1,2) beginning at three different points in the plane
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}
   \draw[help lines] (-1,-1) grid (4, 4);
@@ -147,16 +131,16 @@ the license is included in gfdl.xml.
 
     <p>Vectors makes sense in the real world: many physical quantities, such as velocity, are represented as vectors.  But it makes more sense to think of the velocity of a car as being located at the car.</p>
 
-    <remark>
+    <problem>
       <p>Some authors use boldface letters to represent vectors, as in <q><m>\mathbf v</m></q>, or use arrows, as in <q><m>\vec v</m></q>.  As it is usually clear from context if a letter represents a vector, we do not decorate vectors in this way.</p>
-    </remark>
+    </problem>
 
     <note xml:id="vectors-diff-pts">
       <p>
       Another way to think about a vector is as a <em>difference</em> between two
-    points, or the arrow from one point to another.  For instance, <m>{1\choose 2}</m> is the arrow from <m>(1,1)</m> to <m>(2,3)</m>.
+    points, or the arrow from one point to another.  For instance, <m>\begin{pmatrix} 1 \\ 2 \end{pmatrix}</m> is the arrow from <m>(1,1)</m> to <m>(2,3)</m>.
     </p>
-<image width="30%">
+<image width="33%">
 <shortdescription>
 <!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
 </shortdescription>
@@ -170,10 +154,10 @@ the license is included in gfdl.xml.
   \draw[help lines] (0,0) grid (4,4);
   \draw[->] (0,0) -- (4,0);
   \draw[->] (0,0) -- (0,4);
-  \point["${(1,1)}$" {left, text=seq-red}, seq-red] (x) at (1,1);
-  \point["${(2,3)}$" {right, text=seq-green}, seq-green] (y) at (2,3);
+  \point["${\large(1,1)}$" {left, text=seq-red}, seq-red] (x) at (1,1);
+  \point["${\large(2,3)}$" {right, text=seq-green}, seq-green] (y) at (2,3);
   \draw[vector, seq-blue] (x)
-    -- node[below right=1pt] {${1\choose 2}$} (y);
+    -- node[below right=1pt] {$\large\begin{pmatrix} 1 \\ 2 \end{pmatrix}$} (y);
   \end{tikzpicture}
           ]]></latex-image>
 </image></note>
@@ -186,7 +170,7 @@ the license is included in gfdl.xml.
     <p>Here we learn how to add vectors together and how to multiply vectors by numbers, both algebraically and geometrically.</p>
 
     <definition>
-      <title>Vector addition and scalar multiplication</title>
+      <title>Vector Addition and Scalar Multiplication</title>
       <statement>
         <p><ul>
           <li><p>We can add two vectors together:
@@ -277,41 +261,54 @@ z
       <p>Why? The width of <m>v+w</m> is the sum of the widths, and likewise with
        the heights.
        </p>
-<image width="50%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}
-  \draw[grid lines] (0,0) grid (5,5);
-  \fill[red!30, nearly transparent] (0,0) -- (1,3) -- (5,5) -- (4,2) -- cycle;
-  \begin{scope}[thin border nodes]
-  \draw[vector, seq-blue] (0,0) to["$v$"] (1,3);
-  \draw[vector, seq-green] (1,3) to["$w$"] (5,5);
-  \draw[vector, seq-green] (0,0) to["$w$"'] (4,2);
-  \draw[vector, seq-blue] (4,2) to["$v$"'] (5,5);
-  \draw[vector] (0,0) to["$v+w$" {sloped, pos=.6}] (5,5);
-  \end{scope}
-  \draw[|<->|] (0,5.5) -- (1,5.5);
-  \draw[|<->|] (1,5.5) -- (5,5.5);
-  \draw[|<->|] (0,-.5) -- (4,-.5);
-  \draw[|<->|] (4,-.5) -- (5,-.5);
-  \path (0,-.5) -- (5,-.5)
-     node[pos=.5, font=\small, below=1mm] {$5 = 1 + 4 = 4+1$};
-  \draw[|<->|] (5.5,0) -- (5.5,2);
-  \draw[|<->|] (5.5,2) -- (5.5,5);
-  \draw[|<->|] (-.5,0) -- (-.5,3);
-  \draw[|<->|] (-.5,3) -- (-.5,5);
-  \path (-.5, 0) -- (-.5, 5)
-     node[pos=.5, font=\small, above, rotate=90] {$5 = 2 + 3 = 3 + 2$};
-\end{tikzpicture}
-            ]]></latex-image>
-</image>
+      <image width="50%">
+        <shortdescription>
+        Vector addition using the tail to tip method in either direction as a parallelogram with the vector sum as a diagonal
+        </shortdescription>
+        <description>
+          <p>
+            The diagram illustrates vector addition using the tail-to-tip
+            method in either order. Two copies of <m>v</m>, each with
+            components <m>(1,3)</m>, and two copies of <m>w</m>, each
+            with components <m>(4,2)</m>, form a parallelogram.
+            The diagonal from <m>(0,0)</m> to <m>(5,5)</m> represents
+            their sum <m>v+w</m>.
+          </p>
+          <p>
+            Following <m>v</m> then <m>w</m>, or <m>w</m> then
+            <m>v</m>, produces the same resultant vector.
+            Dimension markings show that the horizontal displacement
+            is <m>5=1+4=4+1</m> and the vertical displacement is
+            <m>5=2+3=3+2</m>, illustrating the commutative property
+            <m>v+w=w+v</m>.
+          </p>
+        </description>
+        <latex-image><![CDATA[
+        \begin{tikzpicture}
+          \draw[grid lines] (0,0) grid (5,5);
+          \fill[red!30, nearly transparent] (0,0) -- (1,3) -- (5,5) -- (4,2) -- cycle;
+          \begin{scope}[thin border nodes]
+          \draw[vector, seq-blue] (0,0) to["$v$"] (1,3);
+          \draw[vector, seq-green] (1,3) to["$w$"] (5,5);
+          \draw[vector, seq-green] (0,0) to["$w$"'] (4,2);
+          \draw[vector, seq-blue] (4,2) to["$v$"'] (5,5);
+          \draw[vector] (0,0) to["$v+w$" {sloped, pos=.6}] (5,5);
+          \end{scope}
+          \draw[|<->|] (0,5.5) -- (1,5.5);
+          \draw[|<->|] (1,5.5) -- (5,5.5);
+          \draw[|<->|] (0,-.5) -- (4,-.5);
+          \draw[|<->|] (4,-.5) -- (5,-.5);
+          \path (0,-.5) -- (5,-.5)
+            node[pos=.5, font=\small, below=1mm] {$5 = 1 + 4 = 4+1$};
+          \draw[|<->|] (5.5,0) -- (5.5,2);
+          \draw[|<->|] (5.5,2) -- (5.5,5);
+          \draw[|<->|] (-.5,0) -- (-.5,3);
+          \draw[|<->|] (-.5,3) -- (-.5,5);
+          \path (-.5, 0) -- (-.5, 5)
+            node[pos=.5, font=\small, above, rotate=90] {$5 = 2 + 3 = 3 + 2$};
+        \end{tikzpicture}
+                    ]]></latex-image>
+      </image>
 
       <question>
         <title>The parallelogram law for vector addition</title>
@@ -320,16 +317,10 @@ z
           <interactive
               iframe="iframes/vector-add-if.html?camera=2,-0.67,1"
               width="90%"
-              aspect="4:5">
+              aspect="5:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive 3D visualization of the parallelogram law for vector addition, with draggable vectors and editable coordinates.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
                  Click and drag the heads of <m>v</m> and <m>w</m>.
@@ -361,26 +352,28 @@ z
       </p>
       <p>Why? If you add <m>v-w</m> to <m>w</m>, you get <m>v</m>.
       </p>
-<image width="50%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}
-  \draw[grid lines] (0,0) grid (5,5);
-  \begin{scope}[thin border nodes]
-  \draw[vector, seq-blue] (0,0) to["$v$"] (1,4);
-  \draw[vector, seq-green] (0,0) to["$w$"] (4,2);
-  \draw[vector] (4,2) to["$v-w$"' {sloped, pos=.7}] (1,4);
-  \end{scope}
-\end{tikzpicture}
-        ]]></latex-image>
-</image>
+      <image width="35%">
+        <shortdescription>
+        Head-to-head diagram for vector subtraction
+        </shortdescription>
+        <description>
+        <p>
+            Vectors <m>v</m> and <m>w</m> share a common tail at the
+            origin. The difference <m>v-w</m> is represented by an
+            arrow from the head of <m>w</m> to the head of <m>v</m>.
+          </p>
+        </description>
+        <latex-image><![CDATA[
+        \begin{tikzpicture}
+          \draw[grid lines] (0,0) grid (5,5);
+          \begin{scope}[thin border nodes]
+          \draw[vector, seq-blue] (0,0) to["$v$"] (1,4);
+          \draw[vector, seq-green] (0,0) to["$w$"] (4,2);
+          \draw[vector] (4,2) to["$v-w$"' {sloped, pos=.5}] (1,4);
+          \end{scope}
+        \end{tikzpicture}
+                ]]></latex-image>
+      </image>
 
 
       <question>
@@ -390,16 +383,10 @@ z
           <interactive
               iframe="iframes/vector-sub-if.html?camera=2,-0.67,1"
               width="90%"
-              aspect="4:5">
+              aspect="5:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive 3D visualization of vector subtraction, with draggable vectors and editable coordinates.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
                 Click and drag the heads of <m>v</m> and <m>w</m>.
@@ -416,32 +403,36 @@ z
       <p>A scalar multiple of a vector <m>v</m> has the same (or opposite) direction, but a different length.  For instance, <m>2v</m> is the vector in the direction of <m>v</m> but twice as long, and <m>-\frac 12v</m> is the vector in the opposite direction of <m>v</m>, but half as long.  Note that the set of all scalar multiples of a (nonzero) vector <m>v</m> is a <em>line</em>.
       <idx><h>Vector</h><h>scalar multiplication</h><h>picture of</h></idx>
       </p>
-<image width="80%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-  \begin{tikzpicture}
-    \draw[grid lines] (-2,-2) grid (3,5);
-    \node[anchor=south] at (.5,5) {Some multiples of $v$.};
-    \draw[vector] (0,0) -- (1,2) node[below right, whitebg] {$v$};
-    \draw[vector] (0,0) -- (2,4) node[below right, whitebg] {$2v$};
-    \draw[vector] (0,0) -- (-.5,-1) node[left, whitebg] {$-\frac 12v$};
-    \point["$0v$" below right] at (0,0);
-    \begin{scope}[xshift=6cm]
-    \node[anchor=south] at (.5,5) {All multiples of $v$.};
-    \draw[help lines] (-2,-2) grid (3,5);
-    \draw[thick, seq-blue, <->] (-1,-2) -- (2.5, 5);
-    \point at (0,0);
-    \end{scope}
-  \end{tikzpicture}
-        ]]></latex-image>
-</image>
+      <image width="85%">
+        <shortdescription>
+          Selected scalar multiples of a vector compared with the line containing all its scalar multiples.
+        </shortdescription>
+        <description>
+        <p>
+        The left diagram shows the vectors <m>-\frac12 v</m>,
+            <m>0v</m>, <m>v</m>, and <m>2v</m>, all lying on
+            the same line. The right diagram shows the entire line
+            through the origin containing all scalar multiples of
+            <m>v</m>, extending infinitely in both directions.
+        </p>
+        </description>
+        <latex-image><![CDATA[
+          \begin{tikzpicture}
+            \draw[grid lines] (-2,-2) grid (3,5);
+            \node[anchor=south] at (.5,5) {Some multiples of $v$.};
+            \draw[vector] (0,0) -- (1,2) node[below right, whitebg] {$v$};
+            \draw[vector] (0,0) -- (2,4) node[below right, whitebg] {$2v$};
+            \draw[vector] (0,0) -- (-.5,-1) node[left, whitebg] {$-\frac 12v$};
+            \point["$0v$" below right] at (0,0);
+            \begin{scope}[xshift=6cm]
+            \node[anchor=south] at (.5,5) {All multiples of $v$.};
+            \draw[help lines] (-2,-2) grid (3,5);
+            \draw[thick, seq-blue, <->] (-1,-2) -- (2.5, 5);
+            \point at (0,0);
+            \end{scope}
+          \end{tikzpicture}
+                ]]></latex-image>
+      </image>
 
       <question>
         <title>Scalar multiplication</title>
@@ -450,16 +441,11 @@ z
           <interactive
               iframe="iframes/vector-mul-if.html?camera=2,-0.67,1"
               width="90%"
-              aspect="4:5">
+              aspect="5:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+      
+              Interactive 3D visualization of scalar multiplication, with draggable vector and slide to change the scalar.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
                 Drag the slider to change the scalar.
@@ -479,6 +465,7 @@ z
     <p>We can add and scale vectors in the same equation.</p>
 
     <definition>
+      <title>Linear Combination</title>
       <idx><h>Linear combination</h><h>definition of</h></idx>
       <idx><h>Vector</h><h>linear combination of</h><see>Linear combination</see></idx>
       <statement>
@@ -495,52 +482,43 @@ z
     </p>
 
     <example xml:id="vectors-eg-lincombo-plane">
-      <p>Let <m>v_1 = {1\choose 2}</m> and <m>v_2 = {1\choose 0}</m>.  Here are some linear combinations of <m>v_1</m> and <m>v_2</m>, drawn as points.
+      <p>Let <m>v_1 = \begin{pmatrix} 1 \\ 2 \end{pmatrix}</m> and <m>v_2 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}</m>.  Here are some linear combinations of <m>v_1</m> and <m>v_2</m>, drawn as points.
       </p>
-<image width="80%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-  \begin{tikzpicture}[thin border nodes]
-    \draw[help lines] (-3,-3) grid (4, 4);
-    \draw[->] (-3,0) -- (4,0);
-    \draw[->] (0,-3) -- (0,4);
-    \draw[vector, seq1] (0,0) to["$v_1$"] (1,2);
-    \draw[vector, seq2] (0,0) to["\strut$v_2$"'] (1,0);
-    \point at (0,0);
-    \point[seq3] at (2,2);
-    \point[seq4] at (0,2);
-    \point[seq5] at (2,4);
-    \point[seq8] at (2,0);
-    \point[seq7] at (-1,-2);
-
-    \node[anchor=west, overlay] at (5, .75)
-      {
-        \begin{minipage}{0.6\linewidth}
-           \begin{itemize}
-           \color{seq3}
-           \item $v_1+v_2$
-           \color{seq4}
-           \item $v_1-v_2$
-           \color{seq5}
-           \item $2v_1\color{gray}+0v_2$
-           \color{seq8}
-           \item $2v_2$
-           \color{seq7}
-           \item $-v_1$
-           \end{itemize}
-        \end{minipage}
-      };
-  \end{tikzpicture}
-            ]]></latex-image>
-</image>
-<p>
+      <image width="65%">
+      <shortdescription>
+      Various linear combinations of v1 and v2 drawn as points in R2, with labels for each combination
+      </shortdescription>
+      <description>
+      <p>
+          Vectors <m>v_1</m> and <m>v_2</m> extend from the origin,
+          with <m>v_1</m> pointing up and right and <m>v_2</m>
+          pointing right. Labeled points indicate the linear
+          combinations <m>v_1+v_2</m>, <m>v_1-v_2</m>,
+          <m>2v_1+0v_2</m>, <m>2v_2</m>, and <m>-v_1</m>.
+      </p>
+      </description>
+      <latex-image><![CDATA[
+        \begin{tikzpicture}[thin border nodes]
+          \draw[help lines] (-3,-3) grid (4, 4);
+          \draw[->] (-3,0) -- (4,0);
+          \draw[->] (0,-3) -- (0,4);
+          \draw[vector, seq1] (0,0) to["$v_1$"] (1,2);
+          \draw[vector, seq2] (0,0) to["\strut$v_2$"'] (1,0);
+          \point at (0,0);
+          \point[seq3] at (2,2);
+          \node[anchor=west] at (2.1,2) {\color{seq3}$v_1+v_2$};
+          \point[seq4] at (0,2);
+          \node[anchor=east] at (-0.1,2) {\color{seq4}$v_1-v_2$};
+          \point[seq5] at (2,4);
+          \node[anchor=north] at (2.1,3.9) {\color{seq5}$2v_1\color{gray}+0v_2$};
+          \point[seq8] at (2,0);
+          \node[anchor=north] at (2,-0.1) {\color{seq8}$2v_2$};
+          \point[seq7] at (-1,-2);
+          \node[anchor=south] at (-1,-1.9) {\color{seq7}$-v_1$};
+        \end{tikzpicture}
+                  ]]></latex-image>
+      </image>
+      <p>
       <idx><h>Linear combination</h><h>two vectors, picture of</h></idx>
       The locations of these points are found using the parallelogram law for vector addition.  Any vector on the plane is a linear combination of <m>v_1</m> and <m>v_2</m>, with suitable coefficients.</p>
     </example>
@@ -550,16 +528,10 @@ z
       <interactive
           iframe="iframes/spans-if.html?v1=1,2&amp;v2=1,0&amp;range=5&amp;captions=combo"
           width="90%"
-          aspect="4:5">
+          aspect="4:4">
         <shortdescription>
-          <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+          Interactive visualization of linear combinations of two vectors in R2, with draggable vectors and sliders to change the coefficients.
         </shortdescription>
-        <description>
-          <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-          <p>
-            
-          </p>
-        </description>
         <instructions>
           <p>
             Move the sliders to change the coefficients of <m>v_1</m> and <m>v_2</m>.  Note that any vector on the plane can be obtained as a linear combination of <m>v_1,v_2</m> with suitable coefficients.
@@ -577,14 +549,8 @@ z
             width="90%"
             aspect="4:5">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive visualization of linear combinations of three vectors in R3, with draggable vectors and sliders to change the coefficients.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
               Move the sliders to change the coefficients of <m>v_1</m>, <m>v_2</m>, and <m>v_3</m>.  Note how the parallelogram law for addition of three vectors is more of a <q>parallepiped law</q>.
@@ -597,7 +563,7 @@ z
     <observation>
       <title>Linear Combinations of a Single Vector</title>
       <idx><h>Linear combination</h><h>single vector, picture of</h></idx>
-      <p>A linear combination of a single vector <m>v = {1\choose 2}</m> is just a scalar multiple of <m>v</m>.  So some examples include
+      <p>A linear combination of a single vector <m>v = \begin{pmatrix} 1 \\ 2 \end{pmatrix}</m> is just a scalar multiple of <m>v</m>.  So some examples include
       <md>
 <mrow>v=\begin{pmatrix}
 1 \\
@@ -612,13 +578,16 @@ z
 </md>
       The set of all linear combinations is the <em>line through <m>v</m></em>.  (Unless <m>v=0</m>, in which case any scalar multiple of <m>v</m> is again <m>0</m>.)
       </p>
-<image width="50%">
+<image width="55%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A vector and the line through the origin containing all its scalar multiples.
 </shortdescription>
 <description>
 <p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+The vector <m>v</m> extends from the origin upward and
+    to the right. A line passes through the origin parallel
+    to <m>v</m>, extending infinitely in both directions
+    and representing all scalar multiples of <m>v</m>.
 </p>
 </description>
 <latex-image><![CDATA[
@@ -648,13 +617,17 @@ z
 </md>
       is the <em>line</em> containing both vectors.
       </p>
-<image width="50%">
+<image width="55%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Two vectors pointing in opposite directions along a line through the origin.
 </shortdescription>
 <description>
 <p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+The vectors <m>v_1</m> and <m>v_2</m> share a common
+    tail at the origin and lie on the same line.
+    Vector <m>v_1</m> points upward and to the right,
+    while <m>v_2</m> points downward and to the left.
+    The line represents all scalar multiples of either vector.
 </p>
 </description>
 <latex-image><![CDATA[
@@ -683,14 +656,8 @@ z
             width="90%"
             aspect="4:5">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive visualization of linear combinations of two collinear vectors in R2, with draggable vectors and sliders to change the coefficients.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
                Move the sliders to change the coefficients of <m>v_1,v_2</m>.  Note that there is no way to <q>escape</q> the line.
