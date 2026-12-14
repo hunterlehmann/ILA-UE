@@ -42,8 +42,8 @@ lang: "en-US",
 <meta name="twitter:description" content="An introduction to matrix algebra with an emphasis on geometric intuition.">
 <meta property="og:description" content="An introduction to matrix algebra with an emphasis on geometric intuition.">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.58"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.58"></script><!--** eBookCongig is necessary to configure interactive       **-->
-<!--** Runestone components to run locally in reader's browser **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
 <script type="text/javascript">
@@ -54,24 +54,13 @@ eBookConfig.course = 'PTX_Course_Title_Here';
 eBookConfig.basecourse = 'PTX_Base_Course';
 eBookConfig.isLoggedIn = false;
 eBookConfig.email = '';
-eBookConfig.isInstructor = false;
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
-eBookConfig.readings = null;
-eBookConfig.activities = null;
-eBookConfig.downloadsEnabled = false;
-eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
-eBookConfig.build_info = "";
-eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.5';
-eBookConfig.jobehost = '';
-eBookConfig.proxyuri_runs = '';
-eBookConfig.proxyuri_files = '';
-eBookConfig.enable_chatcodes =  false;
+eBookConfig.runestone_version = '8.4.6';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><link rel="icon" type="image/png" sizes="32x32" href="external/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="external/favicon/favicon-16x16.png">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
@@ -544,14 +533,10 @@ eBookConfig.enable_chatcodes =  false;
 <span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Points and Vectors.</span>
 </h3>
 <div class="para" id="subsec-vectors-in-rn-3-4-1">Again, a <dfn class="terminology">point</dfn> in <span class="process-math">\(\R^n\)</span> is drawn as a dot.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div> <div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;">
-<img src="generated/latex-image/subsec-vectors-in-rn-3-4-2.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vectors-in-rn-3-4-2-description" style="width: 160%; margin-left: -30%;">
-<div class="para" id="subsec-vectors-in-rn-3-4-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-3-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div> 
+</div> <div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;"><img src="generated/latex-image/subsec-vectors-in-rn-3-4-2.svg" role="img" class="contained" alt="Point (1,3) in R2 drawn as a dot"></div> 
 <div class="para" id="subsec-vectors-in-rn-3-4-3">A <dfn class="terminology">vector</dfn> is a point in <span class="process-math">\(\R^n\text{,}\)</span> drawn as an arrow.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-3-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div> <div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;">
-<img src="generated/latex-image/subsec-vectors-in-rn-3-4-4.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vectors-in-rn-3-4-4-description" style="width: 160%; margin-left: -30%;">
+</div> <div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;">
+<img src="generated/latex-image/subsec-vectors-in-rn-3-4-4.svg" role="img" class="contained" alt="Vector (1,3) drawn as an arrow from the origin to the point (1,3)"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vectors-in-rn-3-4-4-description" style="width: 200%; margin-left: -50%;">
 <div class="para" id="subsec-vectors-in-rn-3-4-4-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-3-4-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
 </div></details>
 </div>
@@ -563,18 +548,14 @@ eBookConfig.enable_chatcodes =  false;
 <span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A vector in <span class="process-math">\(\R^3\text{,}\)</span> by coordinates.</span>
 </h3></summary>
 <article class="question example-like knowl__content">
-<figure class="figure figure-like" id="subsec-vectors-in-rn-5-2"><div class="interactive-iframe-container">
-<iframe src="external/iframes/vector-if.html?camera=2,-0.67,1" id="subsec-vectors-in-rn-5-2-2" style="width:540px; height:675px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vectors-in-rn-5-2-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="subsec-vectors-in-rn-5-2-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-5-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="subsec-vectors-in-rn-5-2"><div class="interactive-iframe-container"><iframe src="external/iframes/vector-if.html?camera=2,-0.67,1" id="subsec-vectors-in-rn-5-2-2" style="width:540px; height:675px; display: block; " title="Vector drawn as an arrow in R3 and decomposed into its components"></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="subsec-vectors-in-rn-5-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="subsec-vectors-in-rn-5-2-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<details id="subsec-vectors-in-rn-5-2-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="subsec-vectors-in-rn-5-2-2-3-1">Drag the arrow head and tail.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-5-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-vectors-in-rn-5-2-2-2-1">Drag the arrow head and tail.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-5-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-vectors-in-rn-5-2-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-vectors-in-rn-5-2-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>A vector in <span class="process-math">\(\R^3\text{,}\)</span> and its coordinates.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.3"><a tabindex="-1" href="#subsec-vectors-in-rn-5-2" title="Copy heading and permalink for Figure 2.1.3" aria-label="Copy heading and permalink for Figure 2.1.3">🔗</a></div></figcaption>
@@ -598,11 +579,7 @@ v = \begin{pmatrix}
 2
 \end{pmatrix}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;">
-<img src="generated/latex-image/subsec-vectors-in-rn-8.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vectors-in-rn-8-description" style="width: 160%; margin-left: -30%;">
-<div class="para" id="subsec-vectors-in-rn-8-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<div class="image-box" style="width: 33%; margin-left: 33.5%; margin-right: 33.5%;"><img src="generated/latex-image/subsec-vectors-in-rn-8.svg" role="img" class="contained" alt="Three arrows representing (1,2) beginning at three different points in the plane"></div>
 <article class="assemblage assemblage-like" id="subsec-vectors-in-rn-9">
 <div class="para" id="subsec-vectors-in-rn-9-1">Unless otherwise specified, we will assume that all vectors start at the origin.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -610,20 +587,21 @@ v = \begin{pmatrix}
 </article>
 <div class="para" id="subsec-vectors-in-rn-10">Vectors makes sense in the real world: many physical quantities, such as velocity, are represented as vectors.  But it makes more sense to think of the velocity of a car as being located at the car.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<article class="remark remark-like" id="subsec-vectors-in-rn-11"><h3 class="heading">
+<details id="subsec-vectors-in-rn-11" class="problem example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3>
+</h3></summary>
+<article class="problem example-like knowl__content">
 <div class="para" id="subsec-vectors-in-rn-11-1">Some authors use boldface letters to represent vectors, as in “<span class="process-math">\(\mathbf v\)</span>”, or use arrows, as in “<span class="process-math">\(\vec v\)</span>”.  As it is usually clear from context if a letter represents a vector, we do not decorate vectors in this way.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-11-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Remark 2.1.4"><a tabindex="-1" href="#subsec-vectors-in-rn-11" title="Copy heading and permalink for Remark 2.1.4" aria-label="Copy heading and permalink for Remark 2.1.4">🔗</a></div>
-</article>
+</article></details>
 <article class="note remark-like" id="vectors-diff-pts"><h3 class="heading">
 <span class="type">Note</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para" id="vectors-diff-pts-1">Another way to think about a vector is as a <em class="emphasis">difference</em> between two points, or the arrow from one point to another.  For instance, <span class="process-math">\({1\choose 2}\)</span> is the arrow from <span class="process-math">\((1,1)\)</span> to <span class="process-math">\((2,3)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#vectors-diff-pts-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="vectors-diff-pts-1">Another way to think about a vector is as a <em class="emphasis">difference</em> between two points, or the arrow from one point to another.  For instance, <span class="process-math">\(\begin{pmatrix} 1 \\ 2 \end{pmatrix}\)</span> is the arrow from <span class="process-math">\((1,1)\)</span> to <span class="process-math">\((2,3)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#vectors-diff-pts-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;">
-<img src="generated/latex-image/vectors-diff-pts-2.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="vectors-diff-pts-2-description" style="width: 266.67%; margin-left: -83.33%;">
+<div class="image-box" style="width: 33%; margin-left: 33.5%; margin-right: 33.5%;">
+<img src="generated/latex-image/vectors-diff-pts-2.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="vectors-diff-pts-2-description" style="width: 242.42%; margin-left: -71.21%;">
 <div class="para" id="vectors-diff-pts-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#vectors-diff-pts-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
 </div></details>
 </div>
@@ -637,7 +615,7 @@ v = \begin{pmatrix}
 <div class="para" id="subsec-vector-algebra-and-geometry-2">Here we learn how to add vectors together and how to multiply vectors by numbers, both algebraically and geometrically.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="definition definition-like" id="subsec-vector-algebra-and-geometry-3"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Vector addition and scalar multiplication.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Vector Addition and Scalar Multiplication.</span>
 </h3>
 <div class="para logical" id="subsec-vector-algebra-and-geometry-3-2-1">
 <ul class="disc" id="subsec-vector-algebra-and-geometry-3-2-1-1">
@@ -692,7 +670,7 @@ z
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 2.1.6: Vector addition and scalar multiplication"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-3" title="Copy heading and permalink for Definition 2.1.6: Vector addition and scalar multiplication" aria-label="Copy heading and permalink for Definition 2.1.6: Vector addition and scalar multiplication">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.1.6: Vector Addition and Scalar Multiplication"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-3" title="Copy heading and permalink for Definition 2.1.6: Vector Addition and Scalar Multiplication" aria-label="Copy heading and permalink for Definition 2.1.6: Vector Addition and Scalar Multiplication">🔗</a></div>
 </article>
 <details id="subsec-vector-algebra-and-geometry-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
@@ -753,26 +731,25 @@ z
 <div class="para" id="subsec-vector-algebra-and-geometry-5-3">Why? The width of <span class="process-math">\(v+w\)</span> is the sum of the widths, and likewise with the heights.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;">
-<img src="generated/latex-image/subsec-vector-algebra-and-geometry-5-4.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-5-4-description" style="width: 160%; margin-left: -30%;">
-<div class="para" id="subsec-vector-algebra-and-geometry-5-4-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<img src="generated/latex-image/subsec-vector-algebra-and-geometry-5-4.svg" role="img" class="contained" alt="Vector addition using the tail to tip method in either direction as a parallelogram with the vector sum as a diagonal"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-5-4-description" style="width: 160%; margin-left: -30%;">
+<div class="para" id="subsec-vector-algebra-and-geometry-5-4-2-1">The diagram illustrates vector addition using the tail-to-tip method in either order. Two copies of <span class="process-math">\(v\text{,}\)</span> each with components <span class="process-math">\((1,3)\text{,}\)</span> and two copies of <span class="process-math">\(w\text{,}\)</span> each with components <span class="process-math">\((4,2)\text{,}\)</span> form a parallelogram. The diagonal from <span class="process-math">\((0,0)\)</span> to <span class="process-math">\((5,5)\)</span> represents their sum <span class="process-math">\(v+w\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="subsec-vector-algebra-and-geometry-5-4-2-2">Following <span class="process-math">\(v\)</span> then <span class="process-math">\(w\text{,}\)</span> or <span class="process-math">\(w\)</span> then <span class="process-math">\(v\text{,}\)</span> produces the same resultant vector. Dimension markings show that the horizontal displacement is <span class="process-math">\(5=1+4=4+1\)</span> and the vertical displacement is <span class="process-math">\(5=2+3=3+2\text{,}\)</span> illustrating the commutative property <span class="process-math">\(v+w=w+v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
 <details id="subsec-vector-algebra-and-geometry-5-5" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The parallelogram law for vector addition.</span>
 </h4></summary>
 <article class="question example-like knowl__content">
-<figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-5-5-2"><div class="interactive-iframe-container">
-<iframe src="external/iframes/vector-add-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-5-5-2-2" style="width:540px; height:675px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-5-5-2-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="subsec-vector-algebra-and-geometry-5-5-2-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-5-5-2"><div class="interactive-iframe-container"><iframe src="external/iframes/vector-add-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-5-5-2-2" style="width:540px; height:432px; display: block; " title="Interactive 3D visualization of the parallelogram law for vector addition, with draggable vectors and editable coordinates."></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="subsec-vector-algebra-and-geometry-5-5-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="subsec-vector-algebra-and-geometry-5-5-2-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h5></summary>
+<details id="subsec-vector-algebra-and-geometry-5-5-2-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h5></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="subsec-vector-algebra-and-geometry-5-5-2-2-3-1">Click and drag the heads of <span class="process-math">\(v\)</span> and <span class="process-math">\(w\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-vector-algebra-and-geometry-5-5-2-2-2-1">Click and drag the heads of <span class="process-math">\(v\)</span> and <span class="process-math">\(w\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5-2-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5-2-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The parallelogram law for vector addition.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.9"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5-2" title="Copy heading and permalink for Figure 2.1.9" aria-label="Copy heading and permalink for Figure 2.1.9">🔗</a></div></figcaption>
@@ -802,27 +779,24 @@ z
 </div>
 <div class="para" id="subsec-vector-algebra-and-geometry-6-4">Why? If you add <span class="process-math">\(v-w\)</span> to <span class="process-math">\(w\text{,}\)</span> you get <span class="process-math">\(v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;">
-<img src="generated/latex-image/subsec-vector-algebra-and-geometry-6-5.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-6-5-description" style="width: 160%; margin-left: -30%;">
-<div class="para" id="subsec-vector-algebra-and-geometry-6-5-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="image-box" style="width: 35%; margin-left: 32.5%; margin-right: 32.5%;">
+<img src="generated/latex-image/subsec-vector-algebra-and-geometry-6-5.svg" role="img" class="contained" alt="Head-to-head diagram for vector subtraction"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-6-5-description" style="width: 228.57%; margin-left: -64.29%;">
+<div class="para" id="subsec-vector-algebra-and-geometry-6-5-2-1">Vectors <span class="process-math">\(v\)</span> and <span class="process-math">\(w\)</span> share a common tail at the origin. The difference <span class="process-math">\(v-w\)</span> is represented by an arrow from the head of <span class="process-math">\(w\)</span> to the head of <span class="process-math">\(v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
 <details id="subsec-vector-algebra-and-geometry-6-6" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Vector subtraction.</span>
 </h4></summary>
 <article class="question example-like knowl__content">
-<figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-6-6-2"><div class="interactive-iframe-container">
-<iframe src="external/iframes/vector-sub-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-6-6-2-2" style="width:540px; height:675px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-6-6-2-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="subsec-vector-algebra-and-geometry-6-6-2-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-6-6-2"><div class="interactive-iframe-container"><iframe src="external/iframes/vector-sub-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-6-6-2-2" style="width:540px; height:432px; display: block; " title="Interactive 3D visualization of vector subtraction, with draggable vectors and editable coordinates."></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="subsec-vector-algebra-and-geometry-6-6-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="subsec-vector-algebra-and-geometry-6-6-2-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h5></summary>
+<details id="subsec-vector-algebra-and-geometry-6-6-2-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h5></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="subsec-vector-algebra-and-geometry-6-6-2-2-3-1">Click and drag the heads of <span class="process-math">\(v\)</span> and <span class="process-math">\(w\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-vector-algebra-and-geometry-6-6-2-2-2-1">Click and drag the heads of <span class="process-math">\(v\)</span> and <span class="process-math">\(w\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6-2-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6-2-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.11<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Vector subtraction.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.11"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6-2" title="Copy heading and permalink for Figure 2.1.11" aria-label="Copy heading and permalink for Figure 2.1.11">🔗</a></div></figcaption>
@@ -832,27 +806,24 @@ z
 <section class="paragraphs" id="subsec-vector-algebra-and-geometry-7"><h3 class="heading"><span class="title">Scalar Multiplication.</span></h3>
 <div class="para" id="subsec-vector-algebra-and-geometry-7-2">A scalar multiple of a vector <span class="process-math">\(v\)</span> has the same (or opposite) direction, but a different length.  For instance, <span class="process-math">\(2v\)</span> is the vector in the direction of <span class="process-math">\(v\)</span> but twice as long, and <span class="process-math">\(-\frac 12v\)</span> is the vector in the opposite direction of <span class="process-math">\(v\text{,}\)</span> but half as long.  Note that the set of all scalar multiples of a (nonzero) vector <span class="process-math">\(v\)</span> is a <em class="emphasis">line</em>. <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;">
-<img src="generated/latex-image/subsec-vector-algebra-and-geometry-7-3.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-7-3-description" style="width: 100%; margin-left: 0%;">
-<div class="para" id="subsec-vector-algebra-and-geometry-7-3-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="image-box" style="width: 85%; margin-left: 7.5%; margin-right: 7.5%;">
+<img src="generated/latex-image/subsec-vector-algebra-and-geometry-7-3.svg" role="img" class="contained" alt="Selected scalar multiples of a vector compared with the line containing all its scalar multiples."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-7-3-description" style="width: 94.12%; margin-left: 2.94%;">
+<div class="para" id="subsec-vector-algebra-and-geometry-7-3-2-1">The left diagram shows the vectors <span class="process-math">\(-\frac12 v\text{,}\)</span> <span class="process-math">\(0v\text{,}\)</span> <span class="process-math">\(v\text{,}\)</span> and <span class="process-math">\(2v\text{,}\)</span> all lying on the same line. The right diagram shows the entire line through the origin containing all scalar multiples of <span class="process-math">\(v\text{,}\)</span> extending infinitely in both directions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
 <details id="subsec-vector-algebra-and-geometry-7-4" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Scalar multiplication.</span>
 </h4></summary>
 <article class="question example-like knowl__content">
-<figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-7-4-2"><div class="interactive-iframe-container">
-<iframe src="external/iframes/vector-mul-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-7-4-2-2" style="width:540px; height:675px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-vector-algebra-and-geometry-7-4-2-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="subsec-vector-algebra-and-geometry-7-4-2-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-7-4-2"><div class="interactive-iframe-container"><iframe src="external/iframes/vector-mul-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-7-4-2-2" style="width:540px; height:432px; display: block; " title="Interactive 3D visualization of scalar multiplication, with draggable vector and slide to change the scalar."></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="subsec-vector-algebra-and-geometry-7-4-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="subsec-vector-algebra-and-geometry-7-4-2-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h5></summary>
+<details id="subsec-vector-algebra-and-geometry-7-4-2-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h5></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="subsec-vector-algebra-and-geometry-7-4-2-2-3-1">Drag the slider to change the scalar.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-vector-algebra-and-geometry-7-4-2-2-2-1">Drag the slider to change the scalar.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4-2-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4-2-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.13<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Scalar multiplication.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.13"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4-2" title="Copy heading and permalink for Figure 2.1.13" aria-label="Copy heading and permalink for Figure 2.1.13">🔗</a></div></figcaption>
@@ -867,21 +838,21 @@ z
 <div class="para" id="subsec-linear-combinations-2">We can add and scale vectors in the same equation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="definition definition-like" id="subsec-linear-combinations-3"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.14</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear Combination.</span>
 </h3>
-<div class="para logical" id="subsec-linear-combinations-3-3-1">
+<div class="para logical" id="subsec-linear-combinations-3-4-1">
 <div class="para">Let <span class="process-math">\(c_1,c_2,\ldots,c_k\)</span> be scalars, and let <span class="process-math">\(v_1,v_2,\ldots,v_k\)</span> be vectors in <span class="process-math">\(\R^n\text{.}\)</span>  The vector in <span class="process-math">\(\R^n\)</span>
 </div>
-<div class="displaymath process-math" id="subsec-linear-combinations-3-3-1-5">
+<div class="displaymath process-math" id="subsec-linear-combinations-3-4-1-5">
 \begin{gather*}
 c_1v_1 + c_2v_2 + \cdots + c_kv_k
 \end{gather*}
 </div>
 <div class="para">is called a <dfn class="terminology">linear combination</dfn> of the vectors <span class="process-math">\(v_1,v_2,\ldots,v_k\text{,}\)</span> with <dfn class="terminology">weights</dfn> or <dfn class="terminology">coefficients</dfn> <span class="process-math">\(c_1,c_2,\ldots,c_k\text{.}\)</span>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 2.1.14"><a tabindex="-1" href="#subsec-linear-combinations-3" title="Copy heading and permalink for Definition 2.1.14" aria-label="Copy heading and permalink for Definition 2.1.14">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.1.14: Linear Combination"><a tabindex="-1" href="#subsec-linear-combinations-3" title="Copy heading and permalink for Definition 2.1.14: Linear Combination" aria-label="Copy heading and permalink for Definition 2.1.14: Linear Combination">🔗</a></div>
 </article>
 <div class="para" id="subsec-linear-combinations-4">Geometrically, a linear combination is obtained by stretching / shrinking the vectors <span class="process-math">\(v_1,v_2,\ldots,v_k\)</span> according to the coefficients, then adding them together using the parallelogram law.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -889,29 +860,26 @@ c_1v_1 + c_2v_2 + \cdots + c_kv_k
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.15</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="vectors-eg-lincombo-plane-1">Let <span class="process-math">\(v_1 = {1\choose 2}\)</span> and <span class="process-math">\(v_2 = {1\choose 0}\text{.}\)</span>  Here are some linear combinations of <span class="process-math">\(v_1\)</span> and <span class="process-math">\(v_2\text{,}\)</span> drawn as points.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#vectors-eg-lincombo-plane-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="vectors-eg-lincombo-plane-1">Let <span class="process-math">\(v_1 = \begin{pmatrix} 1 \\ 2 \end{pmatrix}\)</span> and <span class="process-math">\(v_2 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}\text{.}\)</span>  Here are some linear combinations of <span class="process-math">\(v_1\)</span> and <span class="process-math">\(v_2\text{,}\)</span> drawn as points.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#vectors-eg-lincombo-plane-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;">
-<img src="generated/latex-image/vectors-eg-lincombo-plane-2.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="vectors-eg-lincombo-plane-2-description" style="width: 100%; margin-left: 0%;">
-<div class="para" id="vectors-eg-lincombo-plane-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#vectors-eg-lincombo-plane-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;">
+<img src="generated/latex-image/vectors-eg-lincombo-plane-2.svg" role="img" class="contained" alt="Various linear combinations of v1 and v2 drawn as points in R2, with labels for each combination"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="vectors-eg-lincombo-plane-2-description" style="width: 123.08%; margin-left: -11.54%;">
+<div class="para" id="vectors-eg-lincombo-plane-2-2-1">Vectors <span class="process-math">\(v_1\)</span> and <span class="process-math">\(v_2\)</span> extend from the origin, with <span class="process-math">\(v_1\)</span> pointing up and right and <span class="process-math">\(v_2\)</span> pointing right. Labeled points indicate the linear combinations <span class="process-math">\(v_1+v_2\text{,}\)</span> <span class="process-math">\(v_1-v_2\text{,}\)</span> <span class="process-math">\(2v_1+0v_2\text{,}\)</span> <span class="process-math">\(2v_2\text{,}\)</span> and <span class="process-math">\(-v_1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#vectors-eg-lincombo-plane-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
 <div class="para" id="vectors-eg-lincombo-plane-3"> The locations of these points are found using the parallelogram law for vector addition.  Any vector on the plane is a linear combination of <span class="process-math">\(v_1\)</span> and <span class="process-math">\(v_2\text{,}\)</span> with suitable coefficients.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#vectors-eg-lincombo-plane-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 2.1.15"><a tabindex="-1" href="#vectors-eg-lincombo-plane" title="Copy heading and permalink for Example 2.1.15" aria-label="Copy heading and permalink for Example 2.1.15">🔗</a></div>
 </article></details>
-<figure class="figure figure-like" id="subsec-linear-combinations-6"><div class="interactive-iframe-container">
-<iframe src="external/iframes/spans-if.html?v1=1,2&amp;v2=1,0&amp;range=5&amp;captions=combo" id="subsec-linear-combinations-6-2" style="width:540px; height:675px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-linear-combinations-6-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="subsec-linear-combinations-6-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="subsec-linear-combinations-6"><div class="interactive-iframe-container"><iframe src="external/iframes/spans-if.html?v1=1,2&amp;v2=1,0&amp;range=5&amp;captions=combo" id="subsec-linear-combinations-6-2" style="width:540px; height:540px; display: block; " title="Interactive visualization of linear combinations of two vectors in R2, with draggable vectors and sliders to change the coefficients."></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="subsec-linear-combinations-6-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="subsec-linear-combinations-6-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<details id="subsec-linear-combinations-6-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="subsec-linear-combinations-6-2-3-1">Move the sliders to change the coefficients of <span class="process-math">\(v_1\)</span> and <span class="process-math">\(v_2\text{.}\)</span>  Note that any vector on the plane can be obtained as a linear combination of <span class="process-math">\(v_1,v_2\)</span> with suitable coefficients.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-6-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-linear-combinations-6-2-2-1">Move the sliders to change the coefficients of <span class="process-math">\(v_1\)</span> and <span class="process-math">\(v_2\text{.}\)</span>  Note that any vector on the plane can be obtained as a linear combination of <span class="process-math">\(v_1,v_2\)</span> with suitable coefficients.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-linear-combinations-6-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-linear-combinations-6-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.16<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Linear combinations of two vectors in <span class="process-math">\(\R^2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.16"><a tabindex="-1" href="#subsec-linear-combinations-6" title="Copy heading and permalink for Figure 2.1.16" aria-label="Copy heading and permalink for Figure 2.1.16">🔗</a></div></figcaption>
@@ -920,18 +888,14 @@ c_1v_1 + c_2v_2 + \cdots + c_kv_k
 <span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.17</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear combinations of three vectors.</span>
 </h3></summary>
 <article class="question example-like knowl__content">
-<figure class="figure figure-like" id="subsec-linear-combinations-7-2"><div class="interactive-iframe-container">
-<iframe src="external/iframes/spans-if.html?v1=2,-1,1&amp;v2=1,1,-1&amp;v3=-1,1,4&amp;range=5&amp;captions=combo" id="subsec-linear-combinations-7-2-2" style="width:540px; height:675px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-linear-combinations-7-2-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="subsec-linear-combinations-7-2-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-7-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="subsec-linear-combinations-7-2"><div class="interactive-iframe-container"><iframe src="external/iframes/spans-if.html?v1=2,-1,1&amp;v2=1,1,-1&amp;v3=-1,1,4&amp;range=5&amp;captions=combo" id="subsec-linear-combinations-7-2-2" style="width:540px; height:675px; display: block; " title="Interactive visualization of linear combinations of three vectors in R3, with draggable vectors and sliders to change the coefficients."></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="subsec-linear-combinations-7-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="subsec-linear-combinations-7-2-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<details id="subsec-linear-combinations-7-2-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="subsec-linear-combinations-7-2-2-3-1">Move the sliders to change the coefficients of <span class="process-math">\(v_1\text{,}\)</span> <span class="process-math">\(v_2\text{,}\)</span> and <span class="process-math">\(v_3\text{.}\)</span>  Note how the parallelogram law for addition of three vectors is more of a “parallepiped law”.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-7-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-linear-combinations-7-2-2-2-1">Move the sliders to change the coefficients of <span class="process-math">\(v_1\text{,}\)</span> <span class="process-math">\(v_2\text{,}\)</span> and <span class="process-math">\(v_3\text{.}\)</span>  Note how the parallelogram law for addition of three vectors is more of a “parallepiped law”.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-7-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-linear-combinations-7-2-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-linear-combinations-7-2-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.18<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Linear combinations of three vectors.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.18"><a tabindex="-1" href="#subsec-linear-combinations-7-2" title="Copy heading and permalink for Figure 2.1.18" aria-label="Copy heading and permalink for Figure 2.1.18">🔗</a></div></figcaption>
@@ -941,7 +905,7 @@ c_1v_1 + c_2v_2 + \cdots + c_kv_k
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.19</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear Combinations of a Single Vector.</span>
 </h3>
 <div class="para logical" id="subsec-linear-combinations-8-3">
-<div class="para">A linear combination of a single vector <span class="process-math">\(v = {1\choose 2}\)</span> is just a scalar multiple of <span class="process-math">\(v\text{.}\)</span>  So some examples include</div>
+<div class="para">A linear combination of a single vector <span class="process-math">\(v = \begin{pmatrix} 1 \\ 2 \end{pmatrix}\)</span> is just a scalar multiple of <span class="process-math">\(v\text{.}\)</span>  So some examples include</div>
 <div class="displaymath process-math" id="subsec-linear-combinations-8-3-3">
 \begin{gather*}
 v=\begin{pmatrix}
@@ -959,9 +923,10 @@ v=\begin{pmatrix}
 <div class="para">The set of all linear combinations is the <em class="emphasis">line through <span class="process-math">\(v\)</span></em>.  (Unless <span class="process-math">\(v=0\text{,}\)</span> in which case any scalar multiple of <span class="process-math">\(v\)</span> is again <span class="process-math">\(0\text{.}\)</span>)</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-8-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;">
-<img src="generated/latex-image/subsec-linear-combinations-8-4.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-linear-combinations-8-4-description" style="width: 160%; margin-left: -30%;">
-<div class="para" id="subsec-linear-combinations-8-4-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-8-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="image-box" style="width: 55%; margin-left: 22.5%; margin-right: 22.5%;">
+<img src="generated/latex-image/subsec-linear-combinations-8-4.svg" role="img" class="contained" alt="A vector and the line through the origin containing all its scalar multiples."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-linear-combinations-8-4-description" style="width: 145.45%; margin-left: -22.73%;">
+<div class="para" id="subsec-linear-combinations-8-4-2-1">The vector <span class="process-math">\(v\)</span> extends from the origin upward and to the right. A line passes through the origin parallel to <span class="process-math">\(v\text{,}\)</span> extending infinitely in both directions and representing all scalar multiples of <span class="process-math">\(v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-8-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 2.1.19: Linear Combinations of a Single Vector"><a tabindex="-1" href="#subsec-linear-combinations-8" title="Copy heading and permalink for Example 2.1.19: Linear Combinations of a Single Vector" aria-label="Copy heading and permalink for Example 2.1.19: Linear Combinations of a Single Vector">🔗</a></div>
@@ -985,9 +950,10 @@ v_1 = \begin{pmatrix}
 <div class="para">is the <em class="emphasis">line</em> containing both vectors.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-9-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;">
-<img src="generated/latex-image/subsec-linear-combinations-9-4.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-linear-combinations-9-4-description" style="width: 160%; margin-left: -30%;">
-<div class="para" id="subsec-linear-combinations-9-4-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-9-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="image-box" style="width: 55%; margin-left: 22.5%; margin-right: 22.5%;">
+<img src="generated/latex-image/subsec-linear-combinations-9-4.svg" role="img" class="contained" alt="Two vectors pointing in opposite directions along a line through the origin."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-linear-combinations-9-4-description" style="width: 145.45%; margin-left: -22.73%;">
+<div class="para" id="subsec-linear-combinations-9-4-2-1">The vectors <span class="process-math">\(v_1\)</span> and <span class="process-math">\(v_2\)</span> share a common tail at the origin and lie on the same line. Vector <span class="process-math">\(v_1\)</span> points upward and to the right, while <span class="process-math">\(v_2\)</span> points downward and to the left. The line represents all scalar multiples of either vector.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-9-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
 <div class="para" id="subsec-linear-combinations-9-5">The difference between this and the previous <a href="sec-vectors.html#vectors-eg-lincombo-plane" class="xref" data-knowl="./knowl/xref/vectors-eg-lincombo-plane.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.1.15">Example 15</a> is that both vectors lie on the same line.  Hence any scalar multiples of <span class="process-math">\(v_1,v_2\)</span> lie on that line, as does their sum.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-9-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -998,18 +964,14 @@ v_1 = \begin{pmatrix}
 <span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.21</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear combinations of two collinear vectors.</span>
 </h3></summary>
 <article class="question example-like knowl__content">
-<figure class="figure figure-like" id="subsec-linear-combinations-10-2"><div class="interactive-iframe-container">
-<iframe src="external/iframes/spans-if.html?v1=2,2&amp;v2=-1,-1&amp;range=5&amp;captions=combo&amp;grid=disabled" id="subsec-linear-combinations-10-2-2" style="width:540px; height:675px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="subsec-linear-combinations-10-2-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="subsec-linear-combinations-10-2-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-10-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="subsec-linear-combinations-10-2"><div class="interactive-iframe-container"><iframe src="external/iframes/spans-if.html?v1=2,2&amp;v2=-1,-1&amp;range=5&amp;captions=combo&amp;grid=disabled" id="subsec-linear-combinations-10-2-2" style="width:540px; height:675px; display: block; " title="Interactive visualization of linear combinations of two collinear vectors in R2, with draggable vectors and sliders to change the coefficients."></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="subsec-linear-combinations-10-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="subsec-linear-combinations-10-2-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<details id="subsec-linear-combinations-10-2-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="subsec-linear-combinations-10-2-2-3-1">Move the sliders to change the coefficients of <span class="process-math">\(v_1,v_2\text{.}\)</span>  Note that there is no way to “escape” the line.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-10-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-linear-combinations-10-2-2-2-1">Move the sliders to change the coefficients of <span class="process-math">\(v_1,v_2\text{.}\)</span>  Note that there is no way to “escape” the line.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-linear-combinations-10-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-linear-combinations-10-2-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#subsec-linear-combinations-10-2-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.22<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Linear combinations of two collinear vectors in <span class="process-math">\(\R^2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.22"><a tabindex="-1" href="#subsec-linear-combinations-10-2" title="Copy heading and permalink for Figure 2.1.22" aria-label="Copy heading and permalink for Figure 2.1.22">🔗</a></div></figcaption>

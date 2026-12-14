@@ -42,8 +42,8 @@ lang: "en-US",
 <meta name="twitter:description" content="An introduction to matrix algebra with an emphasis on geometric intuition.">
 <meta property="og:description" content="An introduction to matrix algebra with an emphasis on geometric intuition.">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.58"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.58"></script><!--** eBookCongig is necessary to configure interactive       **-->
-<!--** Runestone components to run locally in reader's browser **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
 <script type="text/javascript">
@@ -54,24 +54,13 @@ eBookConfig.course = 'PTX_Course_Title_Here';
 eBookConfig.basecourse = 'PTX_Base_Course';
 eBookConfig.isLoggedIn = false;
 eBookConfig.email = '';
-eBookConfig.isInstructor = false;
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
-eBookConfig.readings = null;
-eBookConfig.activities = null;
-eBookConfig.downloadsEnabled = false;
-eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
-eBookConfig.build_info = "";
-eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.5';
-eBookConfig.jobehost = '';
-eBookConfig.proxyuri_runs = '';
-eBookConfig.proxyuri_files = '';
-eBookConfig.enable_chatcodes =  false;
+eBookConfig.runestone_version = '8.4.6';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><link rel="icon" type="image/png" sizes="32x32" href="external/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="external/favicon/favicon-16x16.png">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
@@ -989,8 +978,8 @@ a - b + c = 11
 <div class="displaymath process-math">
 \begin{align*}
 \left(\begin{array}{rrrr|r}1 \amp 0 \amp 0 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp 1\end{array}\right),
-\qquad \left(\begin{array}{rrrr|r}0 \amp 1 \amp 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp 1\end{array}\right), \quad \textup{
-or } \quad \left(\begin{array}{rrrr|r}0 \amp 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp 1\end{array}\right)\text{.}
+\left(\begin{array}{rrrr|r}0 \amp 1 \amp 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp 1\end{array}\right),  \textup{
+or } \left(\begin{array}{rrrr|r}0 \amp 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp 1\end{array}\right)\text{.}
 \end{align*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-row-reduction-7-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1073,19 +1062,29 @@ x + y = 1
 <div class="para">Yes.  For example, take the lines <span class="process-math">\(x - y = 0\text{,}\)</span> <span class="process-math">\(2x-2y = 0\text{,}\)</span> and <span class="process-math">\(y =1\text{.}\)</span>  The first two lines are the same line, which intersects the non-parallel line <span class="process-math">\(y=1\)</span> at exactly one point, namely when <span class="process-math">\(x=y=1\text{.}\)</span> To illustrate the example, we solve the augmented system below to find the unique solution.</div>
 <div class="displaymath process-math">
 \begin{align*}
-\left(\begin{array}{rr|r}1 \amp -1 \amp 0\\
-2 \amp -2 \amp 0\\
-0 \amp 1 \amp 1\end{array}\right)
-\amp  \xrightarrow[]{R_2 = R_2 -2R_1}
-\left(\begin{array}{rr|r}1 \amp -1 \amp 0\\
-0 \amp 0 \amp 0\\
-0 \amp 1 \amp 1\end{array}\right) \xrightarrow[]{R_1 \leftrightarrow R_2}
-\left(\begin{array}{rr|r}1 \amp -1 \amp 0\\
-0 \amp 1 \amp 1\\
-0 \amp 0 \amp 0\end{array}\right) \xrightarrow[]{R_1 = R_1 + R_2}
-\left(\begin{array}{rr|r}1 \amp 0 \amp 1\\
-0 \amp 1 \amp 1\\
-0 \amp 0 \amp 0\end{array}\right)\text{.}
+\left(\begin{array}{rr|r}
+1 \amp -1 \amp 0 \\
+2 \amp -2 \amp 0 \\
+0 \amp  1 \amp 1
+\end{array}\right)
+\amp \xrightarrow[]{R_2 = R_2 - 2R_1} 
+\left(\begin{array}{rr|r}
+1 \amp -1 \amp 0 \\
+0 \amp  0 \amp 0 \\
+0 \amp  1 \amp 1
+\end{array}\right)\\
+\amp \xrightarrow[]{R_2 \leftrightarrow R_3} 
+\left(\begin{array}{rr|r}
+1 \amp -1 \amp 0 \\
+0 \amp  1 \amp 1 \\
+0 \amp  0 \amp 0
+\end{array}\right)\\
+\amp \xrightarrow[]{R_1 = R_1 + R_2}
+\left(\begin{array}{rr|r}
+1 \amp 0 \amp 1 \\
+0 \amp 1 \amp 1 \\
+0 \amp 0 \amp 0
+\end{array}\right)
 \end{align*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-row-reduction-7-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1101,27 +1100,35 @@ x + y = 1
 <div class="para">We put this into an augmented matrix and row-reduce:</div>
 <div class="displaymath process-math">
 \begin{align*}
-\left(\begin{array}{rrr|r}2 \amp -3 \amp 1 \amp 6\\
-1 \amp -1 \amp 0 \amp 4\\
-0 \amp 1 \amp -1 \amp 2\end{array}\right)
-\amp
-\xrightarrow[]{R_1 \leftrightarrow R_2}
-\left(\begin{array}{rrr|r}1 \amp -1 \amp 0 \amp 4\\
-2 \amp -3 \amp 1 \amp 6\\
-0 \amp 1 \amp -1 \amp 2\end{array}\right)
-\xrightarrow[]{R_2 = R_2 - 2 R_1}
-\left(\begin{array}{rrr|r}1 \amp -1 \amp 0 \amp 4\\
-0 \amp -1 \amp 1 \amp 2\\
-0 \amp 1 \amp -1 \amp 2\end{array}\right)\\
-\amp
-\xrightarrow[\textup{then } R_3 = R_3 - R_2]{R_2 = (-1)*R_2}
-\left(\begin{array}{rrr|r}1 \amp -1 \amp 0 \amp 4\\
-0 \amp 1 \amp -1 \amp 2\\
-0 \amp 0 \amp 0 \amp 0\end{array}\right)
-\xrightarrow[]{R_1 = R_1 + R_2}
-\left(\begin{array}{rrr|r}1 \amp 0 \amp -1 \amp 6\\
-0 \amp 1 \amp -1 \amp 2\\
-0 \amp 0 \amp 0 \amp 0\end{array}\right)\text{.}
+\left(\begin{array}{rrr|r}
+2 \amp -3 \amp  1 \amp 6 \\
+1 \amp -1 \amp  0 \amp 4 \\
+0 \amp  1 \amp -1 \amp 2
+\end{array}\right)
+\xrightarrow[]{R_1 \leftrightarrow R_2} \amp 
+\left(\begin{array}{rrr|r}
+1 \amp -1 \amp  0 \amp 4 \\
+2 \amp -3 \amp  1 \amp 6 \\
+0 \amp  1 \amp -1 \amp 2
+\end{array}\right)\\
+\xrightarrow[]{R_2 = R_2 - 2R_1} \amp 
+\left(\begin{array}{rrr|r}
+1 \amp -1 \amp  0 \amp  4 \\
+0 \amp -1 \amp  1 \amp -2 \\
+0 \amp  1 \amp -1 \amp  2
+\end{array}\right)\\
+\xrightarrow[\textup{then } R_3 = R_3 - R_2]{R_2 = (-1)R_2} \amp 
+\left(\begin{array}{rrr|r}
+1 \amp -1 \amp  0 \amp 4 \\
+0 \amp  1 \amp -1 \amp 2 \\
+0 \amp  0 \amp  0 \amp 0
+\end{array}\right)\\
+\xrightarrow[]{R_1 = R_1 + R_2} \amp 
+\left(\begin{array}{rrr|r}
+1 \amp 0 \amp -1 \amp 6 \\
+0 \amp 1 \amp -1 \amp 2 \\
+0 \amp 0 \amp  0 \amp 0
+\end{array}\right)\text{.}
 \end{align*}
 </div>
 <div class="para">Now that we have found the RREF of the matrix, we see that <span class="process-math">\((x_1, x_2, x_3)\)</span> is a solution as long as <span class="process-math">\(x_1 - x_3 = 6\)</span> and <span class="process-math">\(x_2 - x_3 = 2\text{.}\)</span>  To find a solution, we could just pre-set our favorite value for one of the variables and see if we could solve for the others.  For example, if we set <span class="process-math">\(x_1 = 1\text{,}\)</span> then to satisfy <span class="process-math">\(x_1 - x_3 = 6\)</span> we need <span class="process-math">\(x_3 = -5\text{,}\)</span> and now the second equation becomes</div>
@@ -1135,7 +1142,7 @@ x_2 - x_3 = 2, \qquad x_2 - (-5) = 2, \qquad x_2 = -3\text{.}
 </div>
 <div class="para">To get a second solution, we could set <span class="process-math">\(x_3 = 0\)</span> and solve for <span class="process-math">\(x_1\)</span> and <span class="process-math">\(x_2\text{:}\)</span>  <span class="process-math">\(x_1 - x_3 = 6\)</span> gives <span class="process-math">\(x_1 = 6\text{,}\)</span> and then <span class="process-math">\(x_2-x_3 = 2\)</span> gives <span class="process-math">\(x_2 = 2\text{,}\)</span> so <span class="process-math">\((6, 2, 0)\)</span> is a second solution.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-row-reduction-7-13-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para">In reality, there are infinitely many solutions to this system of equations.  We’ll see in section 1.3 that this consistent system has <span class="process-math">\(x_3\)</span> as a <em class="emphasis">free</em> variable because its column does not have a pivot, which means that we can set <span class="process-math">\(x_3\)</span> equal to any real number and then solve for <span class="process-math">\(x_1\)</span> and <span class="process-math">\(x_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-row-reduction-7-13-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para">In reality, there are infinitely many solutions to this system of equations.  We’ll see in <a href="sec-parametric-form.html" class="internal" title="Section 1.3: Parametric Form">Section 1.3</a> that this consistent system has <span class="process-math">\(x_3\)</span> as a <em class="emphasis">free</em> variable because its column does not have a pivot, which means that we can set <span class="process-math">\(x_3\)</span> equal to any real number and then solve for <span class="process-math">\(x_1\)</span> and <span class="process-math">\(x_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-row-reduction-7-13-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 1.2.4.13.1"><a tabindex="-1" href="#sec-row-reduction-7-13-2" title="Copy heading and permalink for Solution 1.2.4.13.1" aria-label="Copy heading and permalink for Solution 1.2.4.13.1">🔗</a></div>
 </div></details>
@@ -1282,41 +1289,62 @@ x_1 + x_2 + \cdots + x_{70} = 0\text{.}
 <div class="para logical">
 <div class="displaymath process-math">
 \begin{align*}
-\left(\begin{array}{rrr|r}-5 \amp 6 \amp -5 \amp 17\\
-0 \amp 2 \amp 0 \amp 4\\
--2 \amp 2 \amp -2 \amp 6\end{array}\right)
-\amp
-\xrightarrow[]{R_1 \leftrightarrow R_3}
-\left(\begin{array}{rrr|r}-2 \amp 2 \amp -2 \amp 6\\
-0 \amp 2 \amp 0 \amp 4\\
--5 \amp 6 \amp -5 \amp 17\end{array}\right)
-\xrightarrow[]{R_1 = \frac{-R_1}{2}}
-\left(\begin{array}{rrr|r}1 \amp -1 \amp 1 \amp -3\\
-0 \amp 2 \amp 0 \amp 4\\
--5 \amp 6 \amp -5 \amp 17\end{array}\right)\\
-\amp
-\xrightarrow[]{R_3= R_3 + 5R_1} \left(\begin{array}{rrr|r}1 \amp -1 \amp 1 \amp -3\\
-0 \amp 2 \amp 0 \amp 4\\
-0 \amp 1 \amp 0 \amp 2\end{array}\right)
-\xrightarrow[]{R_2 = \frac{R_2}{2}} \left(\begin{array}{rrr|r}1 \amp -1 \amp 1 \amp -3\\
-0 \amp 1 \amp 0 \amp 2\\
-0 \amp 1 \amp 0 \amp 2\end{array}\right)\\
-\amp
-\xrightarrow[]{R_3 = R_3 - R_2}
-\left(\begin{array}{rrr|r}1 \amp 0 \amp 1 \amp -1\\
-0 \amp 1 \amp 0 \amp 2\\
-0 \amp 0 \amp 0 \amp 0\end{array}\right)
+\left(\begin{array}{rrr|r}
+-5 \amp 6 \amp -5 \amp 17 \\
+0 \amp 2 \amp  0 \amp 4 \\
+-2 \amp 2 \amp -2 \amp 6
+\end{array}\right)
+\xrightarrow[]{R_1 \leftrightarrow R_3} \amp
+\left(\begin{array}{rrr|r}
+-2 \amp 2 \amp -2 \amp 6 \\
+0 \amp 2 \amp  0 \amp 4 \\
+-5 \amp 6 \amp -5 \amp 17
+\end{array}\right)\\
+\xrightarrow[]{R_1 = \frac{-R_1}{2}} \amp
+\left(\begin{array}{rrr|r}
+1 \amp -1 \amp 1 \amp -3 \\
+0 \amp  2 \amp 0 \amp  4 \\
+-5 \amp  6 \amp -5 \amp 17
+\end{array}\right)\\
+\xrightarrow[]{R_3 = R_3 + 5R_1} \amp
+\left(\begin{array}{rrr|r}
+1 \amp -1 \amp 1 \amp -3 \\
+0 \amp  2 \amp 0 \amp  4 \\
+0 \amp  1 \amp 0 \amp  2
+\end{array}\right)\\
+\xrightarrow[]{R_2 = \frac{R_2}{2}} \amp
+\left(\begin{array}{rrr|r}
+1 \amp -1 \amp 1 \amp -3 \\
+0 \amp  1 \amp 0 \amp  2 \\
+0 \amp  1 \amp 0 \amp  2
+\end{array}\right)\\
+\xrightarrow[]{R_3 = R_3 - R_2} \amp
+\left(\begin{array}{rrr|r}
+1 \amp -1 \amp 1 \amp -3 \\
+0 \amp  1 \amp 0 \amp  2 \\
+0 \amp  0 \amp 0 \amp  0
+\end{array}\right)\\
+\xrightarrow[]{R_1 = R_1 + R_2} \amp
+\left(\begin{array}{rrr|r}
+1 \amp 0 \amp 1 \amp -1 \\
+0 \amp 1 \amp 0 \amp  2 \\
+0 \amp 0 \amp 0 \amp  0
+\end{array}\right)
 \end{align*}
 </div>
 <div class="para">The first two columns are the pivot columns, so the system is consistent and <span class="process-math">\(x_3\)</span> is free.  The first equation is <span class="process-math">\(x_1 + x_3 = -1\)</span> and the second is <span class="process-math">\(x_2 = 2\text{,}\)</span> so</div>
 <div class="displaymath process-math">
 \begin{gather*}
-x_1 = -1-x_3, \qquad x_2 = 2, \qquad x_3 = x_3 \quad \textup{
-( any real number)}\text{.}
+x_1 = -1-x_3, \qquad x_2 = 2, \qquad x_3 = x_3 \quad (x_3\textup{ any real number)}\text{.}
 \end{gather*}
 </div>
-<div class="para">Equivalently, \ <span class="process-math">\((x_1, x_2, x_3) = (-1 - x_3, \ 2, \ x_3) \ \textup{ where\)</span>x_3<span class="process-math">\(is any real number}.\)</span>
+<div class="para">Equivalently,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(x_1, x_2, x_3) = (-1 - x_3, \ 2, \ x_3)
+\end{equation*}
 </div>
+<div class="para">where <span class="process-math">\(x_3\)</span> is any real number.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-parametric-form-5-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.3.5.1"><a tabindex="-1" href="#sec-parametric-form-5-5-2" title="Copy heading and permalink for Solution 1.3.3.5.1" aria-label="Copy heading and permalink for Solution 1.3.3.5.1">🔗</a></div>
@@ -1338,10 +1366,13 @@ x_1 = -1-x_3, \qquad x_2 = 2, \qquad x_3 = x_3 \quad \textup{
 <div class="para logical">
 <div class="para">The first and third columns are the pivot columns, so the system is consistent and the variables <span class="process-math">\(x_2\text{,}\)</span> <span class="process-math">\(x_4\text{,}\)</span> and <span class="process-math">\(x_5\)</span> are free. Putting the free variables to the right hand side in the equations <span class="process-math">\(x_1 - 2x_2 - 2x_4 + 4x_5 = 3\)</span> and <span class="process-math">\(x_3-2x_4+3x_5 = 1\text{,}\)</span> we get the equations below where <span class="process-math">\(x_2\text{,}\)</span> <span class="process-math">\(x_4\text{,}\)</span> and <span class="process-math">\(x_5\)</span> are any real numbers:</div>
 <div class="displaymath process-math">
-\begin{gather*}
-x_1 = 3 + 2x_2 + 2x_4 -4x_5 \qquad x_2 = x_2 \qquad x_3 = 1 + 2x_4 -
-3x_5 \qquad x_4 = x_4 \qquad x_5 = x_5\text{.}
-\end{gather*}
+\begin{align*}
+x_1 \amp = 3 + 2x_2 + 2x_4 -4x_5 \\
+x_2 \amp = x_2 \\
+x_3 \amp = 1 + 2x_4 -3x_5 \\
+x_4 \amp = x_4 \\
+x_5 \amp = x_5\text{.}
+\end{align*}
 </div>
 <div class="para">Equivalently,</div>
 <div class="displaymath process-math">
@@ -1363,48 +1394,65 @@ x_1 = 3 + 2x_2 + 2x_4 -4x_5 \qquad x_2 = x_2 \qquad x_3 = 1 + 2x_4 -
 <div class="para logical">
 <div class="displaymath process-math">
 \begin{align*}
-\left(\begin{array}{rrrr|r}1 \amp 1 \amp -2 \amp 3 \amp 4\\
--2 \amp 3 \amp 0 \amp 1 \amp 1\\
-3 \amp 8 \amp -10 \amp 16 \amp 21\\
--5 \amp 5 \amp 2 \amp -1 \amp -2\end{array}\right)
-\xrightarrow[R_3 = R_3 -3R_1, \ R_4 = R_4 + 5R_1]{R_2 = R_2 + 2R_1}
+{ \small
+\left(\begin{array}{rrrr|r}
+1 \amp 1 \amp -2 \amp 3 \amp 4 \\
+-2 \amp 3 \amp 0 \amp 1 \amp 1 \\
+3 \amp 8 \amp -10 \amp 16 \amp 21 \\
+-5 \amp 5 \amp 2 \amp -1 \amp -2
+\end{array}\right)}
+\xrightarrow[
+R_4 = R_4 + 5R_1]{
+\substack{
+R_2 = R_2 + 2R_1 \\
+R_3 = R_3 - 3R_1
+}
+}
 \amp
-\left(\begin{array}{rrrr|r}1 \amp 1 \amp -2 \amp 3 \amp 4\\
-0 \amp 5 \amp -4 \amp 7 \amp 9\\
-0 \amp 5 \amp -4 \amp 7 \amp 9\\
-0 \amp 10 \amp -8 \amp 14 \amp 18\end{array}\right)\\
-\xrightarrow[R_4 = R_4 - 2R_2]{R_3 = R_3 - R_2}
+\small
+\left(\begin{array}{rrrr|r}
+1 \amp 1 \amp -2 \amp 3 \amp 4 \\
+0 \amp 5 \amp -4 \amp 7 \amp 9 \\
+0 \amp 5 \amp -4 \amp 7 \amp 9 \\
+0 \amp 10 \amp -8 \amp 14 \amp 18
+\end{array}\right)\\
+\xrightarrow[R_4 = R_4 - 2R_2]
+{R_3 = R_3 - R_2}
 \amp
-\left(\begin{array}{rrrr|r}1 \amp 1 \amp -2 \amp 3 \amp 4\\
-0 \amp 5 \amp -4 \amp 7 \amp 9\\
-0 \amp 0 \amp 0 \amp 0 \amp 0\\
-0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)\\
+\small
+\left(\begin{array}{rrrr|r}
+1 \amp 1 \amp -2 \amp 3 \amp 4 \\
+0 \amp 5 \amp -4 \amp 7 \amp 9 \\
+0 \amp 0 \amp 0 \amp 0 \amp 0 \\
+0 \amp 0 \amp 0 \amp 0 \amp 0
+\end{array}\right)\\
 \xrightarrow[]{R_2 = R_2/5}
-\amp
-\left(\begin{array}{rrrr|r}1 \amp 1 \amp -2 \amp 3 \amp 4\\
-0 \amp 1 \amp -4/5 \amp 7/5 \amp 9/5\\
-0 \amp 0 \amp 0 \amp 0 \amp 0\\
-0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)\\
+\amp \small
+\left(\begin{array}{rrrr|r}
+1 \amp 1 \amp -2 \amp 3 \amp 4 \\
+0 \amp 1 \amp -4/5 \amp 7/5 \amp 9/5 \\
+0 \amp 0 \amp 0 \amp 0 \amp 0 \\
+0 \amp 0 \amp 0 \amp 0 \amp 0
+\end{array}\right)\\
 \xrightarrow[]{R_1 = R_1 - R_2}
 \amp
-\left(\begin{array}{rrrr|r}1 \amp 0 \amp -6/5 \amp 8/5 \amp 11/5\\
-0 \amp 1 \amp -4/5 \amp 7/5 \amp 9/5\\
-0 \amp 0 \amp 0 \amp 0 \amp 0\\
-0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)\text{.}
+{\small\left(\begin{array}{rrrr|r}
+1 \amp 0 \amp -6/5 \amp 8/5 \amp 11/5 \\
+0 \amp 1 \amp -4/5 \amp 7/5 \amp 9/5 \\
+0 \amp 0 \amp 0 \amp 0 \amp 0 \\
+0 \amp 0 \amp 0 \amp 0 \amp 0
+\end{array}\right)}\text{.}
 \end{align*}
 </div>
 <div class="para">The system is consistent, with free variables <span class="process-math">\(x_3\)</span> and <span class="process-math">\(x_4\text{:}\)</span>
 </div>
 <div class="displaymath process-math">
-\begin{gather*}
-x_1 = \dfrac{11}{5} + \dfrac{6}{5} x_3 - \dfrac{8}{5} x_4
-\qquad
-x_2 = \dfrac{9}{5} + \dfrac{4}{5} x_2 - \dfrac{7}{5} x_4
-\qquad
-x_3 = x_3
-\qquad
-x_4 = x_4\text{.}
-\end{gather*}
+\begin{align*}
+x_1 \amp = \dfrac{11}{5} + \dfrac{6}{5} x_3 - \dfrac{8}{5} x_4\\
+x_2 \amp = \dfrac{9}{5} + \dfrac{4}{5} x_2 - \dfrac{7}{5} x_4\\
+x_3 \amp = x_3\\
+x_4 \amp = x_4\text{.}
+\end{align*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-parametric-form-5-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -1469,13 +1517,21 @@ x_3 = 1
 <details class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
 <div class="para logical">
+<div class="displaymath process-math">
+\begin{align*}
+\left(\begin{array}{rr|r}3 \amp -2 \amp 4 \\ 6 \amp h \amp k\end{array}\right) \xrightarrow[]{R_2=R_2-2R_1} \left(\begin{array}{rr|r}3 \amp -2 \amp 4 \\ 0 \amp h+4 \amp k-8\end{array}\right)\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-parametric-form-5-10-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
 <div class="para">The system is inconsistent if and only if the right column is a pivot column.  Therefore, we need <span class="process-math">\(h+4 = 0\)</span> and <span class="process-math">\(k-8 \neq 0\)</span> so that the rightmost entry of the second row is a pivot.</div>
 <div class="displaymath process-math">
 \begin{gather*}
 h= -4 \qquad k \neq 8\text{.}
 \end{gather*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-parametric-form-5-10-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-parametric-form-5-10-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.3.10.a.1"><a tabindex="-1" href="#sec-parametric-form-5-10-2-2" title="Copy heading and permalink for Solution 1.3.3.10.a.1" aria-label="Copy heading and permalink for Solution 1.3.3.10.a.1">🔗</a></div>
 </div></details>
@@ -1491,7 +1547,7 @@ h= -4 \qquad k \neq 8\text{.}
 h= -4 \qquad k = 8\text{.}
 \end{gather*}
 </div>
-<div class="para">*** In both parts, we are finding <span class="process-math">\(h\)</span> and <span class="process-math">\(k\)</span> so that the lines given by each equation are parallel.  In (a), we solve so that we get two \textit{different} parallel lines.  In (b), each equation gives the \textit{same} line since the second row is two times the first row.</div>
+<div class="para">In both parts, we are finding <span class="process-math">\(h\)</span> and <span class="process-math">\(k\)</span> so that the lines given by each equation are parallel.  In (a), we solve so that we get two <em class="emphasis">different</em> parallel lines.  In (b), each equation gives the <em class="emphasis">same</em> line since the second row is two times the first row.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-parametric-form-5-10-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.3.10.b.1"><a tabindex="-1" href="#sec-parametric-form-5-10-3-2" title="Copy heading and permalink for Solution 1.3.3.10.b.1" aria-label="Copy heading and permalink for Solution 1.3.3.10.b.1">🔗</a></div>

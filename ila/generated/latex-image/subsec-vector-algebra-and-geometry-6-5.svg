@@ -16,7 +16,7 @@
 <path transform="matrix(1.00008,0,0,-1.00006,2.4946824,143.44065)" stroke-width="1.19553" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M113.38579 56.6929 32.7129 110.47484"/>
 <path transform="matrix(-.83208659,-.55470326,-.5547143,.8320699,37.919359,34.76523)" d="M6.80153 0 1.93037 1.84627 3.55475 0 1.93037-1.84627Z"/>
 <path transform="matrix(-.83208659,-.55470326,-.5547143,.8320699,37.919359,34.76523)" stroke-width="1.19553" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M6.80153 0 1.93037 1.84627 3.55475 0 1.93037-1.84627Z"/>
-<use data-text="v" xlink:href="#font_1_1" transform="matrix(8.289745,5.526286,5.5263969,-8.289579,42.27784,45.852869)"/>
-<use data-text="&#x2212;" xlink:href="#font_2_1" transform="matrix(8.289745,5.526286,5.5263969,-8.289579,48.43612,49.958215)"/>
-<use data-text="w" xlink:href="#font_1_2" transform="matrix(8.289745,5.526286,5.5263969,-8.289579,56.725358,55.48417)"/>
+<use data-text="v" xlink:href="#font_1_1" transform="matrix(8.289745,5.526286,5.5263969,-8.289579,59.287218,57.192544)"/>
+<use data-text="&#x2212;" xlink:href="#font_2_1" transform="matrix(8.289745,5.526286,5.5263969,-8.289579,65.445499,61.29789)"/>
+<use data-text="w" xlink:href="#font_1_2" transform="matrix(8.289745,5.526286,5.5263969,-8.289579,73.73473,66.823848)"/>
 </svg>
