@@ -13,7 +13,7 @@ This file keeps track of which sections have been carefully edited for matching 
 | Section 1.2 | Yes - removed slideshow | Yes | Yes; row reducer tool may need rebuilding |
 | Section 1.3 | Yes | Yes | Yes |
 | Section 2.1 | Yes | Yes | N/A |
-| Section 2.2 |  |  |  |
+| Section 2.2 | Yes | Yes | Yes |
 | Section 2.3 |  |  |  |
 | Section 2.4 |  |  |  |
 | Section 2.5 |  |  |  |

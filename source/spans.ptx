@@ -6,7 +6,7 @@ Copyright 2019 Dan Margalit and Joseph Rabinoff
 Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
 any later version published by the Free Software Foundation.  A copy of
-the license is included in gfdl.xml.
+the license is included in gfdl.ptx.
 *********************************************************************-->
 
 <section xml:id="sec-spans">
@@ -81,6 +81,7 @@ x \amp {}-{} \amp y \amp {}={} \amp 8 \amp {} \\
     </p>
 
     <definition>
+      <title>Vector Equation</title>
       <idx><h>Vector equation</h><h>definition of</h></idx>
       <statement>
         <p>A <term>vector equation</term> is an equation involving a linear combination of vectors with possibly unknown coefficients.</p>
@@ -109,23 +110,17 @@ x \amp {}-{} \amp y \amp {}={} \amp 8 \amp {} \\
 
     
         <figure xml:id="vectors-figure-consistent">
-      <caption>A picture of the above vector equation.  Try to solve the equation geometrically by moving the sliders.</caption>
+      <caption>A picture of the above vector equation.</caption>
       <interactive
           iframe="iframes/spans-if.html?v1=1,2,6&amp;v2=-1,-2,-1&amp;target=8,16,3&amp;range=20&amp;camera=3,.5,1.5"
           width="90%"
-          aspect="4:5">
+          aspect="4:4">
         <shortdescription>
-          <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+          Interactive figure illustrating a consistent vector equation in 3D.
         </shortdescription>
-        <description>
-          <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-          <p>
-            
-          </p>
-        </description>
         <instructions>
           <p>
-            
+            Solve the equation geometrically by moving the sliders.
           </p>
         </instructions>
       </interactive>
@@ -240,7 +235,7 @@ x \amp {}-{} \amp y \amp {}={} \amp 8 \amp {} \\
 
 
     <algorithm>
-      <title>Solving a vector equation</title>
+      <title>Solving a Vector Equation</title>
       <idx><h>Vector equation</h><h>solving</h></idx>
       <p>In general, the vector equation
       <md>
@@ -310,6 +305,7 @@ x_1 \amp {}-{} \amp x_2 \amp {}-{} \amp 3x_3 \amp {}={} \amp 5 \amp {}
     </p>
 
     <definition xml:id="vectors-defn-span">
+      <title>Span</title>
       <idx><h>Span</h><h>definition of</h></idx>
       <statement>
         <sidebyside widths="5% 90%">
@@ -328,7 +324,7 @@ x_1 \amp {}-{} \amp x_2 \amp {}-{} \amp 3x_3 \amp {}={} \amp 5 \amp {}
       </statement>
     </definition>
 
-    <p>The above <xref ref="vectors-defn-span"/> is the first of several <em>essential definitions</em> that we will see in this textbook.  They are essential in that they form the essence of the subject of linear algebra: learning linear algebra means (in part) learning these definitions.  All of the definitions are important, but it is essential that you learn and understand the definitions marked as such.
+    <p>This is the first of several <em>essential definitions</em> that we will see in this textbook, marked with the red triangle icon.  They are essential in that they form the essence of the subject of linear algebra: learning linear algebra means (in part) learning these definitions.  All of the definitions are important, but it is essential that you learn and understand the definitions marked as such.
     </p>
 
     <note xml:id="set-builder-notation">
@@ -347,7 +343,7 @@ x_1 \amp {}-{} \amp x_2 \amp {}-{} \amp 3x_3 \amp {}={} \amp 5 \amp {}
     </note>
 
     <note>
-      <title>Three characterizations of consistency</title>
+      <title>Three Characterizations of Consistency</title>
       <idx><h>System of linear equations</h><h>consistent</h><h>span criterion</h></idx>
       <p>Now we have three equivalent ways of making the same statement:
       <ol>
@@ -375,26 +371,20 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
     <p><term>Equivalent</term> means that, for any given list of vectors <m>v_1,v_2,\ldots,v_k,\,b</m>, either all three statements are true, or all three statements are false.</p>
 
     <figure xml:id="vectors-fig-inconsistent">
-      <caption>This is a picture of an <em>inconsistent</em> linear system: the vector <m>w</m> on the right-hand side of the equation <m>x_1v_1 + x_2v_2 = w</m> is not in the span of <m>v_1,v_2</m>.  Convince yourself of this by trying to solve the equation
-      <m>x_1v_1 + x_2v_2 = w</m>
-      by moving the sliders, and by row reduction.  Compare <xref ref="vectors-figure-consistent"/>.</caption>
+      <caption>This is a picture of an <em>inconsistent</em> linear system: the vector <m>w</m> on the right-hand side of the equation <m>x_1v_1 + x_2v_2 = w</m> is not in the span of <m>v_1,v_2</m>.  </caption>
       <idx><h>System of linear equations</h><h>inconsistent</h><h>picture of</h></idx>
       <interactive
           iframe="iframes/spans-if.html?v1=1,2,6&amp;v2=-1,-2,-1&amp;target=2,-2,0&amp;range=8&amp;camera=3,.5,1.5"
           width="90%"
-          aspect="4:5">
+          aspect="4:4">
         <shortdescription>
-          <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+          Interactive figure illustrating an inconsistent vector equation in 3D.
         </shortdescription>
-        <description>
-          <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-          <p>
-            
-          </p>
-        </description>
         <instructions>
           <p>
-            
+            Convince yourself that the system is inconsistent by trying to solve the equation
+      <m>x_1v_1 + x_2v_2 = w</m>
+      by moving the sliders, and by row reduction.  Compare with <xref ref="vectors-figure-consistent"/>.
           </p>
         </instructions>
       </interactive>
@@ -405,190 +395,235 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
       <idx><h>Span</h><h>pictures of</h></idx>
 
       <p>Drawing a picture of <m>\Span\{v_1,v_2,\ldots,v_k\}</m> is the same as drawing a picture of all linear combinations of <m>v_1,v_2,\ldots,v_k</m>.</p>
-      <figure>
-        <caption>Pictures of spans in <m>\R^2</m>.</caption>
-        <image width="90%">
-          <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}[thin border nodes, scale=.9]
-\begin{scope}
-  \draw[grid lines] (-3,-2) grid (4, 3);
-  \path[clip] (-3,-2) rectangle (4, 3);
-  \draw[thin, seq4] ($-2*(2,1)$) -- ($2*(2,1)$);
-  \node[seq4,whitebg] at (0,2) {$\Span\{v\}$};
-  \draw[vector, seq1] (0,0) to["$v$"] (2,1);
-  \point at (0,0);
-\end{scope}
+      <figure xml:id="fig-R2-span-examples">
 
-\begin{scope}[xshift=8cm]
-  \draw[grid lines] (-3,-2) grid (4, 3);
-  \fill[seq4!30, nearly transparent] (-3,-2) rectangle (4,3);
-  \node[seq4] at (.5,2.5) {$\Span\{v,w\}$};
-  \draw[vector, seq1] (0,-1) to["$v$"] (1,1);
-  \draw[vector, seq2] (0,-1) to["\strut$w$"'] (1,-1);
-  \point at (0,-1);
-\end{scope}
+    <caption>Pictures of spans in <m>\R^2</m>.</caption>
+    <sbsgroup>
+        <sidebyside widths="45% 45%" margins="2% 2%">
+            <image>
+                <shortdescription>
+                Span of a single vector in R2 is a line through the origin in the direction of the vector.
+                </shortdescription>
+                <latex-image><![CDATA[
+                \begin{tikzpicture}[thin border nodes, scale=.9]
+                  \draw[grid lines] (-3,-2) grid (4, 3);
+                  \path[clip] (-3,-2) rectangle (4, 3);
+                  \draw[thin, seq4] ($-2*(2,1)$) -- ($2*(2,1)$);
+                  \node[seq4,whitebg] at (0,2) {\large$\Span\{v\}$};
+                  \draw[vector, seq1] (0,0) to["$v$"] (2,1);
+                  \point at (0,0);
+                \end{tikzpicture}
+                            ]]></latex-image>
+                        </image>
+            <image>
+              <shortdescription>
+                Span of two non-collinear vectors in R2 is the entire plane R2.
+              </shortdescription>
+              <latex-image><![CDATA[
+              \begin{tikzpicture}[thin border nodes, scale=.9]
+              
+                \draw[grid lines] (-3,-2) grid (4, 3);
+                \fill[seq4!30, nearly transparent] (-3,-2) rectangle (4,3);
+                \node[seq4] at (.5,2.5) {\large$\Span\{v,w\}$};
+                \draw[vector, seq1] (0,-1) to["$v$"] (1,1);
+                \draw[vector, seq2] (0,-1) to["\strut$w$"'] (1,-1);
+                \point at (0,-1);
+              
+              \end{tikzpicture}
+                          ]]></latex-image>
+                      </image>
+        </sidebyside>
 
-\begin{scope}[xshift=4cm, yshift=-7cm]
-  \draw[grid lines] (-3,-3) grid (4, 4);
-  \path[clip] (-3,-3) rectangle (4, 4);
-  \node[seq4] at (.5,2.5) {$\Span\{v,w\}$};
-  \draw[thin, seq4] ($-2*(2,2)$) -- ($2*(2,2)$);
-  \draw[vector, seq1] (0,0) to["$v$"] (2,2);
-  \draw[vector, seq2] (0,0) to["$w$"' pos=.4] (-1,-1);
-  \point at (0,0);
-\end{scope}
-\end{tikzpicture}
-            ]]></latex-image>
-        </image>
+        <sidebyside widths="25% 45% 25%">
+          <p>
+            
+          </p>
+            <image>
+              <shortdescription>
+              Span of two collinear vectors in R2 is a line through the origin in the direction of the vectors.
+              </shortdescription>
+              <latex-image><![CDATA[
+              \begin{tikzpicture}[thin border nodes, scale=.9]
+              
+                \draw[grid lines] (-3,-3) grid (4, 4);
+                \path[clip] (-3,-3) rectangle (4, 4);
+                \node[seq4] at (.5,2.5) {\large$\Span\{v,w\}$};
+                \draw[thin, seq4] ($-2*(2,2)$) -- ($2*(2,2)$);
+                \draw[vector, seq1] (0,0) to["$v$"] (2,2);
+                \draw[vector, seq2] (0,0) to["$w$"' pos=.4] (-1,-1);
+                \point at (0,0);
+              \end{tikzpicture}
+                          ]]></latex-image>
+                      </image>
+                  <p>
+                    
+                  </p>
+              </sidebyside>
+          </sbsgroup>
       </figure>
 
       <figure>
         <caption>Pictures of spans in <m>\R^3</m>.  The span of two noncollinear vectors is the plane containing the origin and the heads of the vectors.  Note that three coplanar (but not collinear) vectors span a plane and not a 3-space, just as two collinear vectors span a line and not a plane.</caption>
-        <image width="90%">
-          <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}[myxyz, thin border nodes, scale=.8]
-\begin{scope}
-  \path[clip, resetxy] (-4,-3) rectangle (4,3);
+        <sbsgroup widths="45% 45%">
+          <sidebyside>
+            <image width="90%">
+              <shortdescription>
+                The span of a single vector in R3 is a line through the origin in the direction of the vector.
+              </shortdescription>
+              <latex-image><![CDATA[
+                \begin{tikzpicture}[myxyz, thin border nodes, scale=.8]
+                  \path[clip, resetxy] (-4,-3) rectangle (4,3);
 
-  \draw[seq4] ($-3*(-1,2,1)$) -- (0,0,0);
+                  \draw[seq4] ($-3*(-1,2,1)$) -- (0,0,0);
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
-    \draw[grid lines] (-2, -2) grid (3, 3);
-  \end{scope}
+                  \begin{scope}[transformxy]
+                    \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
+                    \draw[grid lines] (-2, -2) grid (3, 3);
+                  \end{scope}
 
-  \draw[seq4] (0,0,0) -- ($3*(-1,2,1)$);
-  \node[seq4] at (-1cm, 2cm) {$\Span\{v\}$};
+                  \draw[seq4] (0,0,0) -- ($3*(-1,2,1)$);
+                  \node[seq4] at (-1cm, 2cm) {\large$\Span\{v\}$};
 
-  \draw[vector, seq1] (0,0,0) to["$v$"] (-1,2,1);
-  \draw[thin, densely dotted] (-1,2,1) -- (-1,2,0);
+                  \draw[vector, seq1] (0,0,0) to["$v$"] (-1,2,1);
+                  \draw[thin, densely dotted] (-1,2,1) -- (-1,2,0);
 
-  \point at (0,0,0);
-\end{scope}
+                  \point at (0,0,0);
 
-\begin{scope}[xshift=9cm]
-  \path[clip, resetxy] (-4,-3) rectangle (4,3);
+                \end{tikzpicture}
+                          ]]>
+              </latex-image>
+            </image>
+            <image>
+              <shortdescription>
+                The span of two noncollinear vectors in R3 is the plane containing the origin and the heads of the vectors.
+              </shortdescription>
+              <latex-image><![CDATA[
+              \begin{tikzpicture}[myxyz, thin border nodes, scale=.8]
+                \path[clip, resetxy] (-4,-3) rectangle (4,3);
 
-  \def\v{(-1,2,1)}
-  \def\w{(1,2,.3)}
+                \def\v{(-1,2,1)}
+                \def\w{(1,2,.3)}
 
-  \node[coordinate] (X) at \v {};
-  \node[coordinate] (Y) at \w {};
+                \node[coordinate] (X) at \v {};
+                \node[coordinate] (Y) at \w {};
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, -7) -- (-1.5, -7) -- cycle;
-    \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
-    \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
-  \end{scope}
+                \begin{scope}[x=(X), y=(Y), transformxy]
+                  \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, -7) -- (-1.5, -7) -- cycle;
+                  \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
+                  \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
+                \end{scope}
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
-    \draw[grid lines] (-2, -2) grid (3, 3);
-  \end{scope}
+                \begin{scope}[transformxy]
+                  \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
+                  \draw[grid lines] (-2, -2) grid (3, 3);
+                \end{scope}
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, 7) -- (-1.5, 7) -- cycle;
-    \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
-    \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
-  \end{scope}
+                \begin{scope}[x=(X), y=(Y), transformxy]
+                  \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, 7) -- (-1.5, 7) -- cycle;
+                  \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
+                  \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
+                \end{scope}
 
-  \node[seq4] at (-1cm, 2cm) {$\Span\{v,w\}$};
+                \node[seq4] at (-1cm, 2cm) {\large$\Span\{v,w\}$};
 
-  \draw[vector, seq1] (0,0,0) --
-    node [midway, above] {$v$} \v;
-  \draw[thin, densely dotted] \v -- \projxy\v;
-  \draw[vector, seq2] (0,0,0) --
-    node [midway, below] {\strut$w$} \w;
-  \draw[thin, densely dotted] \w -- \projxy\w;
+                \draw[vector, seq1] (0,0,0) --
+                  node [midway, above] {$v$} \v;
+                \draw[thin, densely dotted] \v -- \projxy\v;
+                \draw[vector, seq2] (0,0,0) --
+                  node [midway, below] {\strut$w$} \w;
+                \draw[thin, densely dotted] \w -- \projxy\w;
 
-  \point at (0,0,0);
-\end{scope}
+                \point at (0,0,0);
 
-\begin{scope}[yshift=-7cm]
-  \path[clip, resetxy] (-4,-3) rectangle (4,3);
+              \end{tikzpicture}
+                          ]]></latex-image>
+                      </image>
+          </sidebyside>
+          <sidebyside>
+            <image>
+              <shortdescription>
+                The span of three noncoplanar vectors in R3 is all of R3.
+              </shortdescription>
+              <latex-image><![CDATA[
+              \begin{tikzpicture}[myxyz, thin border nodes, scale=.8]
+                \path[clip, resetxy] (-4,-3) rectangle (4,3);
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
-    \draw[grid lines] (-2, -2) grid (3, 3);
-  \end{scope}
+                \begin{scope}[transformxy]
+                  \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
+                  \draw[grid lines] (-2, -2) grid (3, 3);
+                \end{scope}
 
-  \draw[vector, seq1] (0,0,0) to["$v$"] (-1,2,1);
-  \draw[thin, densely dotted] (-1,2,1) -- (-1,2,0);
-  \draw[vector, seq2] (0,0,0) to["\strut$w$"'] (1,2,.3);
-  \draw[thin, densely dotted] (1,2,.3) -- (1,2,0);
-  \draw[vector, seq3] (0,0,0) to["$u$"] (.5,-.5,1);
-  \draw[thin, densely dotted] (.5,-.5,1) -- (.5,-.5,0);
+                \draw[vector, seq1] (0,0,0) to["$v$"] (-1,2,1);
+                \draw[thin, densely dotted] (-1,2,1) -- (-1,2,0);
+                \draw[vector, seq2] (0,0,0) to["\strut$w$"'] (1,2,.3);
+                \draw[thin, densely dotted] (1,2,.3) -- (1,2,0);
+                \draw[vector, seq3] (0,0,0) to["$u$"] (.5,-.5,1);
+                \draw[thin, densely dotted] (.5,-.5,1) -- (.5,-.5,0);
 
-  \point at (0,0,0);
+                \point at (0,0,0);
 
-  \fill[seq4!30, nearly transparent, resetxy] (-4,-3) rectangle (4,3);
-  \node[seq4] at (-1cm, 2cm) {$\Span\{u,v,w\}$};
+                \fill[seq4!30, nearly transparent, resetxy] (-4,-3) rectangle (4,3);
+                \node[seq4] at (-1cm, 2cm) {\large$\Span\{u,v,w\}$};
 
-\end{scope}
+              \end{tikzpicture}
+                          ]]>
+              </latex-image>
+            </image>
+            <image>
+              <shortdescription>
+                The span of three coplanar vectors in R3 is the plane containing the origin and the heads of the vectors.
+              </shortdescription>
+              <latex-image><![CDATA[
+              \begin{tikzpicture}[myxyz, thin border nodes, scale=.8]
+                \path[clip, resetxy] (-4,-3) rectangle (4,3);
 
-\begin{scope}[xshift=9cm, yshift=-7cm]
-  \path[clip, resetxy] (-4,-3) rectangle (4,3);
+                \def\v{(-1,2,1)}
+                \def\w{(1,2,.3)}
+                \def\u{(0,2,.65)}
 
-  \def\v{(-1,2,1)}
-  \def\w{(1,2,.3)}
-  \def\u{(0,2,.65)}
+                \node[coordinate] (X) at \v {};
+                \node[coordinate] (Y) at \w {};
 
-  \node[coordinate] (X) at \v {};
-  \node[coordinate] (Y) at \w {};
+                \begin{scope}[x=(X), y=(Y), transformxy]
+                  \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, -7) -- (-1.5, -7) -- cycle;
+                  \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
+                  \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
+                \end{scope}
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, -7) -- (-1.5, -7) -- cycle;
-    \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
-    \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
-  \end{scope}
+                \begin{scope}[transformxy]
+                  \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
+                  \draw[grid lines] (-2, -2) grid (3, 3);
+                \end{scope}
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
-    \draw[grid lines] (-2, -2) grid (3, 3);
-  \end{scope}
+                \begin{scope}[x=(X), y=(Y), transformxy]
+                  \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, 7) -- (-1.5, 7) -- cycle;
+                  \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
+                  \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
+                \end{scope}
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, 7) -- (-1.5, 7) -- cycle;
-    \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
-    \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
-  \end{scope}
+                \node[seq4] at (-1cm, 2cm) {\large$\Span\{u,v,w\}$};
 
-  \node[seq4] at (-1cm, 2cm) {$\Span\{u,v,w\}$};
+                \draw[vector, seq1] (0,0,0) --
+                  node [midway, above] {$v$} \v;
+                \draw[thin, densely dotted] \v -- \projxy\v;
+                \draw[vector, seq2] (0,0,0) --
+                  node [midway, below] {\strut$w$} \w;
+                \draw[thin, densely dotted] \w -- \projxy\w;
+                \draw[vector, seq3] (0,0,0) --
+                  \u node [right] {$u$};
+                \draw[thin, densely dotted] \u -- \projxy\u;
 
-  \draw[vector, seq1] (0,0,0) --
-    node [midway, above] {$v$} \v;
-  \draw[thin, densely dotted] \v -- \projxy\v;
-  \draw[vector, seq2] (0,0,0) --
-    node [midway, below] {\strut$w$} \w;
-  \draw[thin, densely dotted] \w -- \projxy\w;
-  \draw[vector, seq3] (0,0,0) --
-    \u node [right] {$u$};
-  \draw[thin, densely dotted] \u -- \projxy\u;
+                \draw[thin, densely dotted] \v -- \w;
 
-  \draw[thin, densely dotted] \v -- \w;
+                \point at (0,0,0);
 
-  \point at (0,0,0);
-\end{scope}
-
-\end{tikzpicture}
-            ]]></latex-image>
-        </image>
+              \end{tikzpicture}
+                          ]]>
+              </latex-image>
+            </image>
+          </sidebyside>
+        </sbsgroup>
+        
       </figure>
       
             <question>
@@ -598,16 +633,10 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
           <interactive
               iframe="iframes/spans-if.html?v1=1,2&amp;v2=1,0&amp;showPlane=true&amp;range=5&amp;labels=v,w"
               width="90%"
-              aspect="4:5">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive figure illustrating the span of two vectors in R2.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
                 Check <q>Show <m>xv+yw</m></q> and move the sliders to see how every point in the violet region is in fact a linear combination of the two vectors.
@@ -626,16 +655,10 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
           <interactive
               iframe="iframes/spans-if.html?v1=3,2,4&amp;v2=-4,2,1&amp;labels=v,w"
               width="90%"
-              aspect="4:5">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive figure illustrating the span of two vectors in R3.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
                 Check <q>Show <m>xv + yw</m></q> and move the sliders to see how every point in the violet region is in fact a linear combination of the two vectors.
@@ -652,16 +675,10 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
           <interactive
               iframe="iframes/spans-if.html?labels=v,w,u"
               width="90%"
-              aspect="4:5">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive figure illustrating the span of three vectors in R3.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
                 Check <q>Show <m>xv + yw + zu</m></q> and move the sliders to see how every point in the violet region is in fact a linear combination of the three vectors.
@@ -736,7 +753,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
   <exercise>
     <statement correct="no">
       <p>If <m>u</m>, <m>v</m>, and <m>w</m> are nonzero vectors in <m>{\bf R}^2</m>,
-      then Span<m>\{u, v, w\}</m> is <m>{\bf R}^2</m>.</p>
+      then <m>\Span\{u, v, w\}</m> is <m>{\bf R}^2</m>.</p>
     </statement>
     <solution>
       <p>False.  Take <m>v_1=v_2=v_3=\begin{pmatrix}1 \\ 0\end{pmatrix}</m>.  Many other counterexamples
@@ -768,37 +785,60 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
         Consider the following two vectors which characterize two colors in terms of Red, Green, and Blue.
         <md><mrow>\begin{pmatrix}180 \\ 50 \\ 200\end{pmatrix}, \begin{pmatrix}100 \\ 150 \\ 100\end{pmatrix}</mrow></md>
       </p>
-      <image source="images/2_1-colors-1.png">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
+      <image width="20%" source="images/2_1-colors-1.png">
+        <shortdescription>
+          Purple and green color swatches corresponding to the two vectors in RGB space.
+        </shortdescription>
       </image>
       <p>For which <m>h</m> can we get <m>\begin{pmatrix}116 \\ 130 \\ h\end{pmatrix}</m> as a combination of those two colors?</p>
-      <image source="images/2_1-colors-2.png">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
+      <image width="70%" source="images/2_1-colors-2.png">
+        <shortdescription>
+          Color swatch corresponding to the target vector in RGB space, with the red and green components fixed and the blue component variable.
+        </shortdescription>
+        <description><p>
+          Swatch of six colors with the red and green components fixed at 116 and 130, respectively, and the blue component varying from 40 to 240 in increments of 40. The swatches show that as the blue component increases, the color transitions from a brownish hue to a more purple hue.
+        </p></description>
       </image>
     </statement>
     <solution>
       <p>
         We put everything into an augmented matrix and row reduce.
         <md>
-          <mrow>\left(\begin{array}{rr|r}180 \amp 100 \amp 116</mrow>
-          <mrow>50 \amp 150 \amp 130</mrow>
-          <mrow>200 \amp 100 \amp h\end{array}\right)
-        \amp
-        \xrightarrow[\textup{then } R_1 = \frac{R_1}{50}]{R_1 \leftrightarrow R_2}
-        \left(\begin{array}{rr|r}1 \amp 3 \amp 13/5</mrow>
-          <mrow>180 \amp 100 \amp 116</mrow>
-          <mrow>200 \amp 100 \amp h\end{array}\right)
-        \xrightarrow[R_3 = R_3 - 200 R_1]{R_2 = R_2 - 180 R_1}
-        \left(\begin{array}{rr|r}1 \amp 3 \amp 13/5</mrow>
-          <mrow>0 \amp -440 \amp -352</mrow>
-          <mrow>0 \amp -500 \amp h-520\end{array}\right)</mrow>
-          <mrow>\amp  \xrightarrow[]{R_3 = R_3 - (500/440)R_2}
-        \left(\begin{array}{rr|r}1 \amp 3 \amp 13/5</mrow>
-          <mrow>0 \amp -440 \amp -352</mrow>
-          <mrow>0 \amp 0 \amp h-120\end{array}\right)</mrow>
-        </md>.
+  <mrow>
+    \left(\begin{array}{rr|r}
+      180 \amp 100 \amp 116 \\
+      50 \amp 150 \amp 130 \\
+      200 \amp 100 \amp h
+    \end{array}\right)
+    \xrightarrow[\textup{then } R_1 = \frac{R_1}{50}]
+               {R_1 \leftrightarrow R_2}
+    \amp
+    \left(\begin{array}{rr|r}
+      1 \amp 3 \amp 13/5 \\
+      180 \amp 100 \amp 116 \\
+      200 \amp 100 \amp h
+    \end{array}\right)
+  </mrow>
+  <mrow>
+    \xrightarrow[R_3 = R_3 - 200R_1]
+               {R_2 = R_2 - 180R_1}
+    \amp
+    \left(\begin{array}{rr|r}
+      1 \amp 3 \amp 13/5 \\
+      0 \amp -440 \amp -352 \\
+      0 \amp -500 \amp h-520
+    \end{array}\right)
+  </mrow>
+  <mrow>
+    \xrightarrow[]{R_3 = R_3 - (500/440)R_2}
+    \amp
+    \left(\begin{array}{rr|r}
+      1 \amp 3 \amp 13/5 \\
+      0 \amp -440 \amp -352 \\
+      0 \amp 0 \amp h-120
+    \end{array}\right)
+  </mrow>
+</md>.
         This system is consistent if and only if <m>h = 120</m>.
       </p>
     </solution>
@@ -817,8 +857,8 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
         <p>Write the system of equations as a vector equation.</p>
       </statement>
       <solution>
-        <p><m>x_1 \begin{pmatrix}5 \\ -1 \\ 2\end{pmatrix} + x_2 \begin{pmatrix}-1 \\ 0 \\ 1\end{pmatrix} + x_3 \begin{pmatrix}5 \\ -8 \\ 1\end{pmatrix}
-            = \begin{pmatrix}2 \\ 4 \\ 0\end{pmatrix}.</m></p>
+        <p><md>x_1 \begin{pmatrix}5 \\ -1 \\ 2\end{pmatrix} + x_2 \begin{pmatrix}-1 \\ 0 \\ 1\end{pmatrix} + x_3 \begin{pmatrix}5 \\ -8 \\ 1\end{pmatrix}
+            = \begin{pmatrix}2 \\ 4 \\ 0\end{pmatrix}</md>.</p>
       </solution>
     </task>
     <task>
@@ -843,7 +883,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
     <task>
       <statement>
         <p>Write nonzero vectors <m>v_1</m> and <m>v_2</m> in <m>{\bf R}^2</m> so
-          that <m>\textup{Span}\{v_1, v_2\}</m> is a line.</p>
+          that <m>\Span\{v_1, v_2\}</m> is a line.</p>
       </statement>
       <solution>
         <p>
@@ -855,7 +895,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
     <task>
       <statement>
         <p>Write nonzero vectors <m>v_1</m> and <m>v_2</m> in <m>{\bf R}^2</m> so
-          that <m>\textup{Span}\{v_1, v_2\}</m> is the line <m>y = -4x</m> (where we use
+          that <m>\Span\{v_1, v_2\}</m> is the line <m>y = -4x</m> (where we use
           the coordinates <m>(x, y)</m> to label points in <m>{\bf R}^2</m>).</p>
       </statement>
       <solution>
@@ -870,15 +910,31 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
   <exercise>
     <statement>
       <p>Let <m>v_1 = \begin{pmatrix}1 \\ 0 \\ 0\end{pmatrix}</m>, <m>v_2 = \begin{pmatrix}0 \\ 0 \\ 1\end{pmatrix}</m>, <m>v_3 = \begin{pmatrix}1 \\ 0 \\ 1\end{pmatrix}</m>.
-      Describe <m>\textup{Span}\{v_1, v_2, v_3\}</m>.</p>
+      Describe <m>\Span\{v_1, v_2, v_3\}</m>.</p>
     </statement>
     <solution>
       <p>The vector <m>v_3</m> is a linear combination of <m>v_1</m> and <m>v_2</m> since
-        <m>v_1 + v_2 = v_3</m>, so <m>\textup{Span}\{v_1, v_2, v_3\}</m> is the same
-        as <m>\textup{Span}\{v_1, v_2\}</m>.  The span of <m>v_1</m> and <m>v_2</m> is the
+        <m>v_1 + v_2 = v_3</m>, so <m>\Span\{v_1, v_2, v_3\}</m> is the same
+        as <m>\Span\{v_1, v_2\}</m>.  The span of <m>v_1</m> and <m>v_2</m> is the
         <m>xz</m>-plane of <m>{\bf R}^3</m>, since if <m>x_1</m> and <m>x_2</m> are any real
-        numbers then <m>x_1 v_1 + x_2 v_2 = \begin{pmatrix}x_1 \\ 0 \\ x_2\end{pmatrix}</m>.  For an
-        illustration, see this <url href="https://textbooks.math.gatech.edu/ila/1553/demos/spans.html?v1=1,0,0&amp;v2=0,0,1&amp;target=1,0,1&amp;range=3">graphic</url>.</p>
+        numbers then <md>x_1 v_1 + x_2 v_2 = \begin{pmatrix}x_1 \\ 0 \\ x_2\end{pmatrix}</md>.  For an
+        illustration, see the graphic below.</p>
+        <figure>
+          <caption>Illustration of the result of this problem  </caption>
+          <interactive
+              iframe="iframes/spans-if.html?v1=1,0,0&amp;v2=0,0,1&amp;target=1,0,1&amp;range=3"
+              width="90%"
+              aspect="4:4">
+            <shortdescription>
+              Interactive figure illustrating the span of three vectors in R3.
+            </shortdescription>
+            <instructions>
+              <p>
+                Check <q>Show <m>xv + yw + zu</m></q> and move the sliders to see how every point in the violet region is in fact a linear combination of the three vectors.
+              </p>
+            </instructions>
+          </interactive>
+        </figure>
     </solution>
   </exercise>
   <exercise>
@@ -893,31 +949,56 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
     <solution>
       <p>
         <md>
-          <mrow>\left(\begin{array}{rr|r}2 \amp 4 \amp 2</mrow>
-          <mrow>-4 \amp 1 \amp 14</mrow>
-          <mrow>1 \amp -2 \amp -7\end{array}\right)
-          \amp  \xrightarrow[]{R_1=R_1/2} \left(\begin{array}{rr|r}1 \amp 2 \amp 1</mrow>
-          <mrow>-4 \amp 1 \amp 14</mrow>
-          <mrow>1 \amp -2 \amp -7\end{array}\right)
-        \xrightarrow[R_3=R_3-R_1]{R_2=R_2+4R_1} \left(\begin{array}{rr|r}1 \amp 2 \amp 1</mrow>
-          <mrow>0 \amp 9 \amp 18</mrow>
-          <mrow>0 \amp -4 \amp -8\end{array}\right)</mrow>
-          <mrow></mrow>
-          <mrow>\amp  \xrightarrow[R_3=R_3/-4]{R_2=R_2/9} \left(\begin{array}{rr|r}1 \amp 2 \amp 1</mrow>
-          <mrow>0 \amp 1 \amp 2</mrow>
-          <mrow>0 \amp 1 \amp 2\end{array}\right)
-         \xrightarrow[R_1=R_1-2R_2]{R_3=R_3-R_2} \left(\begin{array}{rr|r}1 \amp 0 \amp -3</mrow>
-          <mrow>0 \amp 1 \amp 2</mrow>
-          <mrow>0 \amp 0 \amp 0\end{array}\right)</mrow>
+          <mrow>
+            \left(\begin{array}{rr|r}
+              2 \amp 4 \amp 2 \\
+              -4 \amp 1 \amp 14 \\
+              1 \amp -2 \amp -7
+            \end{array}\right)
+            \xrightarrow[]{R_1=R_1/2}
+            \amp
+            \left(\begin{array}{rr|r}
+              1 \amp 2 \amp 1 \\
+              -4 \amp 1 \amp 14 \\
+              1 \amp -2 \amp -7
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[R_3=R_3-R_1]{R_2=R_2+4R_1}
+            \amp
+            \left(\begin{array}{rr|r}
+              1 \amp 2 \amp 1 \\
+              0 \amp 9 \amp 18 \\
+              0 \amp -4 \amp -8
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[R_3=R_3/-4]{R_2=R_2/9}
+            \amp
+            \left(\begin{array}{rr|r}
+              1 \amp 2 \amp 1 \\
+              0 \amp 1 \amp 2 \\
+              0 \amp 1 \amp 2
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[R_1=R_1-2R_2]{R_3=R_3-R_2}
+            \amp
+            \left(\begin{array}{rr|r}
+              1 \amp 0 \amp -3 \\
+              0 \amp 1 \amp 2 \\
+              0 \amp 0 \amp 0
+            \end{array}\right)
+          </mrow>
         </md>.
-        Therefore, <m>x_1= \ -3</m> \ \ and \ <m>x_2=2</m>.
+        Therefore, <m>x_1= -3</m> and <m>x_2=2</m>.
       </p>
     </solution>
   </exercise>
   <exercise>
     <introduction>
       <p>
-        Supppose we are asked to find a solution to the linear system of
+        Suppose we are asked to find a solution to the linear system of
         equations corresponding to the augmented matrix
         <md><mrow>\left(\begin{array}{rrr|r}1 \amp -2 \amp 3 \amp -1 \\ 2 \amp 0 \amp 1 \amp 3 \\ -1 \amp 2 \amp 3 \amp 4\end{array}\right)</mrow></md>.
       </p>
@@ -958,59 +1039,85 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
           third rows to make the math easier, but also to make it easier to
           solve for <m>b</m>.
         <md>
-          <mrow>\left(\begin{array}{rr|r}3 \amp 1 \amp b</mrow>
-          <mrow>1 \amp 0 \amp -3</mrow>
-          <mrow>2 \amp 4 \amp 2\end{array}\right)
+          <mrow>
+            \left(\begin{array}{rr|r}
+              3 \amp 1 \amp b \\
+              1 \amp 0 \amp -3 \\
+              2 \amp 4 \amp 2
+            \end{array}\right)
             \xrightarrow[\textup{then } R_1 = R_1 / 2]{R_1 \leftrightarrow R_3}
             \amp
-              \left(\begin{array}{rr|r}1 \amp 2 \amp 1</mrow>
-          <mrow>1 \amp 0 \amp -3</mrow>
-          <mrow>3 \amp 1 \amp h\end{array}\right)
-              \xrightarrow[R_3 = R_3 - 3R_1]{R_2 = R_2 - R_1}
-              \left(\begin{array}{rr|r}1 \amp 2 \amp 1</mrow>
-          <mrow>0 \amp -2 \amp -4</mrow>
-          <mrow>0 \amp -5 \amp h-3\end{array}\right)</mrow>
-          <mrow>\xrightarrow[]{R_2 = (-1/2)R_2}
+            \left(\begin{array}{rr|r}
+              1 \amp 2 \amp 1 \\
+              1 \amp 0 \amp -3 \\
+              3 \amp 1 \amp b
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[R_3 = R_3 - 3R_1]{R_2 = R_2 - R_1}
             \amp
-              \left(\begin{array}{rr|r}1 \amp 2 \amp 1</mrow>
-          <mrow>0 \amp 1 \amp 2</mrow>
-          <mrow>0 \amp -5 \amp h-3\end{array}\right)
-              \xrightarrow[]{R_3 = R_3 + 5R_2}
-              \left(\begin{array}{rr|r}1 \amp 2 \amp 1</mrow>
-          <mrow>0 \amp 1 \amp 2</mrow>
-          <mrow>0 \amp 0 \amp h+7\end{array}\right)</mrow>
+            \left(\begin{array}{rr|r}
+              1 \amp 2 \amp 1 \\
+              0 \amp -2 \amp -4 \\
+              0 \amp -5 \amp b-3
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_2 = (-1/2)R_2}
+            \amp
+            \left(\begin{array}{rr|r}
+              1 \amp 2 \amp 1 \\
+              0 \amp 1 \amp 2 \\
+              0 \amp -5 \amp b-3
+            \end{array}\right)
+          </mrow>
+          <mrow>
+            \xrightarrow[]{R_3 = R_3 + 5R_2}
+            \amp
+            \left(\begin{array}{rr|r}
+              1 \amp 2 \amp 1 \\
+              0 \amp 1 \amp 2 \\
+              0 \amp 0 \amp b+7
+            \end{array}\right)
+          </mrow>
         </md>.
         The system is consistent when there is no pivot in the right column,
-          so <m>h+7=0</m>, thus <m>h = -7</m>.  To finish the problem, we need to solve
+          so <m>b+7=0</m>, thus <m>b = -7</m>.  To finish the problem, we need to solve
         <md><mrow>x_1 \begin{pmatrix}3 \\ 1 \\ 2\end{pmatrix} + x_2 \begin{pmatrix}1 \\ 0 \\ 4\end{pmatrix} = \begin{pmatrix}-7 \\ -3 \\ 2\end{pmatrix}</mrow></md>.
         For this, we
           use the work that was already done above and do one more row
           operation.
         <md>
-          <mrow>\left(\begin{array}{rr|r}1 \amp 2 \amp 1</mrow>
-          <mrow>0 \amp 1 \amp 2</mrow>
-          <mrow>0 \amp 0 \amp 0\end{array}\right)
+          \left(\begin{array}{rr|r}
+          1 \amp 2 \amp 1\\
+          0 \amp 1 \amp 2\\
+          0 \amp 0 \amp 0\end{array}\right)
             \xrightarrow[]{R_1 = R_1 - 2R_2}
-            \left(\begin{array}{rr|r}1 \amp 0 \amp -3</mrow>
-          <mrow>0 \amp 1 \amp 2</mrow>
-          <mrow>0 \amp 0 \amp 0\end{array}\right), \qquad x_1 = -3, \ x_2 = 2</mrow>
-        </md>.
-        <md><mrow>-3 \begin{pmatrix}3 \\ 1 \\ 2\end{pmatrix} + 2 \begin{pmatrix}1 \\ 0 \\ 4\end{pmatrix} = \begin{pmatrix}-7 \\ -3 \\ 2\end{pmatrix}</mrow></md>.
+            \left(\begin{array}{rr|r}1 \amp 0 \amp -3\\
+          0 \amp 1 \amp 2\\
+          0 \amp 0 \amp 0\end{array}\right), 
+        </md>
+        so
+        <md>
+        x_1 = -3, \ x_2 = 2
+       </md>
+       and we can write
+        <md>-3 \begin{pmatrix}3 \\ 1 \\ 2\end{pmatrix} + 2 \begin{pmatrix}1 \\ 0 \\ 4\end{pmatrix} = \begin{pmatrix}-7 \\ -3 \\ 2\end{pmatrix}</md>.
       </p>
     </solution>
   </exercise>
   <exercise>
     <statement>
       <p>Let <m>v_1 = \begin{pmatrix}1 \\ 0 \\ 2\end{pmatrix}</m> and <m>v_2 = \begin{pmatrix}0 \\ 1 \\ 3\end{pmatrix}</m>.  Write a vector <m>w</m>
-      in <m>{\bf R}^3</m> that is <em>not</em> in <m>\textup{Span}\{v_1, v_2\}</m>.</p>
+      in <m>{\bf R}^3</m> that is <em>not</em> in <m>\Span\{v_1, v_2\}</m>.</p>
     </statement>
     <solution>
       <p>
-        Since <m>\textup{Span}\{v_1, v_2\}</m> is the set of all linear
+        Since <m>\Span\{v_1, v_2\}</m> is the set of all linear
           combinations of <m>v_1</m> and <m>v_2</m>, we need to find a vector <m>w</m> that
           is not a linear combination of <m>v_1</m> and <m>v_2</m>.  In other words, we
           need to find a <m>w = \begin{pmatrix}a \\ b \\ c\end{pmatrix}</m> so that the vector equation
-          <m>x_1v_1 + x_2 v_2 = w</m> is inconsistent.  We can put this in
+          <md>x_1v_1 + x_2 v_2 = w</md> is inconsistent.  We can put this in
           augmented matrix form and row-reduce.
         <md><mrow>\left(\begin{array}{rr|r}1 \amp 0 \amp a \\ 0 \amp 1 \amp b \\ 2 \amp 3 \amp c\end{array}\right)
             \xrightarrow[R_3 = R_3 - 3R_2]{R_3 = R_3 - 2 R_1} \left(\begin{array}{rr|r}1 \amp 0 \amp a \\ 0 \amp 1 \amp b \\ 0 \amp 0 \amp c-2a-3b\end{array}\right)</mrow></md>.
@@ -1029,7 +1136,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
   <exercise>
     <statement>
       <p>Find all values of <m>c</m> and <m>d</m> so that
-      <m>\textup{Span}\left\{\begin{pmatrix}1 \\ c\end{pmatrix}, \begin{pmatrix}d \\ 2\end{pmatrix}\right\}</m> is not
+      <m>\Span\left\{\begin{pmatrix}1 \\ c\end{pmatrix}, \begin{pmatrix}d \\ 2\end{pmatrix}\right\}</m> is not
       <m>{\bf R}^2</m>.</p>
     </statement>
     <solution>
@@ -1061,7 +1168,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
             = x_1 \begin{pmatrix}3 \\ 2 \\ 0\end{pmatrix} + \begin{pmatrix}-1 \\ 5 \\ -10\end{pmatrix}</mrow></md>.
         Therefore, the vectors in <m>V</m> are simply all linear combinations
           of <m>\begin{pmatrix}3 \\ 2 \\ 0\end{pmatrix}</m> and <m>\begin{pmatrix}-1 \\ 5 \\ -10\end{pmatrix}</m>.  In other words,
-        <md><mrow>V = \textup{Span}\left\{ \begin{pmatrix}3 \\ 2 \\ 0\end{pmatrix}, \begin{pmatrix}-1 \\ 5 \\ -10\end{pmatrix}.\right\}</mrow></md>.
+        <md><mrow>V = \Span\left\{ \begin{pmatrix}3 \\ 2 \\ 0\end{pmatrix}, \begin{pmatrix}-1 \\ 5 \\ -10\end{pmatrix}.\right\}</mrow></md>.
       </p>
     </solution>
   </exercise>
