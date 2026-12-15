@@ -36,11 +36,12 @@ the license is included in gfdl.xml.
       </p>
     </assemblage>
 
-    <remark>
+    <problem>
       <p>In this book, we do <em>not</em> reserve the letters <m>m</m> and <m>n</m> for the numbers of rows and columns of a matrix.  If we write <q><m>A</m> is an <m>n\times m</m> matrix</q>, then <m>n</m> is the number of rows of <m>A</m> and <m>m</m> is the number of columns.</p>
-    </remark>
+    </problem>
 
     <definition xml:id="matrixeq-defn-Ax1">
+      <title>Matrix-Vector Product</title>
       <idx><h>Matrix-vector product</h><h>definition of</h></idx>
       <idx><h>Matrix</h><h>product with vector</h><see>Matrix-vector product</see></idx>
       <idx><h>Vector</h><h>product with matrix</h><see>Matrix-vector product</see></idx>
@@ -122,6 +123,7 @@ x_n
     </proposition>
 
     <definition>
+      <title>Matrix Equation</title>
       <idx><h>Matrix equation</h><h>definition of</h></idx>
       <statement>
         <p>A <term>matrix equation</term> is an equation of the form <m>Ax=b</m>, where <m>A</m> is an <m>m\times n</m> matrix, <m>b</m> is a vector in <m>\R^m</m>, and <m>x</m> is a vector whose coefficients <m>x_1,x_2,\ldots,x_n</m> are unknown.</p>
@@ -134,7 +136,7 @@ x_n
 	<li><p>Given a specific choice of <m>b</m>, what are all of the solutions to <m>Ax=b</m>?</p></li>
 	<li><p>What are all of the choices of <m>b</m> so that <m>Ax=b</m> is consistent?</p></li>
 	</ol>
-	The first question is more like the questions you might be used to from your earlier courses in algebra; you have a lot of practice solving equations like <m>x^2-1=0</m> for <m>x</m>.  The second question is perhaps a new concept for you.  The <xref ref="rank-theorem"/>, which is the culmination of this chapter, tells us that the two questions are intimately related.  
+	The first question is more like the questions you might be used to from your earlier courses in algebra; you have a lot of practice solving equations like <m>x^2-1=0</m> for <m>x</m>.  The second question is perhaps a new concept for you.  The <xref ref="rank-theorem" text="title"/>, which is the culmination of this chapter, tells us that the two questions are intimately related.  
 	</p>
 
     <note>
@@ -217,7 +219,7 @@ v_1 \amp v_2 \amp v_3 \\
 <mrow>\left\{\begin{alignedat}{4}
 2x_1 \amp {}+{} \amp 3x_2 \amp {}-{} \amp 2x_3 \amp {}={} \amp 7 \amp {} \\
 x_1 \amp {}-{} \amp x_2 \amp {}-{} \amp 3x_3 \amp {}={} \amp 5 \amp {}
-\end{alignedat}\right</mrow>
+\end{alignedat}\right.</mrow>
 </md>.
         </p></li>
         <li><p>As an augmented matrix:
@@ -276,6 +278,9 @@ x_3
       </p>
 
       <definition xml:id="matrixeq-row-column-prod">
+        <title>Row-Column Vector Product</title>
+        
+        
         <idx><h>Row vector</h><see>Vector</see></idx>
         <idx><h>Vector</h><h>row vector</h></idx>
         <idx><h>Vector</h><h>row vector</h><h>product with column vector</h></idx>
@@ -298,17 +303,17 @@ x_n
       </definition>
 
       <algorithm xml:id="matrixeq-row-column">
-        <title>The row-column rule for matrix-vector multiplication</title>
+        <title>The Row-Column Rule for Matrix-Vector Multiplication</title>
         <idx><h>Matrix-vector product</h><h>row-column rule</h></idx>
 
         <p>
           If <m>A</m> is an <m>m\times n</m> matrix with rows <m>r_1,r_2,\ldots,r_m</m>, and <m>x</m> is a vector in <m>\R^n</m>, then
           <md>
 <mrow>Ax = \left(\begin{array}{c}
-\matrow{r_1} \\
-\matrow{r_2} \\
+—\; r_1\; — \\
+—\; r_2\; — \\
 \vdots \\
-\matrow{r_m}
+—\; r_m\; —
 \end{array}\right)
           x
           = \begin{pmatrix}
@@ -323,32 +328,33 @@ r_mx
 
       <example>
         <p><md>
-<mrow>\begin{pmatrix}
-4 \amp 5 \amp 6 \\
-7 \amp 8 \amp 9
-\end{pmatrix}
-          \begin{pmatrix}
-1 \\
-2 \\
-3
-\end{pmatrix} =
-          \begin{pmatrix}
-\begin{pmatrix}
-4 \amp 5 \amp 6
-\end{pmatrix}\begin{pmatrix} \amp 1 \amp \\ \amp 2 \amp \\ \amp 3 \amp \end{pmatrix} \\
-\begin{pmatrix}
-7 \amp 8 \amp 9
-\end{pmatrix}\begin{pmatrix} \amp 1 \amp \\ \amp 2 \amp \\ \amp 3 \amp \end{pmatrix}
-\end{pmatrix}
-          = \begin{pmatrix}
-4\cdot1+5\cdot2+6\cdot3 \\
-7\cdot1+8\cdot2+9\cdot3
-\end{pmatrix}
-          = \begin{pmatrix}
-32 \\
-50
-\end{pmatrix}</mrow>
-</md>.
+        <mrow>\begin{pmatrix}
+        4 \amp 5 \amp 6 \\
+        7 \amp 8 \amp 9
+        \end{pmatrix}
+                  \begin{pmatrix}
+        1 \\
+        2 \\
+        3
+        \end{pmatrix}\amp =
+                  \begin{pmatrix}
+        \begin{pmatrix}
+        4 \amp 5 \amp 6
+        \end{pmatrix}\begin{pmatrix} \amp 1 \amp \\ \amp 2 \amp \\ \amp 3 \amp \end{pmatrix} \\
+        \begin{pmatrix}
+        7 \amp 8 \amp 9
+        \end{pmatrix}\begin{pmatrix} \amp 1 \amp \\ \amp 2 \amp \\ \amp 3 \amp \end{pmatrix}
+        \end{pmatrix}
+        </mrow>
+        <mrow> \amp= \begin{pmatrix}
+        4\cdot1+5\cdot2+6\cdot3 \\
+        7\cdot1+8\cdot2+9\cdot3
+        \end{pmatrix}
+                  = \begin{pmatrix}
+        32 \\
+        50
+        \end{pmatrix}</mrow>
+        </md>.
         This is the same answer as before:
         <md>
 <mrow>\begin{pmatrix}
@@ -360,7 +366,7 @@ r_mx
 2 \\
 3
 \end{pmatrix}
-        = 1\begin{pmatrix}
+      \amp  = 1\begin{pmatrix}
 4 \\
 7
 \end{pmatrix} + 2\begin{pmatrix}
@@ -370,7 +376,8 @@ r_mx
 6 \\
 9
 \end{pmatrix}
-        = \begin{pmatrix}
+</mrow>
+<mrow> \amp = \begin{pmatrix}
 1\cdot4+2\cdot5+3\cdot6 \\
 1\cdot7+2\cdot8+3\cdot9
 \end{pmatrix}
@@ -459,90 +466,84 @@ x_n
 2
 \end{pmatrix}}.</m>  The equation <m>Ax=w</m> is consistent if and only if <m>w</m> is contained in the span of the columns of <m>A</m>.  So we draw a picture:
         </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}[myxyz, z={(0,0,1.2)}, thin border nodes]
-  \path[clip, resetxy] (-4,-4) rectangle (4,4);
+        <image width="60%">
+          <shortdescription>
+          The given vectors and target vector in R3, along with their span.
+          </shortdescription>
+          <description>
+          <p>
+            The vectors <m>v_1</m> and <m>v_2</m> are plotted in the plane they span, and the vector <m>w</m> is plotted in space.  <m>w</m> appears to lie above the plane spanned by <m>v_1</m> and <m>v_2</m>.
+          </p>
+          </description>
+          <latex-image><![CDATA[
+          \begin{tikzpicture}[myxyz, z={(0,0,1.2)}, thin border nodes]
+            \path[clip, resetxy] (-4,-4) rectangle (4,4);
 
-  \def\v{(2,-1,1)}
-  \def\w{(1,0,-1)}
-  \def\b{(0,2,2)}
+            \def\v{(2,-1,1)}
+            \def\w{(1,0,-1)}
+            \def\b{(0,2,2)}
 
-  \node[coordinate] (X) at \v {};
-  \node[coordinate] (Y) at \w {};
+            \node[coordinate] (X) at \v {};
+            \node[coordinate] (Y) at \w {};
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-5, -5) -- (5, 5) -- (5, 10) -- (-5, 10) -- cycle;
-    \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
-    \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
-  \end{scope}
+            \begin{scope}[x=(X), y=(Y), transformxy]
+              \path[clip] (-5, -5) -- (5, 5) -- (5, 10) -- (-5, 10) -- cycle;
+              \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
+              \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
+            \end{scope}
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
-    \draw[grid lines] (-2, -2) grid (3, 3);
-  \end{scope}
+            \begin{scope}[transformxy]
+              \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
+              \draw[grid lines] (-2, -2) grid (3, 3);
+            \end{scope}
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-5, -5) -- (5, 5) -- (5, -10) -- (-5, -10) -- cycle;
-    \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
-    \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
-  \end{scope}
+            \begin{scope}[x=(X), y=(Y), transformxy]
+              \path[clip] (-5, -5) -- (5, 5) -- (5, -10) -- (-5, -10) -- cycle;
+              \fill[seq4!30, nearly opaque] (-1.5,-1) rectangle (1.5,2);
+              \draw[step=.5cm, seq4, very thin] (-1.5,-1) grid (1.5,2);
+            \end{scope}
 
-  \draw[vector, seq-blue] (0,0,0) --
-    node [midway, above right] {$v_1$} \v;
-  \draw[thin, densely dotted] \v -- \projxy\v;
+            \draw[vector, seq-blue] (0,0,0) --
+              node [midway, above right] {$v_1$} \v;
+            \draw[thin, densely dotted] \v -- \projxy\v;
 
-  \begin{scope}
-    \path[clip, transformxy] (-2, -2) rectangle (3, 3);
-    \draw[vector, seq-green!50!white] (0,0,0) --
-      node [pos=1.0, below left] {$v_2$} \w;
-  \end{scope}
-  \begin{scope}
-    \path[clip, transformxy] (5, -2) rectangle (3, 3);
-    \draw[vector, seq-green] (0,0,0) --
-      node [pos=1.0, below left] {$v_2$} \w;
-  \end{scope}
-  \draw[thin, densely dotted, black!50!white] \w -- \projxy\w;
+            \begin{scope}
+              \path[clip, transformxy] (-2, -2) rectangle (3, 3);
+              \draw[vector, seq-green!50!white] (0,0,0) --
+                node [pos=1.0, below left] {$v_2$} \w;
+            \end{scope}
+            \begin{scope}
+              \path[clip, transformxy] (5, -2) rectangle (3, 3);
+              \draw[vector, seq-green] (0,0,0) --
+                node [pos=1.0, below left] {$v_2$} \w;
+            \end{scope}
+            \draw[thin, densely dotted, black!50!white] \w -- \projxy\w;
 
-  \draw[vector, black] (0,0,0) --
-    node [pos=0.8, above left] {$w$} \b;
-  \draw[thin, densely dotted] \b -- \projxy\b;
+            \draw[vector, black] (0,0,0) --
+              node [pos=0.8, above left] {$w$} \b;
+            \draw[thin, densely dotted] \b -- \projxy\b;
 
-  \node[seq4] at (-1.5cm, 2.3cm) {$\Span\{v_1,v_2\}$};
+            \node[seq4] at (-1.5cm, 2.3cm) {\large$\Span\{v_1,v_2\}$};
 
-  \point at (0,0,0);
+            \point at (0,0,0);
 
-\end{tikzpicture}
-              ]]></latex-image>
-</image>
-<p>
+          \end{tikzpicture}
+                        ]]></latex-image>
+        </image>
+        <p>
         It does not appear that <m>w</m> lies in <m>\Span\{v_1,v_2\},</m> so the equation is inconsistent.</p>
         <figure>
-          <caption>The vector <m>w</m> is not contained in <m>\Span\{v_1,v_2\}</m>, so the equation <m>Ax=b</m> is inconsistent.  (Try moving the sliders to solve the equation.)</caption>
+          <caption>The vector <m>w</m> is not contained in <m>\Span\{v_1,v_2\}</m>, so the equation <m>Ax=b</m> is inconsistent.</caption>
           <interactive
               iframe="iframes/spans-if.html?v1=2,-1,1&amp;v2=1,0,-1&amp;target=0,2,2&amp;range=5"
               width="90%"
-              aspect="4:3">
+              aspect="5:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive showing the inconsistency of the matrix equation by trying to find the target vector as a linear combination of the given vectors.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
-                
+                Try moving the sliders to solve the equation.
               </p>
             </instructions>
           </interactive>
@@ -618,11 +619,11 @@ x_n
         </p>
 <image width="60%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+The given vectors and target vector in R3, along with their span.
 </shortdescription>
 <description>
 <p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+  The vectors <m>v_1</m> and <m>v_2</m> are plotted in the plane they span, and the vector <m>w</m> is plotted in space.  <m>w</m> appears to lie in the plane spanned by <m>v_1</m> and <m>v_2</m>.
 </p>
 </description>
 <latex-image><![CDATA[
@@ -673,7 +674,7 @@ x_n
     node [midway, above right] {$w$} \b;
   \draw[thin, densely dotted] \b -- \projxy\b;
 
-  \node[seq4] at (1.75cm, 2.1cm) {$\Span\{v_1,v_2\}$};
+  \node[seq4] at (1.75cm, 2.1cm) {$\large\Span\{v_1,v_2\}$};
 
   \point at (0,0,0);
 \end{tikzpicture}
@@ -689,23 +690,17 @@ x_n
 </md>.
         </p>
         <figure>
-          <caption>The vector <m>w</m> is contained in <m>\Span\{v_1,v_2\}</m>, so the equation <m>Ax=b</m> is consistent.  (Move the sliders to solve the equation.)</caption>
+          <caption>The vector <m>w</m> is contained in <m>\Span\{v_1,v_2\}</m>, so the equation <m>Ax=b</m> is consistent.</caption>
           <interactive
               iframe="iframes/spans-if.html?v1=2,-1,1&amp;v2=1,0,-1&amp;target=1,-1,2&amp;range=5"
               width="90%"
-              aspect="4:3">
+              aspect="5:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive showing the consistency of the matrix equation by finding the target vector as a linear combination of the given vectors.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
-                
+                Move the sliders to solve the equation.
               </p>
             </instructions>
           </interactive>
@@ -767,7 +762,7 @@ x_n
           <ol>
             <li><p><m>Ax=b</m> has a solution for all <m>b</m> in <m>\R^m</m>.</p></li>
             <li><p>The span of the columns of <m>A</m> is all of <m>\R^m</m>.</p></li>
-            <li><p><m>A</m> has a <xref ref="defn-pivot-pos" text="title">pivot position</xref> in every row.</p></li>
+            <li><p><m>A</m> has a <xref ref="defn-pivot-pos" text="custom">pivot position</xref> in every row.</p></li>
           </ol>
           </p>
         </statement>
@@ -785,7 +780,7 @@ x_n
 \end{pmatrix}</mrow>
 </md>,
           and therefore <m>\left(\begin{array}{r|r}
-A \amp b
+\hspace{-1ex}A \amp b\hspace{-1ex}
 \end{array}\right)</m> reduces to this:
           <md>
 <mrow>\left(\begin{array}{ccccc|c}
@@ -814,34 +809,28 @@ A \amp b
         </proof>
       </theorem>
 
-      <p>Recall that <term>equivalent</term> means that, for any given matrix <m>A</m>, either <em>all</em> of the conditions of the above <xref ref="matrixeq-thm-full-span"/> are true, or they are all false.
+      <p>Recall that <term>equivalent</term> means that, for any given matrix <m>A</m>, either <em>all</em> of the conditions of <xref ref="matrixeq-thm-full-span"/> are true, or they are all false.
       </p>
 
       <assemblage>
-        <p>Be careful when reading the statement of the above <xref ref="matrixeq-thm-full-span"/>.  The first two conditions look very much like <xref ref="matrixeq-spans-consistency" text="title"/>, but they are logically quite different because of the quantifier <q><em>for all</em> <m>b</m></q>.
+        <p>Be careful when reading the statement of <xref ref="matrixeq-thm-full-span"/>.  The first two conditions look very much like <xref ref="matrixeq-spans-consistency" text="title"/>, but they are logically quite different because of the quantifier <q><em>for all</em> <m>b</m></q>.
         </p>
       </assemblage>
 
       <question>
-        <title>The criteria of the theorem are satisfied</title>
+        <title>The Criteria of the Theorem are Satisfied</title>
         <figure>
-          <caption>An example where the criteria of the above <xref ref="matrixeq-thm-full-span"/> are satisfied.  The violet region is the span of the columns <m>v_1,v_2,v_3</m> of <m>A</m>, which is the same as the set of all <m>b</m> such that <m>Ax=b</m> has a solution.  If you drag <m>b</m>, the demo will solve <m>Ax=b</m> for you and move <m>x</m>.</caption>
+          <caption>An example where the criteria of  <xref ref="matrixeq-thm-full-span"/> are satisfied.  The violet region is the span of the columns <m>v_1,v_2,v_3</m> of <m>A</m>, which is the same as the set of all <m>b</m> such that <m>Ax=b</m> has a solution. </caption>
           <interactive
               iframe="iframes/Axequalsb-if.html?mat=2,1,-1:1,0,2&amp;range2=5&amp;show=false&amp;closed=true"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive showing how solutions change as the target vector changes when the criteria of the theorem are satisfied.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
-                
+                Drag <m>b</m> to see how the solution <m>x</m> changes.  The demo will solve <m>Ax=b</m> for you and move <m>x</m>.
               </p>
             </instructions>
           </interactive>
@@ -849,36 +838,30 @@ A \amp b
       </question>
 
       <question>
-        <title>The critera of the theorem are not satisfied</title>
+        <title>The Criteria of the Theorem are Not Satisfied</title>
         <figure>
-          <caption>An example where the criteria of the above <xref ref="matrixeq-thm-full-span"/> are <em>not</em> satisfied.  The violet line is the span of the columns <m>v_1,v_2,v_3</m> of <m>A</m>, which is the same as the set of all <m>b</m> such that <m>Ax=b</m> has a solution.  Try dragging <m>b</m> in and out of the column span.</caption>
+          <caption>An example where the criteria of <xref ref="matrixeq-thm-full-span"/> are <em>not</em> satisfied.  The violet line is the span of the columns <m>v_1,v_2,v_3</m> of <m>A</m>, which is the same as the set of all <m>b</m> such that <m>Ax=b</m> has a solution. </caption>
           <interactive
               iframe="iframes/Axequalsb-if.html?show=false&amp;closed=true"
               width="90%"
               aspect="4:3">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive showing how solutions change as the target vector changes when the criteria of the theorem are not satisfied.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
-                
+                 Try dragging <m>b</m> in and out of the column span.
               </p>
             </instructions>
           </interactive>
         </figure>
       </question>
 
-      <remark>
+      <problem>
         <p>
           We will see in <xref ref="dimension-basis-colspace-dim"/> that the dimension of the span of the columns is equal to the number of pivots of <m>A</m>.  That is, the columns of <m>A</m> span a line if <m>A</m> has one pivot, they span a plane if <m>A</m> has two pivots, etc.  The whole space <m>\R^m</m> has dimension <m>m</m>, so this generalizes the fact that the columns of <m>A</m> span <m>\R^m</m> when <m>A</m> has <m>m</m> pivots.
         </p>
-      </remark>
+      </problem>
 
     </paragraphs>
 
@@ -927,7 +910,7 @@ A \amp b
       </p>
     </statement>
     <solution>
-      <p><m>\begin{pmatrix}1 \amp 1 \amp 1 \\ 1 \amp -2 \amp -1\end{pmatrix} \begin{pmatrix}x \\ y \\ z\end{pmatrix} = \begin{pmatrix}1 \\ 5\end{pmatrix}</m>.</p>
+      <p><md>\begin{pmatrix}1 \amp 1 \amp 1 \\ 1 \amp -2 \amp -1\end{pmatrix} \begin{pmatrix}x \\ y \\ z\end{pmatrix} = \begin{pmatrix}1 \\ 5\end{pmatrix}</md>.</p>
     </solution>
   </exercise>
   <exercise>
@@ -943,7 +926,7 @@ A \amp b
       </p>
     </statement>
     <solution>
-      <p><m>\begin{pmatrix}1 \amp 2 \amp 0 \amp 7 \\ 3 \amp 7 \amp \tfrac{1}{2} \amp 0 \\ 0 \amp 1 \amp 1 \amp 15 \\ 5 \amp 0 \amp 12 \amp 0\end{pmatrix} \begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}10 \\ 7 \\ 30 \\ 17\end{pmatrix}</m></p>
+      <p><md>\begin{pmatrix}1 \amp 2 \amp 0 \amp 7 \\ 3 \amp 7 \amp \tfrac{1}{2} \amp 0 \\ 0 \amp 1 \amp 1 \amp 15 \\ 5 \amp 0 \amp 12 \amp 0\end{pmatrix} \begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}10 \\ 7 \\ 30 \\ 17\end{pmatrix}</md>.</p>
     </solution>
   </exercise>
   <exercise>
@@ -958,7 +941,7 @@ A \amp b
       </p>
     </statement>
     <solution>
-      <p><m>\begin{pmatrix}2 \amp -1 \amp 3 \\ 1 \amp 4 \amp 0 \\ 0 \amp 3 \amp 2\end{pmatrix} \begin{pmatrix}x_1 \\ x_2 \\ x_3\end{pmatrix} = \begin{pmatrix}5 \\ -2 \\ 7\end{pmatrix}</m></p>
+      <p><md>\begin{pmatrix}2 \amp -1 \amp 3 \\ 1 \amp 4 \amp 0 \\ 0 \amp 3 \amp 2\end{pmatrix} \begin{pmatrix}x_1 \\ x_2 \\ x_3\end{pmatrix} = \begin{pmatrix}5 \\ -2 \\ 7\end{pmatrix}</md>.</p>
     </solution>
   </exercise>
   <exercise>
@@ -974,7 +957,7 @@ A \amp b
       </p>
     </statement>
     <solution>
-      <p><m>\begin{pmatrix}1 \amp 3 \\ -2 \amp 0 \\ 0 \amp 4 \\ 5 \amp 1\end{pmatrix} \begin{pmatrix}x_1 \\ x_2\end{pmatrix} = \begin{pmatrix}12 \\ -6 \\ 8 \\ 3\end{pmatrix}</m></p>
+      <p><md>\begin{pmatrix}1 \amp 3 \\ -2 \amp 0 \\ 0 \amp 4 \\ 5 \amp 1\end{pmatrix} \begin{pmatrix}x_1 \\ x_2\end{pmatrix} = \begin{pmatrix}12 \\ -6 \\ 8 \\ 3\end{pmatrix}</md>.</p>
     </solution>
   </exercise>
   <exercise>
@@ -988,7 +971,7 @@ A \amp b
       </p>
     </statement>
     <solution>
-      <p><m>\begin{pmatrix}1 \amp 0 \amp 2 \amp -1 \amp 6 \\ 0 \amp 3 \amp -5 \amp 1 \amp 0\end{pmatrix} \begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4 \\ x_5\end{pmatrix} = \begin{pmatrix}14 \\ -2\end{pmatrix}</m></p>
+      <p><md>\begin{pmatrix}1 \amp 0 \amp 2 \amp -1 \amp 6 \\ 0 \amp 3 \amp -5 \amp 1 \amp 0\end{pmatrix} \begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4 \\ x_5\end{pmatrix} = \begin{pmatrix}14 \\ -2\end{pmatrix}</md>.</p>
     </solution>
   </exercise>
   <exercise>
@@ -1119,7 +1102,7 @@ A \amp b
           <md><mrow>\left(\begin{array}{rrr|r}2 \amp 4 \amp 1 \amp 3 \\ 3 \amp 2 \amp 2 \amp 4 \\ 1 \amp 2 \amp 5 \amp 6\end{array}\right) \xrightarrow[]{RREF}
                 \left(\begin{array}{rrr|r}1 \amp 0 \amp 0 \amp 1/2 \\ 0 \amp 1 \amp 0 \amp 1/4 \\ 0 \amp 0 \amp 1 \amp 1\end{array}\right)</mrow></md>.
           Thus <m>a = \frac{1}{2}</m>,
-              \ <m>b = \frac{1}{4}</m>, and <m>c=1</m>. In other words, an apple costs
+               <m>b = \frac{1}{4}</m>, and <m>c=1</m>. In other words, an apple costs
               <m>\$0.50</m>, a banana costs <m>\$0.25</m>, and a dragonfruit costs <m>\$1</m>.
         </p>
       </solution>
@@ -1182,8 +1165,8 @@ A \amp b
           We arrange the matrix entries of <m>A</m> in the order that
               the categories were given, and we put the grades in each category as
               the corresponding entries of <m>x</m>.
-          <md><mrow>A = \begin{pmatrix}0.15 \amp 0.15 \amp 0.20 \amp 0.20 \amp 0.30\end{pmatrix}, \qquad
-                x = \begin{pmatrix}95 \\ 85 \\ 83 \\ 87 \\ x_5\end{pmatrix}, \qquad b = 90</mrow></md>.
+          <md><mrow>A = \begin{pmatrix}0.15 \amp 0.15 \amp 0.20 \amp 0.20 \amp 0.30\end{pmatrix}, \quad
+                x = \begin{pmatrix}95 \\ 85 \\ 83 \\ 87 \\ x_5\end{pmatrix}, \quad b = 90</mrow></md>.
         </p>
       </solution>
     </task>
@@ -1206,11 +1189,13 @@ A \amp b
   <exercise>
     <introduction>
       <p>The diagram below represents the temperature at points along
-          wires, in celcius.</p>
-      <image>
-        <shortdescription><!-- TODO: concise alt text for this TikZ image --></shortdescription>
+          wires, in degrees Celsius.</p>
+      <image width="40%">
+        <shortdescription>
+          Wires arranged in a triangle with unknown temperatures at the corners and known temperatures at the ends of each wire extending from the corners.
+        </shortdescription>
         <description>
-          <p><!-- TODO: complete description of this TikZ image --></p>
+          <p>This image shows three wires arranged in a triangle with a straight segment extending from each corner. The ends of the segments have known temperatures: from the top clockwise they are <m>30</m><degree/>C, <m>60</m><degree/>C, and <m>90</m><degree/>C. The interior points at the corners have unknown temperatures: from the top clockwise they are <m>T_1, T_2</m>, and <m>T_3</m>.</p>
         </description>
         <latex-image>
           \begin{tikzpicture}[scale=1, thick, every node/.style={inner
@@ -1254,11 +1239,11 @@ A \amp b
       <solution>
         <p>The left side system below or right-side system below
           are both fine.</p>
-        <p><m>T_1 = \dfrac{T_2+T_3+30}{3}</m>, \quad or \quad
-          <m>3T_1 - T_2 - T_3 = 30</m>.
-        <m>T_2 = \dfrac{T_1+T_3+60}{3}</m>,
-          \quad or \quad <m>-T_1+3T_2-T_3 = 60</m>.</p>
-        <p><m>T_3 = \dfrac{T_1+T_2+90}{3}</m>, \quad or \quad <m>-T_1-T_2+3T_3 = 90</m>.</p>
+        <p><md><mrow>T_1\amp = \dfrac{T_2+T_3+30}{3}, \quad\text{ or }\quad
+          3T_1 - T_2 - T_3 = 30</mrow>
+       <mrow> T_2\amp = \dfrac{T_1+T_3+60}{3},
+          \quad\text{ or }\quad -T_1+3T_2-T_3 = 60</mrow>
+          <mrow> T_3\amp = \dfrac{T_1+T_2+90}{3}, \quad\text{ or }\quad -T_1-T_2+3T_3 = 90</mrow></md>.</p>
       </solution>
     </task>
     <task>
@@ -1267,7 +1252,7 @@ A \amp b
           solve it.</p>
       </statement>
       <solution>
-        <p><m>T_1 \begin{pmatrix}3 \\ -1 \\ -1\end{pmatrix} + T_2 \begin{pmatrix}-1 \\ 3 \\ -1\end{pmatrix} + T_3 \begin{pmatrix}-1 \\ -1 \\ 3\end{pmatrix} = \begin{pmatrix}30 \\ 60 \\ 90\end{pmatrix}</m>.</p>
+        <p><md>T_1 \begin{pmatrix}3 \\ -1 \\ -1\end{pmatrix} + T_2 \begin{pmatrix}-1 \\ 3 \\ -1\end{pmatrix} + T_3 \begin{pmatrix}-1 \\ -1 \\ 3\end{pmatrix} = \begin{pmatrix}30 \\ 60 \\ 90\end{pmatrix}</md>.</p>
       </solution>
     </task>
     <task>
@@ -1276,7 +1261,7 @@ A \amp b
           system.  Specify every entry of <m>A</m>, <m>x</m>, and <m>b</m>.  Do not solve it.</p>
       </statement>
       <solution>
-        <p><m>\begin{pmatrix}3 \amp -1 \amp -1 \\ -1 \amp 3 \amp -1 \\ -1 \amp -1 \amp 3\end{pmatrix} \begin{pmatrix}T_1 \\ T_2 \\ T_3\end{pmatrix} = \begin{pmatrix}30 \\ 60 \\ 90\end{pmatrix}</m>.</p>
+        <p><md>\begin{pmatrix}3 \amp -1 \amp -1 \\ -1 \amp 3 \amp -1 \\ -1 \amp -1 \amp 3\end{pmatrix} \begin{pmatrix}T_1 \\ T_2 \\ T_3\end{pmatrix} = \begin{pmatrix}30 \\ 60 \\ 90\end{pmatrix}</md>.</p>
       </solution>
     </task>
   </exercise>

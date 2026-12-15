@@ -542,9 +542,6 @@ r \amp 0 \\
             </p></li>
             <li><p>
               The rotation angle <m>\theta</m> is the counterclockwise angle from the positive <m>x</m>-axis to the vector <m>{a\choose b}</m>:
-              <latex-code mode="bare">
-                \usetikzlibrary{angles}
-              </latex-code>
               </p>
 <image width="60%">
 <shortdescription>
@@ -1603,9 +1600,6 @@ b \amp a
 \end{pmatrix}</mrow>
 </md>.
       The matrices <m>B</m> and <m>B'</m> are similar to each other.  The only difference between them is the direction of rotation, since <m>{\Re(\lambda)\choose -\Im(\lambda)}</m> and <m>{\Re(\lambda)\choose \Im(\lambda)}</m> are mirror images of each other over the <m>x</m>-axis:
-      <latex-code mode="bare">
-        \usetikzlibrary{angles}
-      </latex-code>
       </p>
 <image width="60%">
 <shortdescription>
