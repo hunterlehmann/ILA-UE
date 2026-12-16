@@ -15,7 +15,7 @@ This file keeps track of which sections have been carefully edited for matching 
 | Section 2.1 | Yes | Yes | N/A |
 | Section 2.2 | Yes | Yes | Yes |
 | Section 2.3 | Yes | Yes | Yes |
-| Section 2.4 |  |  |  |
+| Section 2.4 | Yes | Yes | Yes |
 | Section 2.5 |  |  |  |
 | Section 2.6 |  |  |  |
 | Section 2.7 |  |  |  | 

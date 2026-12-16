@@ -8,73 +8,133 @@ under the terms of the GNU Free Documentation License, Version 1.3 or
 any later version published by the Free Software Foundation.  A copy of
 the license is included in gfdl.xml.
 *********************************************************************-->
-
 <section xml:id="sec-solution-sets">
-  <title>Solution Sets</title>
+    <title>Solution Sets</title>
 
-  <objectives>
-    <ol>
-      <li><p>Understand the relationship between the solution set of <m>Ax=0</m> and the solution set of <m>Ax=b</m>.</p></li>
-      <li><p>Understand the difference between the solution set and the column span.</p></li>
-      <li><p><em>Recipes:</em> parametric vector form, write the solution set of a homogeneous system as a span.</p></li>
-      <li><p><em>Pictures:</em> solution set of a homogeneous system, solution set of an inhomogeneous system, the relationship between the two.</p></li>
-      <li><p><em>Vocabulary words:</em> <term>homogeneous</term>/<term>inhomogeneous</term>, <term>trivial solution</term>.</p></li>
-    </ol>
-  </objectives>
+    <objectives>
+        <ol>
+            <li>
+                <p>
+                    Understand the relationship between the solution set of
+                    <m>Ax=0</m> and the solution set of <m>Ax=b</m>.
+                </p>
+            </li>
 
-  <introduction>
-    <p>In this section we will study the geometry of the solution set of any matrix equation <m>Ax=b</m>.</p>
-  </introduction>
+            <li>
+                <p>
+                    Understand the difference between the solution set and the
+                    column span.
+                </p>
+            </li>
 
-  <subsection xml:id="subsec-solnsets-homog">
-    <title>Homogeneous Systems</title>
+            <li>
+                <p>
+                    <em>Recipes:</em> parametric vector form, write the solution
+                    set of a homogeneous system as a span.
+                </p>
+            </li>
 
-    <p>The equation <m>Ax=b</m> is easier to solve when <m>b=0</m>, so we start with this case.</p>
+            <li>
+                <p>
+                    <em>Pictures:</em> solution set of a homogeneous system,
+                    solution set of an inhomogeneous system, the relationship
+                    between the two.
+                </p>
+            </li>
 
-    <definition>
-      <title>System of (In)Homogeneous Linear Equations</title>
-      <idx><h>System of linear equations</h><h>homogeneous</h></idx>
-      <idx><h>System of linear equations</h><h>inhomogeneous</h></idx>
-      <idx><h>Homogeneous</h><see>System of linear equations</see></idx>
-      <idx><h>Inhomogeneous</h><see>System of linear equations</see></idx>
-      <statement>
-        <p>A system of linear equations of the form <m>Ax=0</m> is called <term>homogeneous</term>.</p>
-        <p>A system of linear equations of the form <m>Ax=b</m> for <m>b\neq 0</m> is called <term>inhomogeneous</term>.</p>
-      </statement>
-    </definition>
+            <li>
+                <p>
+                    <em>Vocabulary words:</em>
+                    <term>homogeneous</term>/<term>inhomogeneous</term>,
+                    <term>trivial solution</term>.
+                </p>
+            </li>
+        </ol>
+    </objectives>
 
-    <p>A homogeneous system is just a system of linear equations where all constants on the right side of the equals sign are zero.</p>
+    <introduction>
+        <p>
+            In this section we will study the geometry of the solution set of
+            any matrix equation <m>Ax=b</m>.
+        </p>
+    </introduction>
 
-    <assemblage>
-      <idx><h>System of linear equations</h><h>trivial solution</h></idx>
-      <idx><h>System of linear equations</h><h>nontrivial solution</h></idx>
-      <idx><h>System of linear equations</h><h>homogeneous</h><h>trivial solution</h></idx>
-      <idx><h>Trivial solution</h><see>System of linear equations</see></idx>
-      <idx><h>Nontrivial solution</h><see>System of linear equations</see></idx>
-      <p>A homogeneous system always has the solution <m>x=0</m>.  This is called the <term>trivial solution</term>.  Any nonzero solution is called <term>nontrivial</term>.</p>
-    </assemblage>
+    <subsection xml:id="subsec-solnsets-homog">
+        <title>Homogeneous Systems</title>
 
-    <observation xml:id="solnsets-nontrivial">
-      <idx><h>System of linear equations</h><h>nontrivial solution</h><h>and free variables</h></idx>
-      <p>The equation <m>Ax=0</m> has a nontrivial solution <m>\iff</m> there is a free variable <m>\iff</m> <m>A</m> has a column without a <xref ref="defn-pivot-pos" text="custom">pivot position</xref>.</p>
-    </observation>
+        <p>
+            The equation <m>Ax=b</m> is easier to solve when <m>b=0</m>, so we
+            start with this case.
+        </p>
 
-    <example xml:id="solnsets-eg-no-nontrivial">
-      <title>No nontrivial solutions</title>
-      <statement>
-        <p>What is the solution set of <m>Ax=0</m>, where
-        <md>
-<mrow>A = \begin{pmatrix}
+        <definition>
+            <title>System of (In)Homogeneous Linear Equations</title>
+
+            <idx><h>System of linear equations</h><h>homogeneous</h></idx>
+            <idx><h>System of linear equations</h><h>inhomogeneous</h></idx>
+            <idx><h>Homogeneous</h><see>System of linear equations</see></idx>
+            <idx><h>Inhomogeneous</h><see>System of linear equations</see></idx>
+            <statement>
+                <p>
+                    A system of linear equations of the form <m>Ax=0</m> is
+                    called <term>homogeneous</term>.
+                </p>
+
+                <p>
+                    A system of linear equations of the form <m>Ax=b</m> for
+                    <m>b\neq 0</m> is called <term>inhomogeneous</term>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            A homogeneous system is just a system of linear equations where all
+            constants on the right side of the equals sign are zero.
+        </p>
+
+        <assemblage>
+            <idx><h>System of linear equations</h><h>trivial solution</h></idx>
+            <idx><h>System of linear equations</h><h>nontrivial solution</h></idx>
+            <idx><h>System of linear equations</h><h>homogeneous</h><h>trivial solution</h></idx>
+            <idx><h>Trivial solution</h><see>System of linear equations</see></idx>
+            <idx><h>Nontrivial solution</h><see>System of linear equations</see></idx>
+            <p>
+                A homogeneous system always has the solution <m>x=0</m>.
+                This is called the <term>trivial solution</term>.
+                Any nonzero solution is called <term>nontrivial</term>.
+            </p>
+        </assemblage>
+        <observation xml:id="solnsets-nontrivial">
+            <idx><h>System of linear equations</h><h>nontrivial solution</h><h>and free variables</h></idx>
+            <p>
+                The equation <m>Ax=0</m> has a nontrivial solution <m>\iff</m>
+                there is a free variable <m>\iff</m> <m>A</m> has a column
+                without a
+                <xref ref="defn-pivot-pos" text="custom">pivot position</xref>.
+            </p>
+        </observation>
+
+        <example xml:id="solnsets-eg-no-nontrivial">
+            <title>No nontrivial solutions</title>
+
+            <statement>
+                <p>
+                    What is the solution set of <m>Ax=0</m>, where
+                    <md>
+                        <mrow>A = \begin{pmatrix}
 1 \amp 3 \amp 4 \\
 2 \amp -1 \amp 2 \\
 1 \amp 0 \amp 1
 \end{pmatrix}?</mrow>
-</md></p>
-      </statement>
-      <solution>
-        <p>We form an augmented matrix and row reduce:
-        <md>
-<mrow>\left(\begin{array}{rrr|r}
+                    </md>
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    We form an augmented matrix and row reduce:
+                    <md>
+                        <mrow>\left(\begin{array}{rrr|r}
 1 \amp 3 \amp 4 \amp 0 \\
 2 \amp -1 \amp 2 \amp 0 \\
 1 \amp 0 \amp 1 \amp 0
@@ -85,59 +145,71 @@ the license is included in gfdl.xml.
 0 \amp 1 \amp 0 \amp 0 \\
 0 \amp 0 \amp 1 \amp 0
 \end{array}\right)</mrow>
-</md>.
-        The only solution is the trivial solution <m>x=0</m>.
-        </p>
-      </solution>
-    </example>
-
-    <observation xml:id="solnsets-no-augment">
-      <p>When we row reduce the augmented matrix for a homogeneous system of linear equations, the last column will be zero throughout the row reduction process.  We saw this in <xref ref="solnsets-eg-no-nontrivial" text="type-local"/>:
-      <md>
-<mrow>\left(\begin{array}{rrr|r}
+                    </md>.
+                    The only solution is the trivial solution <m>x=0</m>.
+                </p>
+            </solution>
+        </example>
+        <observation xml:id="solnsets-no-augment">
+            <p>
+                When we row reduce the augmented matrix for a homogeneous system
+                of linear equations, the last column will be zero throughout the
+                row reduction process.
+                We saw this in
+                <xref ref="solnsets-eg-no-nontrivial" text="type-local"/>:
+                <md>
+                    <mrow>\left(\begin{array}{rrr|r}
 1 \amp 3 \amp 4 \amp 0 \\
 2 \amp -1 \amp 2 \amp 0 \\
 1 \amp 0 \amp 1 \amp 0
 \end{array}\right)</mrow>
-</md>
-      So it is not really necessary to write augmented matrices when solving homogeneous systems.</p>
-    </observation>
+                </md>
+                So it is not really necessary to write augmented matrices when
+                solving homogeneous systems.
+            </p>
+        </observation>
 
-    <p>
-      When the homogeneous equation <m>Ax=0</m> does have nontrivial solutions, it turns out that the solution set can be conveniently expressed as a span.
-    </p>
+        <p>
+            When the homogeneous equation <m>Ax=0</m> does have nontrivial
+            solutions, it turns out that the solution set can be conveniently
+            expressed as a span.
+        </p>
 
-    <warning>
-      <title>Parametric Vector Form (Homogeneous Case)</title>
-      <idx><h>Parametric vector form</h><h>of a homogeneous equation</h></idx>
-      <p>
-        Consider the following matrix in reduced row echelon form:
-        <md>
-<mrow>A = \begin{pmatrix}
+        <warning>
+            <title>Parametric Vector Form (Homogeneous Case)</title>
+
+            <idx><h>Parametric vector form</h><h>of a homogeneous equation</h></idx>
+            <p>
+                Consider the following matrix in reduced row echelon form:
+                <md>
+                    <mrow>A = \begin{pmatrix}
 1 \amp 0 \amp -8 \amp -7 \\
 0 \amp 1 \amp 4 \amp 3 \\
 0 \amp 0 \amp 0 \amp 0
 \end{pmatrix}</mrow>
-</md>.
-        The matrix equation <m>Ax=0</m> corresponds to the system of equations
-        <md>
-<mrow>\left\{\begin{alignedat}{5}
+                </md>.
+                The matrix equation <m>Ax=0</m> corresponds to the system of
+                equations
+                <md>
+                    <mrow>\left\{\begin{alignedat}{5}
 x_1 \amp {} \amp {} \amp {} \amp 8x_3 \amp {}-{} \amp 7x_4 \amp {}={} \amp 0 \amp {} \\
 {} \amp {} \amp x_2 \amp {}+{} \amp 4x_3 \amp {}+{} \amp 3x_4 \amp {}={} \amp 0 \amp .
 \end{alignedat}\right.</mrow>
-</md>
-        We can write the parametric form as follows:
-        <md>
-<mrow>\left\{\begin{alignedat}{3}
+                </md>
+                We can write the parametric form as follows:
+                <md>
+                    <mrow>\left\{\begin{alignedat}{3}
 x_1 \amp {}={} \amp  8x_3 \amp {}+{} \amp 7x_4 \\
 x_2 \amp {}={} \amp -4x_3 \amp {}-{} \amp 3x_4 \\
 x_3 \amp {}={} \amp    x_3 \amp      \amp      \\
 x_4 \amp {}={} \amp        \amp      \amp x_4 .
 \end{alignedat}\right.</mrow>
-</md>
-        We wrote the redundant equations <m>x_3=x_3</m> and <m>x_4=x_4</m> in order to turn the above system into a <em>vector equation</em>:
-        <md>
-<mrow>x = \begin{pmatrix}
+                </md>
+                We wrote the redundant equations <m>x_3=x_3</m> and
+                <m>x_4=x_4</m> in order to turn the above system into a
+                <em>vector equation</em>:
+                <md>
+                    <mrow>x = \begin{pmatrix}
 x_1 \\
 x_2 \\
 x_3 \\
@@ -153,21 +225,26 @@ x_4
 0 \\
 1
 \end{pmatrix}</mrow>
-</md>.
-        This vector equation is called the <term>parametric vector form</term> of the solution set.
-        Since <m>x_3</m> and <m>x_4</m> are allowed to be anything, this says that the solution set is the set of all linear combinations of <m>\begin{pmatrix}
+                </md>.
+                This vector equation is called the
+                <term>parametric vector form</term> of the solution set.
+                Since <m>x_3</m> and <m>x_4</m> are allowed to be anything, this
+                says that the solution set is the set of all linear combinations
+                of <m>\begin{pmatrix}
 8 \\
 -4 \\
 1 \\
 0
-\end{pmatrix}</m> and <m>\begin{pmatrix}
+\end{pmatrix}</m> and
+                <m>\begin{pmatrix}
 7 \\
 -3 \\
 0 \\
 1
-\end{pmatrix}</m>.  In other words, the solution set is
-        <md>
-<mrow>\Span\left\{\begin{pmatrix}
+\end{pmatrix}</m>.
+                In other words, the solution set is
+                <md>
+                    <mrow>\Span\left\{\begin{pmatrix}
 8 \\
 -4 \\
 1 \\
@@ -178,60 +255,99 @@ x_4
 0 \\
 1
 \end{pmatrix}\right\}</mrow>
-</md>.
-      </p>
-    </warning>
+                </md>.
+            </p>
+        </warning>
 
-    <p>Here is the general procedure.</p>
-
-    <algorithm>
-      <title>Parametric Vector Form (Homogeneous Case)</title>
-      <idx><h>Parametric vector form</h><h>of a homogeneous equation</h></idx>
-      <idx><h>System of linear equations</h><h>parametric vector form of</h><see>Parametric vector form</see></idx>
-      <p>Let <m>A</m> be an <m>m\times n</m> matrix.  Suppose that the free variables in the homogeneous equation <m>Ax=0</m> are, for example, <m>x_3</m>, <m>x_6</m>, and <m>x_8</m>.
-      <ol>
-        <li><p>Find the reduced row echelon form of <m>A</m>.</p></li>
-        <li><p>Write the parametric form of the solution set, including the redundant equations <m>x_3=x_3</m>, <m>x_6=x_6</m>, <m>x_8=x_8</m>.  Put equations for all of the <m>x_i</m> in order.</p></li>
-        <li><p>Make a single vector equation from these equations by making the coefficients of <m>x_3,x_6,</m> and <m>x_8</m> into vectors <m>v_3,v_6,</m> and <m>v_8</m>, respectively.</p></li>
-      </ol>
-      The solutions to <m>Ax=0</m> will then be expressed in the form
-      <md>
-<mrow>x = x_3v_3 + x_6v_6 + x_8v_8</mrow>
-</md>
-      for some vectors <m>v_3,v_6,v_8</m> in <m>\R^n</m>, and any scalars <m>x_3,x_6,x_8</m>.  This is called the <term>parametric vector form</term> of the solution.
+        <p>
+            Here is the general procedure.
         </p>
-        <p>In this case, the solution set can be written as
-        <m>\Span\{v_3,\,v_6,\,v_8\}.</m>
+
+        <algorithm>
+            <title>Parametric Vector Form (Homogeneous Case)</title>
+
+            <idx><h>Parametric vector form</h><h>of a homogeneous equation</h></idx>
+            <idx><h>System of linear equations</h><h>parametric vector form of</h><see>Parametric vector form</see></idx>
+            <p>
+                Let <m>A</m> be an <m>m\times n</m> matrix.
+                Suppose that the free variables in the homogeneous equation
+                <m>Ax=0</m> are, for example, <m>x_3</m>, <m>x_6</m>, and
+                <m>x_8</m>.
+                <ol>
+                    <li>
+                        <p>
+                            Find the reduced row echelon form of <m>A</m>.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Write the parametric form of the solution set,
+                            including the redundant equations <m>x_3=x_3</m>,
+                            <m>x_6=x_6</m>, <m>x_8=x_8</m>.
+                            Put equations for all of the <m>x_i</m> in order.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Make a single vector equation from these equations
+                            by making the coefficients of <m>x_3,x_6,</m> and
+                            <m>x_8</m> into vectors <m>v_3,v_6,</m> and
+                            <m>v_8</m>, respectively.
+                        </p>
+                    </li>
+                </ol>
+                The solutions to <m>Ax=0</m> will then be expressed in the form
+                <md>
+                    <mrow>x = x_3v_3 + x_6v_6 + x_8v_8</mrow>
+                </md>
+                for some vectors <m>v_3,v_6,v_8</m> in <m>\R^n</m>, and any
+                scalars <m>x_3,x_6,x_8</m>.
+                This is called the <term>parametric vector form</term> of the
+                solution.
+            </p>
+
+            <p>
+                In this case, the solution set can be written as
+                <m>\Span\{v_3,\,v_6,\,v_8\}.</m>
+            </p>
+        </algorithm>
+
+        <p>
+            We emphasize the following fact in particular.
         </p>
-    </algorithm>
 
-    <p>
-      We emphasize the following fact in particular.
-    </p>
+        <assemblage xml:id="solnsets-are-spans">
+            <idx><h>Solution set</h><h>of a homogeneous system is a span</h></idx>
+            <p>
+                The set of solutions to a homogeneous equation <m>Ax=0</m> is a
+                span.
+            </p>
+        </assemblage>
 
-    <assemblage xml:id="solnsets-are-spans">
-      <idx><h>Solution set</h><h>of a homogeneous system is a span</h></idx>
-      <p>
-	The set of solutions to a homogeneous equation <m>Ax=0</m> is a span.
-      </p>
-      </assemblage>
+        <example xml:id="solnsets-eg-line">
+            <title>The solution set is a line</title>
 
-    <example xml:id="solnsets-eg-line">
-      <title>The solution set is a line</title>
-      <statement>
-        <p>Compute the parametric vector form of the solution set of <m>Ax=0</m>, where
-        <md>
-<mrow>A = \begin{pmatrix}
+            <statement>
+                <p>
+                    Compute the parametric vector form of the solution set of
+                    <m>Ax=0</m>, where
+                    <md>
+                        <mrow>A = \begin{pmatrix}
 1 \amp -3 \\
 2 \amp -6
 \end{pmatrix}</mrow>
-</md>.
-        </p>
-      </statement>
-      <solution>
-        <p>We row reduce (without augmenting, as suggested in <xref ref="solnsets-no-augment"/>):
-        <md>
-<mrow>\begin{pmatrix}
+                    </md>.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    We row reduce (without augmenting, as suggested in
+                    <xref ref="solnsets-no-augment"/>):
+                    <md>
+                        <mrow>\begin{pmatrix}
 1 \amp -3 \\
 2 \amp -6
 \end{pmatrix} \quad\xrightarrow{\text{RREF}}\quad
@@ -239,39 +355,46 @@ x_4
 1 \amp -3 \\
 0 \amp 0
 \end{pmatrix}</mrow>
-</md>.
-        This corresponds to the single equation <m>x_1 - 3x_2=0</m>.  We write the parametric form including the redundant equation <m>x_2=x_2</m>:
-        <md>
-<mrow>\left\{\begin{alignedat}{2}
+                    </md>.
+                    This corresponds to the single equation <m>x_1 - 3x_2=0</m>.
+                    We write the parametric form including the redundant
+                    equation <m>x_2=x_2</m>:
+                    <md>
+                        <mrow>\left\{\begin{alignedat}{2}
 x_1 \amp {}={} \amp 3x_2 \amp {} \\
 x_2 \amp {}={} \amp x_2 \amp .
 \end{alignedat}\right.</mrow>
-</md>
-        We turn these into a single vector equation:
-        <md>
-<mrow>x = \begin{pmatrix}
+                    </md>
+                    We turn these into a single vector equation:
+                    <md>
+                        <mrow>x = \begin{pmatrix}
 x_1 \\
 x_2
 \end{pmatrix} = x_2\begin{pmatrix}
 3 \\
 1
 \end{pmatrix}</mrow>
-</md>.
-        This is the parametric vector form of the solution set.
-        Since <m>x_2</m> is allowed to be anything, this says that the solution set is the set of all scalar multiples of <m>{3\choose 1}</m>, otherwise known as
-        <md>
-<mrow>\Span\left\{\begin{pmatrix}
+                    </md>.
+                    This is the parametric vector form of the solution set.
+                    Since <m>x_2</m> is allowed to be anything, this says that
+                    the solution set is the set of all scalar multiples of
+                    <m>{3\choose 1}</m>, otherwise known as
+                    <md>
+                        <mrow>\Span\left\{\begin{pmatrix}
 3 \\
 1
 \end{pmatrix}\right\}</mrow>
-</md>.
-        We know how to draw the picture of a span of a vector: it is a line.  Therefore, this is a picture of the the solution set:
-        </p>
-<image width="90%">
-<shortdescription>
-The line spanned by the solution vector
-</shortdescription>
-<latex-image><![CDATA[
+                    </md>.
+                    We know how to draw the picture of a span of a vector: it is
+                    a line.
+                    Therefore, this is a picture of the the solution set:
+                </p>
+
+                <image width="90%">
+                    <shortdescription>
+                        The line spanned by the solution vector
+                    </shortdescription>
+                    <latex-image><![CDATA[
 \begin{tikzpicture}
   \path[clip] (-6,-2) rectangle (6,2);
   \draw[grid lines] (-6,-2) grid (6,2);
@@ -282,39 +405,54 @@ The line spanned by the solution vector
   \draw[vector, seq-green] (0,0) -- (3,1);
 \end{tikzpicture}
               ]]></latex-image>
-</image>
+                </image>
 
-        <figure>
-          <caption>Interactive picture of the solution set of <m>Ax=0</m>.</caption>
-          <interactive
-              iframe="iframes/Axequalsb-if.html?lock=true&amp;x=3,1&amp;mat=1,-3:2,-6&amp;range2=5&amp;closed=true"
-              width="90%"
-              aspect="4:4">
-            <shortdescription>
-              Interactive demo showing that the solution set of Ax equals 0 is confined to a line
-            </shortdescription>
-            <instructions>
-              <p>
-                Drag the point <m>x</m> along the line spanned by <m>{3\choose 1}</m>.  The product <m>Ax</m> is always equal to zero.  This is what it means for <m>\Span\{{3\choose 1}\}</m> to be the solution set of <m>Ax=0</m>.
-              </p>
-            </instructions>
-          </interactive>
-        </figure>
-      </solution>
-    </example>
+                <figure>
+                    <caption>
+                        Interactive picture of the solution set of <m>Ax=0</m>.
+                    </caption>
 
-    <p>Since there were <em>two</em> variables in <xref ref="solnsets-eg-line"/>, the solution set is a subset of <m>\R^2</m>.  Since <em>one</em> of the variables was free, the solution set is a <em>line</em>:
+                    <interactive iframe="iframes/Axequalsb-if.html?lock=true&amp;x=3,1&amp;mat=1,-3:2,-6&amp;range2=5&amp;closed=true" width="90%" aspect="4:4">
+                        <shortdescription>
+                            Interactive demo showing that the solution set of Ax
+                            equals 0 is confined to a line
+                        </shortdescription>
+                        <instructions>
+                            <p>
+                                Drag the point <m>x</m> along the line spanned
+                                by <m>{3\choose 1}</m>.
+                                The product <m>Ax</m> is always equal to zero.
+                                This is what it means for
+                                <m>\Span\{{3\choose 1}\}</m> to be the solution
+                                set of <m>Ax=0</m>.
+                            </p>
+                        </instructions>
+                    </interactive>
+                </figure>
+            </solution>
+        </example>
+
+        <p>
+            Since there were <em>two</em> variables in
+            <xref ref="solnsets-eg-line"/>, the solution set is a subset of
+            <m>\R^2</m>.
+            Since <em>one</em> of the variables was free, the solution set is a
+            <em>line</em>:
         </p>
-<image width="90%">
-<shortdescription>
-The line spanned by the solution vector
-</shortdescription>
-<description>
-<p>
-The line spanned by the solution vector <m>{3\choose 1}</m> represents the solution set of the homogeneous system <m>Ax=0</m>.
-</p>
-</description>
-<latex-image><![CDATA[
+
+        <image width="90%">
+            <shortdescription>
+                The line spanned by the solution vector
+            </shortdescription>
+
+            <description>
+                <p>
+                    The line spanned by the solution vector <m>{3\choose 1}</m>
+                    represents the solution set of the homogeneous system
+                    <m>Ax=0</m>.
+                </p>
+            </description>
+            <latex-image><![CDATA[
 \begin{tikzpicture}
   \path[clip] (-6,-2) rectangle (6,2);
   \draw[grid lines] (-6,-2) grid (6,2);
@@ -325,32 +463,42 @@ The line spanned by the solution vector <m>{3\choose 1}</m> represents the solut
   \draw[vector, seq-green] (0,0) -- (3,1);
 \end{tikzpicture}
               ]]></latex-image>
-</image>
+        </image>
 
+        <assemblage>
+            <idx><h>System of linear equations</h><h>nontrivial solution</h><h>finding</h></idx>
+            <p>
+                In order to actually <em>find</em> a nontrivial solution to
+                <m>Ax=0</m> in <xref ref="solnsets-eg-line"/>, it suffices to
+                substitute any nonzero value for the free variable <m>x_2</m>.
+                For instance, taking <m>x_2=1</m> gives the nontrivial solution
+                <m>x = 1\cdot{3\choose 1} = {3\choose 1}.</m> Compare to
+                <xref ref="finding-actual-soln" text="title"/>.
+            </p>
+        </assemblage>
 
+        <example xml:id="solnsets-eg-plane">
+            <title>The Solution Set is a Plane</title>
 
-
-    <assemblage>
-      <idx><h>System of linear equations</h><h>nontrivial solution</h><h>finding</h></idx>
-      <p>In order to actually <em>find</em> a nontrivial solution to <m>Ax=0</m> in <xref ref="solnsets-eg-line"/>, it suffices to substitute any nonzero value for the free variable <m>x_2</m>.  For instance, taking <m>x_2=1</m> gives the nontrivial solution <m>x = 1\cdot{3\choose 1} = {3\choose 1}.</m>  Compare to <xref ref="finding-actual-soln" text="title"/>.</p>
-    </assemblage>
-
-    <example xml:id="solnsets-eg-plane">
-      <title>The Solution Set is a Plane</title>
-      <statement>
-        <p>Compute the parametric vector form of the solution set of <m>Ax=0</m>, where
-        <md>
-<mrow>A = \begin{pmatrix}
+            <statement>
+                <p>
+                    Compute the parametric vector form of the solution set of
+                    <m>Ax=0</m>, where
+                    <md>
+                        <mrow>A = \begin{pmatrix}
 1 \amp -1 \amp 2 \\
 -2 \amp 2 \amp -4
 \end{pmatrix}</mrow>
-</md>.
-        </p>
-      </statement>
-      <solution>
-        <p>We row reduce (without augmenting, as suggested in the above <xref ref="solnsets-no-augment"/>):
-        <md>
-<mrow>\begin{pmatrix}
+                    </md>.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    We row reduce (without augmenting, as suggested in the above
+                    <xref ref="solnsets-no-augment"/>):
+                    <md>
+                        <mrow>\begin{pmatrix}
 1 \amp -1 \amp 2 \\
 -2 \amp 2 \amp -4
 \end{pmatrix} \quad\xrightarrow{\text{RREF}}\quad
@@ -358,18 +506,21 @@ The line spanned by the solution vector <m>{3\choose 1}</m> represents the solut
 1 \amp -1 \amp 2 \\
 0 \amp 0 \amp 0
 \end{pmatrix}</mrow>
-</md>.
-        This corresponds to the single equation <m>x_1 - x_2 + 2x_3 = 0</m>.  We  write the parametric form including the redundant equations <m>x_2=x_2</m> and <m>x_3=x_3</m>:
-        <md>
-<mrow>\left\{\begin{alignedat}{3}
+                    </md>.
+                    This corresponds to the single equation
+                    <m>x_1 - x_2 + 2x_3 = 0</m>.
+                    We write the parametric form including the redundant
+                    equations <m>x_2=x_2</m> and <m>x_3=x_3</m>:
+                    <md>
+                        <mrow>\left\{\begin{alignedat}{3}
 x_1 \amp {}={} \amp x_2 \amp {}-{} \amp 2x_3 \\
 x_2 \amp {}={} \amp x_2 \amp       \amp      \\
 x_3 \amp {}={} \amp     \amp       \amp x_3 .
 \end{alignedat}\right.</mrow>
-</md>
-        We turn these into a single vector equation:
-        <md>
-<mrow>x = \begin{pmatrix}
+                    </md>
+                    We turn these into a single vector equation:
+                    <md>
+                        <mrow>x = \begin{pmatrix}
 x_1 \\
 x_2 \\
 x_3
@@ -382,19 +533,24 @@ x_3
 0 \\
 1
 \end{pmatrix}</mrow>
-</md>.
-        This is the parametric vector form of the solution set.
-        Since <m>x_2</m> and <m>x_3</m> are allowed to be anything, this says that the solution set is the set of all linear combinations of <m>\begin{pmatrix}
+                    </md>.
+                    This is the parametric vector form of the solution set.
+                    Since <m>x_2</m> and <m>x_3</m> are allowed to be anything,
+                    this says that the solution set is the set of all linear
+                    combinations of
+                    <m>\begin{pmatrix}
 1 \\
 1 \\
 0
-\end{pmatrix}</m> and <m>\begin{pmatrix}
+\end{pmatrix}</m> and
+                    <m>\begin{pmatrix}
 -2 \\
 0 \\
 1
-\end{pmatrix}</m>.  In other words, the solution set is
-        <md>
-<mrow>\Span\left\{\begin{pmatrix}
+\end{pmatrix}</m>.
+                    In other words, the solution set is
+                    <md>
+                        <mrow>\Span\left\{\begin{pmatrix}
 1 \\
 1 \\
 0
@@ -403,14 +559,18 @@ x_3
 0 \\
 1
 \end{pmatrix}\right\}</mrow>
-</md>.
-        We know how to draw the span of two noncollinear vectors in <m>\R^3</m>: it is a plane.  Therefore, this is a picture of the solution set:
-        </p>
-<image width="90%">
-<shortdescription>
-Plane spanned by solution vectors in space along with coordinate axes and the xy-plane
-</shortdescription>
-<latex-image><![CDATA[
+                    </md>.
+                    We know how to draw the span of two noncollinear vectors in
+                    <m>\R^3</m>: it is a plane.
+                    Therefore, this is a picture of the solution set:
+                </p>
+
+                <image width="90%">
+                    <shortdescription>
+                        Plane spanned by solution vectors in space along with
+                        coordinate axes and the xy-plane
+                    </shortdescription>
+                    <latex-image><![CDATA[
 \begin{tikzpicture}[myxyz]
   \path[clip, resetxy] (-6,-4) rectangle (6,4);
 
@@ -453,85 +613,130 @@ Plane spanned by solution vectors in space along with coordinate axes and the xy
 
 \end{tikzpicture}
               ]]></latex-image>
-</image>
+                </image>
 
-        <figure>
-          <caption>Interactive picture of the solution set of <m>Ax=0</m>.</caption>
-          <interactive
-              iframe="iframes/Axequalsb-if.html?lock=true&amp;closed=true&amp;x=0,0,0"
-              width="90%"
-              aspect="4:4">
-            <shortdescription>
-              Interactive demo showing that the solution set of Ax equals 0 is confined to a plane
-            </shortdescription>
-            <instructions>
-              <p>
-                Drag <m>x</m> along the violet plane to see that the product <m>Ax</m> is always equal to zero.  This is what it means for the plane to be the solution set of <m>Ax=0</m>
-              </p>
-            </instructions>
-          </interactive>
-        </figure>
-      </solution>
-    </example>
+                <figure>
+                    <caption>
+                        Interactive picture of the solution set of <m>Ax=0</m>.
+                    </caption>
 
-    <p>Since there were <em>three</em> variables in <xref ref="solnsets-eg-plane"/>, the solution set is a subset of <m>\R^3</m>.  Since <em>two</em> of the variables were free, the solution set is a <em>plane</em>.</p>
+                    <interactive iframe="iframes/Axequalsb-if.html?lock=true&amp;closed=true&amp;x=0,0,0" width="90%" aspect="4:4">
+                        <shortdescription>
+                            Interactive demo showing that the solution set of Ax
+                            equals 0 is confined to a plane
+                        </shortdescription>
+                        <instructions>
+                            <p>
+                                Drag <m>x</m> along the violet plane to see that
+                                the product <m>Ax</m> is always equal to zero.
+                                This is what it means for the plane to be the
+                                solution set of <m>Ax=0</m>
+                            </p>
+                        </instructions>
+                    </interactive>
+                </figure>
+            </solution>
+        </example>
 
-    <p>
-      There is a natural question to ask here: is it possible to write the solution to a homogeneous matrix equation using fewer vectors than the one given in the above recipe?  We will see in <xref ref="param-vect-form-lin-ind"/> that the answer is <em>no</em>: the vectors from the recipe are always linearly independent, which means that there is no way to write the solution with fewer vectors.
-    </p>
+        <p>
+            Since there were <em>three</em> variables in
+            <xref ref="solnsets-eg-plane"/>, the solution set is a subset of
+            <m>\R^3</m>.
+            Since <em>two</em> of the variables were free, the solution set is a
+            <em>plane</em>.
+        </p>
 
-    <p>
-      Another natural question is: are the solution sets for inhomogeneuous equations also spans?  As we will see shortly, they are never spans, but they are closely related to spans.
-    </p>
+        <p>
+            There is a natural question to ask here: is it possible to write the
+            solution to a homogeneous matrix equation using fewer vectors than
+            the one given in the above recipe?
+            We will see in <xref ref="param-vect-form-lin-ind"/> that the answer
+            is <em>no</em>: the vectors from the recipe are always linearly
+            independent, which means that there is no way to write the solution
+            with fewer vectors.
+        </p>
 
-    <p>
-    There is a natural relationship between the number of free variables and the <q>size</q> of the solution set, as follows.
-    </p>
+        <p>
+            Another natural question is: are the solution sets for
+            inhomogeneuous equations also spans?
+            As we will see shortly, they are never spans, but they are closely
+            related to spans.
+        </p>
 
-    <assemblage xml:id="soln-sets-dim-hom"><title>Dimension of the Solution Set</title>
-    <idx><h>Line</h><h>dimension-1 solution set</h></idx>
-    <idx><h>Plane</h><h>dimension-2 solution set</h></idx>
-    <idx><h>Space</h><h>dimension-3 solution set</h></idx>
-    <idx><h>Dimension</h><h>of a solution set</h></idx>
-    <p>The above examples show us the following pattern: when there is one free variable in a consistent matrix equation, the solution set is a line, and when there are two free variables, the solution set is a plane, etc.  The number of free variables is called the <em>dimension</em> of the solution set.
-    </p>
-    </assemblage>
+        <p>
+            There is a natural relationship between the number of free variables
+            and the <q>size</q> of the solution set, as follows.
+        </p>
 
-<p>We will develop a rigorous definition of dimension in <xref ref="sec-dimension" text="type-global"/>, but for now the dimension will simply mean the number of free variables.  Compare with <xref ref="pivot-cols-dim"/>.</p>
+        <assemblage xml:id="soln-sets-dim-hom">
+            <title>Dimension of the Solution Set</title>
 
-    <p>Intuitively, the dimension of a solution set is the number of parameters you need to describe a point in the solution set.  For a line only one parameter is needed, and for a plane two parameters are needed.  This is similar to how the location of a building on Peachtree Street<mdash/>which is like a line<mdash/>is determined by one number and how a street corner in Manhattan<mdash/>which is like a plane<mdash/>is specified by two numbers.</p>
+            <idx><h>Line</h><h>dimension-1 solution set</h></idx>
+            <idx><h>Plane</h><h>dimension-2 solution set</h></idx>
+            <idx><h>Space</h><h>dimension-3 solution set</h></idx>
+            <idx><h>Dimension</h><h>of a solution set</h></idx>
+            <p>
+                The above examples show us the following pattern: when there is
+                one free variable in a consistent matrix equation, the solution
+                set is a line, and when there are two free variables, the
+                solution set is a plane, etc.
+                The number of free variables is called the <em>dimension</em> of
+                the solution set.
+            </p>
+        </assemblage>
 
+        <p>
+            We will develop a rigorous definition of dimension in
+            <xref ref="sec-dimension" text="type-global"/>, but for now the
+            dimension will simply mean the number of free variables.
+            Compare with <xref ref="pivot-cols-dim"/>.
+        </p>
 
-  </subsection>
+        <p>
+            Intuitively, the dimension of a solution set is the number of
+            parameters you need to describe a point in the solution set.
+            For a line only one parameter is needed, and for a plane two
+            parameters are needed.
+            This is similar to how the location of a building on Peachtree
+            Street<mdash/>which is like a line<mdash/>is determined by one
+            number and how a street corner in Manhattan<mdash/>which is like a
+            plane<mdash/>is specified by two numbers.
+        </p>
+    </subsection>
 
+    <subsection xml:id="subsec-inhomogeneous-systems">
+        <title>Inhomogeneous Systems</title>
 
-  <subsection xml:id="subsec-inhomogeneous-systems">
-    <title>Inhomogeneous Systems</title>
+        <p>
+            Recall that a matrix equation <m>Ax=b</m> is called
+            <term>inhomogeneous</term> when <m>b\neq0</m>.
+        </p>
 
-    <p>
-      Recall that a matrix equation <m>Ax=b</m> is called <term>inhomogeneous</term> when <m>b\neq0</m>.
-    </p>
+        <example xml:id="solnsets-eg-line2">
+            <title>The Solution Set is a Line</title>
 
-    <example xml:id="solnsets-eg-line2">
-      <title>The Solution Set is a Line</title>
-      <statement>
-        <p>What is the solution set of <m>Ax=b</m>, where
-        <md>
-<mrow>A = \begin{pmatrix}
+            <statement>
+                <p>
+                    What is the solution set of <m>Ax=b</m>, where
+                    <md>
+                        <mrow>A = \begin{pmatrix}
 1 \amp -3 \\
 2 \amp -6
 \end{pmatrix} \sptxt{and} b = \begin{pmatrix}
 -3 \\
 -6
 \end{pmatrix}?</mrow>
-</md>
-        (Compare to <xref ref="solnsets-eg-line"/>, where we solved the corresponding homogeneous equation.)
-        </p>
-      </statement>
-      <solution>
-        <p>We row reduce the associated augmented matrix:
-        <md>
-<mrow>\left(\begin{array}{rr|r}
+                    </md>
+                    (Compare to <xref ref="solnsets-eg-line"/>, where we solved
+                    the corresponding homogeneous equation.)
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    We row reduce the associated augmented matrix:
+                    <md>
+                        <mrow>\left(\begin{array}{rr|r}
 1 \amp -3 \amp -3 \\
 2 \amp -6 \amp -6
 \end{array}\right) \quad\xrightarrow{\text{RREF}}\quad
@@ -539,17 +744,19 @@ Plane spanned by solution vectors in space along with coordinate axes and the xy
 1 \amp -3 \amp -3 \\
 0 \amp 0 \amp 0
 \end{array}\right)</mrow>
-</md>.
-        This corresponds to the single equation <m>x_1 - 3x_2 = -3</m>.  We can write the parametric form as follows:
-        <md>
-<mrow>\left\{\begin{alignedat}{2}
+                    </md>.
+                    This corresponds to the single equation
+                    <m>x_1 - 3x_2 = -3</m>.
+                    We can write the parametric form as follows:
+                    <md>
+                        <mrow>\left\{\begin{alignedat}{2}
 x_1 \amp {}={} \amp 3x_2 - 3 \amp {} \\
 x_2 \amp {}={} \amp x_2 + 0 \amp .
 \end{alignedat}\right.</mrow>
-</md>
-        We turn the above system into a <em>vector equation</em>:
-        <md>
-<mrow>x = \begin{pmatrix}
+                    </md>
+                    We turn the above system into a <em>vector equation</em>:
+                    <md>
+                        <mrow>x = \begin{pmatrix}
 x_1 \\
 x_2
 \end{pmatrix} = x_2\begin{pmatrix}
@@ -559,34 +766,42 @@ x_2
 -3 \\
 0
 \end{pmatrix}</mrow>
-</md>.
-        This vector equation is called the <term>parametric vector form</term> of the solution set.
-        We write the solution set as
-        <md>
-<mrow>\Span\left\{\begin{pmatrix}
+                    </md>.
+                    This vector equation is called the
+                    <term>parametric vector form</term> of the solution set.
+                    We write the solution set as
+                    <md>
+                        <mrow>\Span\left\{\begin{pmatrix}
 3 \\
 1
 \end{pmatrix}\right\} + \begin{pmatrix}
 -3 \\
 0
 \end{pmatrix}</mrow>
-</md>.
-        Here is a picture of the the solution set:
-        </p>
-<image width="90%">
-<shortdescription>
-  Two parallel lines in the plane, one through the origin representing the solution set of Ax=0 and one shifted representing the solution set of Ax=b
-</shortdescription>
-<description>
-<p>
-The parallel lines <m>Ax=0</m> (through the origin) and <m>Ax=b</m> (not passing through the origin) are shown.
-    A vector <m>-3\choose 0</m> extends from the origin on <m>Ax=0</m> to a
-    point on <m>Ax=b</m>, illustrating a particular solution
-    that translates the solution set of the homogeneous equation
-    to the solution set of <m>Ax=b</m>.
-</p>
-</description>
-<latex-image><![CDATA[
+                    </md>.
+                    Here is a picture of the the solution set:
+                </p>
+
+                <image width="90%">
+                    <shortdescription>
+                        Two parallel lines in the plane, one through the origin
+                        representing the solution set of Ax=0 and one shifted
+                        representing the solution set of Ax=b
+                    </shortdescription>
+
+                    <description>
+                        <p>
+                            The parallel lines <m>Ax=0</m> (through the origin)
+                            and <m>Ax=b</m> (not passing through the origin) are
+                            shown.
+                            A vector <m>-3\choose 0</m> extends from the origin
+                            on <m>Ax=0</m> to a point on <m>Ax=b</m>,
+                            illustrating a particular solution that translates
+                            the solution set of the homogeneous equation to the
+                            solution set of <m>Ax=b</m>.
+                        </p>
+                    </description>
+                    <latex-image><![CDATA[
 \begin{tikzpicture}[thin border nodes]
   \draw[grid lines] (-6,-2) grid (6,3);
   \path[clip] (-6,-2) rectangle (6,3);
@@ -600,36 +815,38 @@ The parallel lines <m>Ax=0</m> (through the origin) and <m>Ax=b</m> (not passing
   \point at (0,0);
 \end{tikzpicture}
               ]]></latex-image>
-</image>
+                </image>
 
-        <figure>
-          <caption>Interactive picture of the solution set of <m>Ax=b</m>.  If you drag <m>x</m> along the violet line, the product <m>Ax</m> is always equal to <m>b</m>.  This is what it means for the line to be the solution set of <m>Ax=b</m>.</caption>
-          <interactive
-              iframe="iframes/Axequalsb-if.html?x=-3,0&amp;mat=1,-3:2,-6&amp;lock=true&amp;closed=true"
-              width="90%"
-              aspect="4:4">
-            <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
-            </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
-            <instructions>
-              <p>
-                
-              </p>
-            </instructions>
-          </interactive>
-        </figure>
-      </solution>
-    </example>
+                <figure>
+                    <caption>
+                        Interactive picture of the solution set of <m>Ax=b</m>.
+                        If you
+                    </caption>
 
-    <p>In the above <xref ref="solnsets-eg-line2"/>, the solution set was all vectors of the form
-    <md>
-<mrow>x = \begin{pmatrix}
+                    <interactive iframe="iframes/Axequalsb-if.html?x=-3,0&amp;mat=1,-3:2,-6&amp;lock=true&amp;closed=true" width="90%" aspect="4:4">
+                        <shortdescription>
+                            Interactive demo allowing exploration of the
+                            solution set of the inhomogeneous system.
+                        </shortdescription>
+                        <instructions>
+                            <p>
+                                Drag <m>x</m> along the violet line to see that
+                                the product <m>Ax</m> is always equal to
+                                <m>b</m>.
+                                This is what it means for the line to be the
+                                solution set of <m>Ax=b</m>.
+                            </p>
+                        </instructions>
+                    </interactive>
+                </figure>
+            </solution>
+        </example>
+
+        <p>
+            In <xref ref="solnsets-eg-line2"/>, the solution set was all vectors
+            of the form
+            <md>
+                <mrow>x = \begin{pmatrix}
 x_1 \\
 x_2
 \end{pmatrix} = x_2\begin{pmatrix}
@@ -639,22 +856,45 @@ x_2
 -3 \\
 0
 \end{pmatrix}</mrow>
-</md>
-    where <m>x_2</m> is any scalar.  The vector <m>p = {-3\choose 0}</m> is also a solution of <m>Ax=b</m>: take <m>x_2=0</m>.  We call <m>p</m> a <term>particular solution</term>.
-    </p>
-
-	<p>In the solution set, <m>x_2</m> is allowed to be anything, and so the solution set is obtained as follows: we take all scalar multiples of <m>{3\choose 1}</m> and then add the particular solution <m>p = {-3\choose 0}</m> to each of these scalar multiples.  Geometrically, this is accomplished by first drawing the span of <m>{3\choose 1}</m>, which is a line through the origin (and, not coincidentally, the solution to <m>Ax=0</m>), and we <em>translate</em>, or push, this line along <m>p = {-3\choose 0}</m>.  The translated line contains <m>p</m> and is parallel to <m>\Span\{{3\choose 1}\}</m>: it is a <em>translate of a line</em>. 
+            </md>
+            where <m>x_2</m> is any scalar.
+            The vector <m>p = {-3\choose 0}</m> is also a solution of
+            <m>Ax=b</m>: take <m>x_2=0</m>.
+            We call <m>p</m> a <term>particular solution</term>.
         </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
+
+        <p>
+            In the solution set, <m>x_2</m> is allowed to be anything, and so
+            the solution set is obtained as follows: we take all scalar
+            multiples of <m>{3\choose 1}</m> and then add the particular
+            solution <m>p = {-3\choose 0}</m> to each of these scalar multiples.
+            Geometrically, this is accomplished by first drawing the span of
+            <m>{3\choose 1}</m>, which is a line through the origin (and, not
+            coincidentally, the solution to <m>Ax=0</m>), and we
+            <em>translate</em>, or push, this line along
+            <m>p = {-3\choose 0}</m>.
+            The translated line contains <m>p</m> and is parallel to
+            <m>\Span\{{3\choose 1}\}</m>: it is a <em>translate of a line</em>.
+        </p>
+
+        <image width="80%">
+            <shortdescription>
+                Two parallel lines in the plane, one through the origin
+                representing the solution set of Ax=0 and one shifted
+                representing the solution set of Ax=b
+            </shortdescription>
+
+            <description>
+                <p>
+                    The parallel lines <m>Ax=0</m> (through the origin) and
+                    <m>Ax=b</m> (not passing through the origin) are shown.
+                    A vector <m>-3\choose 0</m> extends from the origin on
+                    <m>Ax=0</m> to a point on <m>Ax=b</m>, illustrating a
+                    particular solution that translates the solution set of the
+                    homogeneous equation to the solution set of <m>Ax=b</m>.
+                </p>
+            </description>
+            <latex-image><![CDATA[
 \begin{tikzpicture}[thin border nodes]
   \draw[grid lines] (-6,-2) grid (6,3);
   \path[clip] (-6,-2) rectangle (6,3);
@@ -668,29 +908,32 @@ x_2
   \point at (0,0);
 \end{tikzpicture}
               ]]></latex-image>
-</image>
+        </image>
 
+        <example xml:id="solnsets-eg-plane2">
+            <title>The solution set is a plane</title>
 
-    <example xml:id="solnsets-eg-plane2">
-      <title>The solution set is a plane</title>
-      <statement>
-        <p>What is the solution set of <m>Ax=b</m>, where
-        <md>
-<mrow>A = \begin{pmatrix}
+            <statement>
+                <p>
+                    What is the solution set of <m>Ax=b</m>, where
+                    <md>
+                        <mrow>A = \begin{pmatrix}
 1 \amp -1 \amp 2 \\
 -2 \amp 2 \amp -4
 \end{pmatrix} \sptxt{and} b = \begin{pmatrix}
 1 \\
 -2
 \end{pmatrix}?</mrow>
-</md>
-        (Compare <xref ref="solnsets-eg-plane"/>.)
-        </p>
-      </statement>
-      <solution>
-        <p>We row reduce the associated augmented matrix:
-        <md>
-<mrow>\left(\begin{array}{rrr|r}
+                    </md>
+                    (Compare to <xref ref="solnsets-eg-plane"/>.)
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    We row reduce the associated augmented matrix:
+                    <md>
+                        <mrow>\left(\begin{array}{rrr|r}
 1 \amp -1 \amp 2 \amp 1 \\
 -2 \amp 2 \amp -4 \amp -2
 \end{array}\right) \quad\xrightarrow{\text{RREF}}\quad
@@ -698,18 +941,20 @@ x_2
 1 \amp -1 \amp 2 \amp 1 \\
 0 \amp 0 \amp 0 \amp 0
 \end{pmatrix}</mrow>
-</md>.
-        This corresponds to the single equation <m>x_1 - x_2 + 2x_3 = 1</m>.  We can write the parametric form as follows:
-        <md>
-<mrow>\left\{\begin{alignedat}{2}
-x_1 \amp {}={} \amp x_2 - 2x_3 + 1 \amp {} \\
-x_2 \amp {}={} \amp x_2 \. + 0 \amp {} \\
-x_3 \amp {}={} \amp x_3 + 0 \amp .
+                    </md>.
+                    This corresponds to the single equation
+                    <m>x_1 - x_2 + 2x_3 = 1</m>.
+                    We can write the parametric form as follows:
+                    <md>
+                        <mrow>\left\{\begin{alignedat}{4}
+x_1 \amp {}={} \amp x_2 \amp {}-{} \amp 2x_3 \amp {}+{} \amp 1 \\
+x_2 \amp {}={} \amp x_2 \amp       \amp      \amp {}+{} \amp 0 \\
+x_3 \amp {}={} \amp     \amp       \amp x_3  \amp {}+{} \amp 0 
 \end{alignedat}\right.</mrow>
-</md>
-        We turn the above system into a <em>vector equation</em>:
-        <md>
-<mrow>x = \begin{pmatrix}
+                    </md>.
+                    We turn the above system into a <em>vector equation</em>:
+                    <md>
+                        <mrow>x = \begin{pmatrix}
 x_1 \\
 x_2 \\
 x_3
@@ -726,196 +971,242 @@ x_3
 0 \\
 0
 \end{pmatrix}</mrow>
-</md>.
-        This vector equation is called the <term>parametric vector form</term> of the solution set.
-        Since <m>x_2</m> and <m>x_3</m> are allowed to be anything, this says that the solution set is the set of all linear combinations of <m>\begin{pmatrix}
+                    </md>.
+                    This vector equation is called the
+                    <term>parametric vector form</term> of the solution set.
+                    Since <m>x_2</m> and <m>x_3</m> are allowed to be anything,
+                    this says that the solution set is the set of all linear
+                    combinations of
+                    <m>\begin{pmatrix}
 1 \\
 1 \\
 1
-\end{pmatrix}</m> and <m>\begin{pmatrix}
+\end{pmatrix}</m> and
+                    <m>\begin{pmatrix}
 -2 \\
 0 \\
 1
-\end{pmatrix}</m>, <em>translated</em> by the vector <m>p = \begin{pmatrix}
-1 \\
-0 \\
-0
-\end{pmatrix}</m>.  This is a plane which contains <m>p</m> and is parallel to <m>\Span\left\{\begin{pmatrix}
-1 \\
-1 \\
-1
-\end{pmatrix},\;\begin{pmatrix}
--2 \\
-0 \\
-1
-\end{pmatrix}\right\}</m>: it is a <em>translate of a plane</em>.  We write the solution set as
-        <md>
-<mrow>\Span\left\{\begin{pmatrix}
-1 \\
-1 \\
-1
-\end{pmatrix},\;\begin{pmatrix}
--2 \\
-0 \\
-1
-\end{pmatrix}\right\} + \begin{pmatrix}
-1 \\
-0 \\
-0
-\end{pmatrix}</mrow>
-</md>.
-        Here is a picture of the solution set:
-        </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}[myxyz]
-  \path[clip, resetxy] (-6,-4) rectangle (6,4);
-
-  \def\v{(1, 1, 0)}
-  \def\w{(-2, 0, 1)}
-  \def\pp{(1, 0, 0)}
-
-  \node[coordinate] (X) at \v  {};
-  \node[coordinate] (Y) at \w  {};
-  \node[coordinate] (P) at \pp {};
-
-  \begin{scope}[x=(X), y=(Y), , xshift=-.8cm, yshift=-.5cm, transformxy]
-    \path[clip] (-5, 0) -- (-5, -5) -- (5, -5) -- (5, 0) -- cycle;
-    \fill[seq4!30, nearly opaque] (-3,-2) rectangle (3,2);
-    \draw[step=1cm, seq4, very thin] (-3,-2) grid (3,2);
-  \end{scope}
-
-  \draw (0,0,-3) -- (0,0,0);
-
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-2, -3) rectangle (4, 3);
-    \draw[grid lines] (-2, -3) grid (4, 3);
-    \draw[->] (-2,0) -- (4,0);
-    \draw[->] (0,-3) -- (0,3);
-  \end{scope}
-
-  \draw[->] (0,0,0) -- (0,0,3);
-
-  \begin{scope}[x=(X), y=(Y), xshift=-.8cm, yshift=-.5cm, transformxy]
-    \path[clip] (-5, 0) -- (-5, 5) -- (5, 5) -- (5, 0) -- cycle;
-    \fill[seq4!30, nearly opaque] (-3,-2) rectangle (3,2);
-    \draw[step=1cm, seq4, very thin] (-3,-2) grid (3,2);
-  \end{scope}
-
-  \draw[vector, seq1] \pp -- ($(X) + (P)$);
-  \draw[vector, seq2] \pp -- ($(Y) + (P)$);
-  \draw[thin, densely dotted] ($(Y) + (P)$) -- (-1, 0, 0);
-  \draw[vector, seq3, opacity=.5] (0,0,0) -- node[below right, thin border] {$p$} \pp;
-
-  \node[seq4, anchor=south east] at (-2,-2.5,.5) {$Ax=b$};
-
-  \point at \pp;
-  \point at (0,0,0);
-
-\end{tikzpicture}
-              ]]></latex-image>
-</image>
-
-        <figure>
-          <caption>Interactive picture of the solution set of <m>Ax=b</m>.  If you drag <m>x</m> along the violet plane, the product <m>Ax</m> is always equal to <m>b</m>.  This is what it means for the plane to be the solution set of <m>Ax=b</m>.</caption>
-          <interactive
-              iframe="iframes/Axequalsb-if.html?lock=true&amp;closed=true&amp;range1=3&amp;x=1,0,0"
-              width="90%"
-              aspect="4:4">
-            <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
-            </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
-            <instructions>
-              <p>
-                
-              </p>
-            </instructions>
-          </interactive>
-        </figure>
-      </solution>
-    </example>
-
-    <p>In the above <xref ref="solnsets-eg-plane2"/>, the solution set was all vectors of the form
-        <md>
-<mrow>x = \begin{pmatrix}
-x_1 \\
-x_2 \\
-x_3
-\end{pmatrix} = x_2\begin{pmatrix}
-1 \\
-1 \\
-0
-\end{pmatrix} + x_3\begin{pmatrix}
--2 \\
-0 \\
-1
-\end{pmatrix} + \begin{pmatrix}
-1 \\
-0 \\
-0
-\end{pmatrix}</mrow>
-</md>.
-    where <m>x_2</m> and <m>x_3</m> are any scalars.  In this case, a particular solution is <m>p = \begin{pmatrix}
+\end{pmatrix}</m>,
+                    <em>translated</em> by the vector
+                    <m>p = \begin{pmatrix}
 1 \\
 0 \\
 0
 \end{pmatrix}</m>.
-    </p>
+                    This is a plane which contains <m>p</m> and is parallel to
+                    <m>\Span\left\{\begin{pmatrix}
+1 \\
+1 \\
+1
+\end{pmatrix},\;\begin{pmatrix}
+-2 \\
+0 \\
+1
+\end{pmatrix}\right\}</m>:
+                    it is a <em>translate of a plane</em>.
+                    We write the solution set as
+                    <md>
+                        <mrow>\Span\left\{\begin{pmatrix}
+          1 \\
+          1 \\
+          1
+          \end{pmatrix},\;\begin{pmatrix}
+          -2 \\
+          0 \\
+          1
+          \end{pmatrix}\right\} + \begin{pmatrix}
+          1 \\
+          0 \\
+          0
+          \end{pmatrix}</mrow>
+                    </md>.
+                    Here is a picture of the solution set:
+                </p>
 
-    <p>In <xref ref="solnsets-eg-plane2"/> and the <xref ref="solnsets-eg-line2"/> before it, the parametric vector form of the solution set of <m>Ax=b</m> was exactly the same as the parametric vector form of the solution set of <m>Ax=0</m> (from <xref ref="solnsets-eg-plane"/> and <xref ref="solnsets-eg-line"/>, respectively), plus a particular solution.
-    </p>
+                <image width="90%">
+                    <shortdescription>
+                        Plane containing the spanning vectors shifted away from the origin by the particular solution vector p
+                    </shortdescription>
 
-    <assemblage xml:id="solnsets-translate-span">
-      <title>Key Observation</title>
-      <idx><h>Parametric vector form</h><h>particular solution</h></idx>
-      <idx><h>Particular solution</h><see>Parametric vector form</see></idx>
-      <idx><h>System of linear equations</h><h>particular solution of</h><see>Parametric vector form</see></idx>
-      <idx><h>Solution set</h><h>translate of a span</h></idx>
-      <p>
-        If <m>Ax=b</m> is consistent,  the set of solutions to is obtained by taking one <term>particular solution</term> <m>p</m> of <m>Ax=b</m>, and adding all solutions of <m>Ax=0</m>.
-      </p>
+                    <description>
+                        <p>
+                          A plane labeled <m>Ax=b</m> is parallel to the plane spanned by <m>\begin{pmatrix}1\\1\\0\end{pmatrix}</m> and <m>\begin{pmatrix}-2\\0\\1\end{pmatrix}</m>. The vector <m>p</m> connects the origin to the shifted plane, illustrating how adding a particular solution to the homogeneous solution space produces the solution set of <m>Ax=b</m>.
+                        </p>
+                    </description>
+                    <latex-image><![CDATA[
+        \begin{tikzpicture}[myxyz]
+          \path[clip, resetxy] (-6,-4) rectangle (6,4);
 
-      <p>In particular, if <m>Ax=b</m> is consistent, the solution set is a <em>translate of a span</em>.</p>
-    </assemblage>
+          \def\v{(1, 1, 0)}
+          \def\w{(-2, 0, 1)}
+          \def\pp{(1, 0, 0)}
 
-    <p>
-      <idx><h>Parametric vector form</h><h>of an inhomogeneous equation</h></idx>
-      The <term>parametric vector form</term> of the solutions of <m>Ax=b</m> is just the parametric vector form of the solutions of <m>Ax=0</m>, plus a particular solution <m>p</m>.
-    </p>
+          \node[coordinate] (X) at \v  {};
+          \node[coordinate] (Y) at \w  {};
+          \node[coordinate] (P) at \pp {};
 
-    <p>It is not hard to see why the <xref ref="solnsets-translate-span"/> is true.  If <m>p</m> is a particular solution, then <m>Ap=b</m>, and if <m>x</m> is a solution to the homogeneous equation <m>Ax=0</m>, then
-    <md>
-<mrow>A(x+p) = Ax + Ap = 0 + b = b</mrow>
-</md>,
-    so <m>x+p</m> is another solution of <m>Ax=b</m>.  On the other hand, if we start with any solution <m>x</m> to <m>Ax=b</m> then <m>x-p</m> is a solution to <m>Ax=0</m> since <md>
-<mrow>A(x-p)=Ax-Ap=b-b=0</mrow>
-</md>.
-    </p>
+          \begin{scope}[x=(X), y=(Y), , xshift=-.8cm, yshift=-.5cm, transformxy]
+            \path[clip] (-5, 0) -- (-5, -5) -- (5, -5) -- (5, 0) -- cycle;
+            \fill[seq4!30, nearly opaque] (-3,-2) rectangle (3,2);
+            \draw[step=1cm, seq4, very thin] (-3,-2) grid (3,2);
+          \end{scope}
 
-    <remark>
-      <p>Row reducing to find the parametric vector form will give you one particular solution <m>p</m> of <m>Ax=b</m>.  But the <xref ref="solnsets-translate-span"/> is true for any solution <m>p</m>.  In other words, if we row reduce in a different way and find a different solution <m>p'</m> to <m>Ax=b</m> then the solutions to <m>Ax=b</m> can be obtained from the solutions to <m>Ax=0</m> by either adding <m>p</m> or by adding <m>p'</m>.</p>
-    </remark>
+          \draw (0,0,-3) -- (0,0,0);
 
-    <example xml:id="solnsets-eg-point">
-      <title>The solution set is a point</title>
-      <statement>
-        <p>What is the solution set of <m>Ax=b</m>, where
-        <md>
-<mrow>A = \begin{pmatrix}
+          \begin{scope}[transformxy]
+            \fill[white, nearly opaque] (-2, -3) rectangle (4, 3);
+            \draw[grid lines] (-2, -3) grid (4, 3);
+            \draw[->] (-2,0) -- (4,0);
+            \draw[->] (0,-3) -- (0,3);
+          \end{scope}
+
+          \draw[->] (0,0,0) -- (0,0,3);
+
+          \begin{scope}[x=(X), y=(Y), xshift=-.8cm, yshift=-.5cm, transformxy]
+            \path[clip] (-5, 0) -- (-5, 5) -- (5, 5) -- (5, 0) -- cycle;
+            \fill[seq4!30, nearly opaque] (-3,-2) rectangle (3,2);
+            \draw[step=1cm, seq4, very thin] (-3,-2) grid (3,2);
+          \end{scope}
+
+          \draw[vector, seq1] \pp -- ($(X) + (P)$);
+          \draw[vector, seq2] \pp -- ($(Y) + (P)$);
+          \draw[thin, densely dotted] ($(Y) + (P)$) -- (-1, 0, 0);
+          \draw[vector, seq3, opacity=.5] (0,0,0) -- node[below right, thin border] {$p$} \pp;
+
+          \node[seq4, anchor=south east] at (-2,-2.5,.5) {$Ax=b$};
+
+          \point at \pp;
+          \point at (0,0,0);
+
+        \end{tikzpicture}
+                      ]]></latex-image>
+                </image>
+
+                <figure>
+                    <caption>
+                        Interactive picture of the solution set of <m>Ax=b</m>.
+                    </caption>
+
+                    <interactive iframe="iframes/Axequalsb-if.html?lock=true&amp;closed=true&amp;range1=3&amp;x=1,0,0" width="90%" aspect="4:4">
+                        <shortdescription>
+                            Interactive demo to explore the solution set of the inhomogeneous system.
+                        </shortdescription>
+                        <instructions>
+                            <p>
+                              Drag <m>x</m> along the violet plane to see that the product
+                        <m>Ax</m> is always equal to <m>b</m>.
+                        This is what it means for the plane to be the solution
+                        set of <m>Ax=b</m>.
+                            </p>
+                        </instructions>
+                    </interactive>
+                </figure>
+            </solution>
+        </example>
+
+        <p>
+            In <xref ref="solnsets-eg-plane2"/>, the solution set was
+            all vectors of the form
+            <md>
+                <mrow>x = \begin{pmatrix}
+x_1 \\
+x_2 \\
+x_3
+\end{pmatrix} = x_2\begin{pmatrix}
+1 \\
+1 \\
+0
+\end{pmatrix} + x_3\begin{pmatrix}
+-2 \\
+0 \\
+1
+\end{pmatrix} + \begin{pmatrix}
+1 \\
+0 \\
+0
+\end{pmatrix}</mrow>
+            </md>.
+            where <m>x_2</m> and <m>x_3</m> are any scalars.
+            In this case, a particular solution is
+            <m>p = \begin{pmatrix}
+1 \\
+0 \\
+0
+\end{pmatrix}</m>.
+        </p>
+
+        <p>
+            In <xref ref="solnsets-eg-plane2"/> and 
+            <xref ref="solnsets-eg-line2"/> before it, the parametric vector
+            form of the solution set of <m>Ax=b</m> was exactly the same as the
+            parametric vector form of the solution set of <m>Ax=0</m> (from
+            <xref ref="solnsets-eg-plane"/> and <xref ref="solnsets-eg-line"/>,
+            respectively), plus a particular solution.
+        </p>
+
+        <assemblage xml:id="solnsets-translate-span">
+            <title>Key Observation: A Solution Set is a Translate of a Span</title>
+
+            <idx><h>Parametric vector form</h><h>particular solution</h></idx>
+            <idx><h>Particular solution</h><see>Parametric vector form</see></idx>
+            <idx><h>System of linear equations</h><h>particular solution of</h><see>Parametric vector form</see></idx>
+            <idx><h>Solution set</h><h>translate of a span</h></idx>
+            <p>
+                If <m>Ax=b</m> is consistent, the set of solutions to is
+                obtained by taking one <term>particular solution</term> <m>p</m>
+                of <m>Ax=b</m>, and adding all solutions of <m>Ax=0</m>.
+            </p>
+
+            <p>
+                In particular, if <m>Ax=b</m> is consistent, the solution set is
+                a <em>translate of a span</em>.
+            </p>
+        </assemblage>
+
+        <p>
+            <idx><h>Parametric vector form</h><h>of an inhomogeneous equation</h></idx>
+            The <term>parametric vector form</term> of the solutions of
+            <m>Ax=b</m> is just the parametric vector form of the solutions of
+            <m>Ax=0</m>, plus a particular solution <m>p</m>.
+        </p>
+
+        <p>
+            It is not hard to see why the <xref ref="solnsets-translate-span" text="custom">key observation</xref>
+            is true.
+            If <m>p</m> is a particular solution, then <m>Ap=b</m>, and if
+            <m>x</m> is a solution to the homogeneous equation <m>Ax=0</m>, then
+            <md>
+                <mrow>A(x+p) = Ax + Ap = 0 + b = b</mrow>
+            </md>,
+            so <m>x+p</m> is another solution of <m>Ax=b</m>.
+            On the other hand, if we start with any solution <m>x</m> to
+            <m>Ax=b</m> then <m>x-p</m> is a solution to <m>Ax=0</m> since
+            <md>
+                <mrow>A(x-p)=Ax-Ap=b-b=0</mrow>
+            </md>.
+        </p>
+
+        <problem>
+            <p>
+                Row reducing to find the parametric vector form will give you
+                one particular solution <m>p</m> of <m>Ax=b</m>.
+                But the <xref ref="solnsets-translate-span" text="custom">key observation</xref> is true for any
+                solution <m>p</m>.
+                In other words, if we row reduce in a different way and find a
+                different solution <m>p'</m> to <m>Ax=b</m> then the solutions
+                to <m>Ax=b</m> can be obtained from the solutions to <m>Ax=0</m>
+                by either adding <m>p</m> or by adding <m>p'</m>.
+            </p>
+        </problem>
+
+        <example xml:id="solnsets-eg-point">
+            <title>The Solution Set is a Point</title>
+
+            <statement>
+                <p>
+                    What is the solution set of <m>Ax=b</m>, where
+                    <md>
+                        <mrow>A = \begin{pmatrix}
 1 \amp 3 \amp 4 \\
 2 \amp -1 \amp 2 \\
 1 \amp 0 \amp 1
@@ -924,12 +1215,15 @@ x_3
 1 \\
 0
 \end{pmatrix}?</mrow>
-</md></p>
-      </statement>
-      <solution>
-        <p>We form an augmented matrix and row reduce:
-        <md>
-<mrow>\left(\begin{array}{rrr|r}
+                    </md>
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    We form an augmented matrix and row reduce:
+                    <md>
+                        <mrow>\left(\begin{array}{rrr|r}
 1 \amp 3 \amp 4 \amp 0 \\
 2 \amp -1 \amp 2 \amp 1 \\
 1 \amp 0 \amp 1 \amp 0
@@ -940,34 +1234,46 @@ x_3
 0 \amp 1 \amp 0 \amp -1 \\
 0 \amp 0 \amp 1 \amp 1
 \end{array}\right)</mrow>
-</md>.
-        The only solution is <m>p=\begin{pmatrix}
+                    </md>.
+                    The only solution is
+                    <m>p=\begin{pmatrix}
 -1 \\
 -1 \\
 1
 \end{pmatrix}</m>.
-        </p>
+                </p>
 
-        <p>According to the <xref ref="solnsets-translate-span"/>, this is supposed to be a translate of a span by <m>p</m>.  Indeed, we saw in the first <xref ref="solnsets-eg-no-nontrivial"/> that the only solution of <m>Ax=0</m> is the trivial solution, i.e., that the solution set is the one-point set <m>\{0\}</m>.  The solution set of the inhomogeneous equation <m>Ax=b</m> is
-        <md>
-<mrow>\{0\} + \begin{pmatrix}
+                <p>
+                    According to the <xref ref="solnsets-translate-span" text="custom">key observation</xref>, this
+                    is supposed to be a translate of a span by <m>p</m>.
+                    Indeed, we saw in 
+                    <xref ref="solnsets-eg-no-nontrivial"/> that the only
+                    solution of <m>Ax=0</m> is the trivial solution, i.e., that
+                    the solution set is the one-point set <m>\{0\}</m>.
+                    The solution set of the inhomogeneous equation <m>Ax=b</m>
+                    is
+                    <md>
+                        <mrow>\{0\} + \begin{pmatrix}
 -1 \\
 -1 \\
 1
 \end{pmatrix}</mrow>
-</md>.
-        Note that <m>\{0\} = \Span\{0\}</m>, so the homogeneous solution set is a span.
-        </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
+                    </md>.
+                    Note that <m>\{0\} = \Span\{0\}</m>, so the homogeneous
+                    solution set is a span.
+                </p>
+
+                <image width="60%">
+                    <shortdescription>
+                        The solution point and the origin, connected by a vector representing the particular solution.
+                    </shortdescription>
+
+                    <description>
+                        <p>
+                            The origin is labeled <m>Ax=0</m> and the point <m>p=(-1,-1,1)</m> is labeled <m>Ax=b</m>. A vector from the origin to the point <m>p</m> illustrates that the solution set of <m>Ax=b</m> is a translate of the solution set of <m>Ax=0</m>.
+                        </p>
+                    </description>
+                    <latex-image><![CDATA[
 \begin{tikzpicture}[myxyz, x={(-.3cm,-.5cm)}, z={(0cm,1.3cm)}, thin border nodes]
   \path[clip, resetxy] (-6,-4) rectangle (6,4);
 
@@ -988,546 +1294,980 @@ x_3
 
 \end{tikzpicture}
               ]]></latex-image>
-</image>
-      </solution>
-    </example>
+                </image>
+            </solution>
+        </example>
 
-    <p>See the interactive figures in the next <xref ref="subsec-solnsets-ss-and-cs" text="type-global"/> for visualizations of the <xref ref="solnsets-translate-span"/>.</p>
-
-    <assemblage xml:id="soln-sets-dim-inhom"><title>Dimension of the solution set</title>
-    <idx><h>Line</h><h>dimension-1 solution set</h></idx>
-    <idx><h>Plane</h><h>dimension-2 solution set</h></idx>
-    <idx><h>Space</h><h>dimension-3 solution set</h></idx>
-    <idx><h>Dimension</h><h>of a solution set</h></idx>
-    <p>As in <xref ref="soln-sets-dim-inhom" text="title"/>, when there is one free variable in a consistent matrix equation, the solution set is a line<mdash/>this line does not pass through the origin when the system is inhomogeneous<mdash/>when there are two free variables, the solution set is a plane (again not through the origin when the system is inhomogeneous), etc.
-    </p>
-    </assemblage>
-
-	<p>
-	Again compare with <xref ref="pivot-cols-dim"/>.
-	</p>
-
-  </subsection>
-
-  <subsection xml:id="subsec-solnsets-ss-and-cs">
-    <title>Solution Sets and Column Spans</title>
-    <idx><h>Column space</h><h>versus the solution set</h></idx>
-    <idx><h>Solution set</h><h>versus the column space</h></idx>
-
-    <p>To every <m>m\times n</m> matrix <m>A</m>, we have now associated two completely different geometric objects, both described using spans.
-    <ul>
-      <li>
-        <p>The <term>solution set</term>: for fixed <m>b</m>, this is the set of all <m>x</m> such that <m>Ax=b</m>.
-        <ul>
-          <li><p>This is a span if <m>b=0</m>, and it is a translate of a span if <m>b\neq 0</m> (and <m>Ax=b</m> is consistent).</p></li>
-          <li><p>It is a subset of <m>\R^n</m>.</p></li>
-          <li><p>It is computed by solving a system of equations: usually by row reducing and finding the parametric vector form.</p></li>
-        </ul>
-        </p>
-      </li>
-      <li>
         <p>
-          The <term>span of the columns of <m>A</m></term>: this is the set of all <m>b</m> such that <m>Ax=b</m> is consistent.
-          <ul>
-            <li><p>This is always a span.</p></li>
-            <li><p>It is a subset of <m>\R^m</m>.</p></li>
-            <li><p>It is not computed by solving a system of equations: row reduction plays no role.</p></li>
-          </ul>
+            See the interactive figures in the next
+            <xref ref="subsec-solnsets-ss-and-cs" text="type-global"/> for
+            visualizations of the <xref ref="solnsets-translate-span" text="custom">key observation</xref>.
         </p>
-      </li>
-    </ul>
-    </p>
 
-    <assemblage><p>Do not confuse these two geometric constructions!  In the first the question is which <m>x</m>’s work for a given <m>b</m> and in the second the question is which <m>b</m>’s work for some <m>x</m>.</p></assemblage>
+        <assemblage xml:id="soln-sets-dim-inhom">
+            <title>Dimension of the Solution Set (Inhomogeneous)</title>
 
-    <question>
-      <title>Solution set and span of the columns (1)</title>
-      <figure>
-        <caption>Left: the solution set of <m>Ax=b</m> is in violet.  Right: the span of the columns of <m>A</m> is in violet.  As you move <m>x</m>, you change <m>b</m>, so the solution set changes<mdash/>but all solution sets are parallel planes.  If you move <m>b</m> within the span of the columns, the solution set also changes, and the demo solves the equation to find a particular solution <m>x</m>.  If you move <m>b</m> outside of the span of the columns, the system becomes inconsistent, and the solution set disappears.
-        </caption>
-        <interactive
-            iframe="iframes/Axequalsb-if.html?mat=1,3:2,6&amp;x=1,1"
-            width="90%"
-            aspect="4:4">
-          <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
-          </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
+            <idx><h>Line</h><h>dimension-1 solution set</h></idx>
+            <idx><h>Plane</h><h>dimension-2 solution set</h></idx>
+            <idx><h>Space</h><h>dimension-3 solution set</h></idx>
+            <idx><h>Dimension</h><h>of a solution set</h></idx>
             <p>
-              
+                As in <xref ref="soln-sets-dim-hom" text="title"/>, when there
+                is one free variable in a consistent matrix equation, the
+                solution set is a line<mdash/>this line does not pass through
+                the origin when the system is inhomogeneous<mdash/>when there
+                are two free variables, the solution set is a plane (again not
+                through the origin when the system is inhomogeneous), etc.
             </p>
-          </description>
-          <instructions>
-            <p>
-              
-            </p>
-          </instructions>
-        </interactive>
-      </figure>
-    </question>
+        </assemblage>
 
-    <question>
-      <title>Solution set and span of the columns (2)</title>
-      <figure>
-        <caption>Left: the solution set of <m>Ax=b</m> is in violet.  Right: the span of the columns of <m>A</m> is in violet.  As you move <m>x</m>, you change <m>b</m>, so the solution set changes<mdash/>but all solution sets are parallel planes.  If you move <m>b</m> within the span of the columns, the solution set also changes, and the demo solves the equation to find a particular solution <m>x</m>.  If you move <m>b</m> outside of the span of the columns, the system becomes inconsistent, and the solution set disappears.
-        </caption>
-        <interactive
-            iframe="iframes/Axequalsb-if.html"
-            width="90%"
-            aspect="4:4">
-          <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
-          </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
-          <instructions>
-            <p>
-              
-            </p>
-          </instructions>
-        </interactive>
-      </figure>
-    </question>
-
-    <question xml:id="solnsets-line-plane">
-      <title>Solution set and span of the columns (3)</title>
-      <figure>
-        <caption>Left: the solution set of <m>Ax=b</m> is in violet.  Right: the span of the columns of <m>A</m> is in violet.  As you move <m>x</m>, you change <m>b</m>, so the solution set changes<mdash/>but all solution sets are parallel planes.  If you move <m>b</m> within the span of the columns, the solution set also changes, and the demo solves the equation to find a particular solution <m>x</m>.  If you move <m>b</m> outside of the span of the columns, the system becomes inconsistent, and the solution set disappears.
-        </caption>
-        <interactive
-            iframe="iframes/Axequalsb-if.html?mat=1,0,-1:0,1,1:1,1,0"
-            width="90%"
-            aspect="4:4">
-          <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
-          </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
-          <instructions>
-            <p>
-              
-            </p>
-          </instructions>
-        </interactive>
-      </figure>
-    </question>
-
-  </subsection>
-<exercises>
-  <exercise>
-    <statement correct="yes">
-      <p>If <m>A</m> is a <m>4 \times 6</m> matrix with four pivots, then
-        the matrix equation <m>Ax = b</m> must be consistent for every <m>b</m> in
-        <m>{\bf R}^4</m>.</p>
-    </statement>
-    <solution>
-      <p>True.  Since <m>A</m> has <m>4</m> pivots, it follows that for
-          any vector <m>b</m> in <m>{\bf R}^4</m>, the matrix <m>(A \ | \ b)</m> will have
-          a pivot in each of its <m>4</m> rows, and each pivot will be to the
-          left of the augment bar.  Therefore, the system <m>Ax = b</m> will be
-          consistent.</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>If <m>A</m> is a <m>3 \times 5</m> matrix with three pivots, then
-        the set of solutions to <m>Ax = 0</m> is a plane.</p>
-    </statement>
-    <solution>
-      <p>True.  Since <m>A</m> has <m>3</m> pivots but <m>5</m> columns, there
-          will be exactly <m>2</m> columns that do not have a pivot.  Therefore,
-          the system <m>Ax = 0</m> will have exactly two free variables, which
-          means that its solution set is a plane.</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <statement correct="yes">
-      <p>If <m>b</m> is a nonzero vector and <m>Ax=b</m> has infinitely many
-      solutions, then <m>Ax=0</m> must have infinitely many solutions.</p>
-    </statement>
-    <solution>
-      <p>True.  The solution set to <m>Ax=b</m> is a translate of the solution set to
-      <m>Ax=0</m>, hence <m>Ax=0</m> must also have infinitely many solutions.</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <statement correct="no">
-      <p>If <m>A</m> is a <m>3 \times 4</m> matrix and the solution set for
-      <m>Ax=0</m> is a line, then <m>A</m> has exactly <m>2</m> pivots.</p>
-    </statement>
-    <solution>
-      <p>False.  The solution set to <m>Ax=0</m> will be a line if and only if <m>A</m> has
-      exactly <m>1</m> free variable.  Since <m>A</m> has <m>4</m> columns, this means <m>A</m> has
-      exactly <m>3</m> (not <m>2</m>) pivots.</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <statement correct="no">
-      <p>There is a <m>3 \times 2</m> matrix <m>A</m> whose homogeneous solution set
-      <m>Ax=0</m> is the line <m>x_1 + x_2 = 1</m>.</p>
-    </statement>
-    <solution>
-      <p>False.  The zero vector <m>x_1 = x_2 = 0</m> does not satisfy the equation
-      <m>x_1 + x_2 = 1</m>.</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>Suppose that the set of solutions to <m>Ax = b</m> is the plane <m>z=1</m>.  What is the
-      set of solutions to <m>Ax = 0</m>?</p>
-    </statement>
-    <solution>
-      <p>From the theory of section 2.4, the solution set to <m>Ax = 0</m> is the plane
-        through the origin parallel to the plane <m>z=1</m>.  Therefore, the solution set
-        to <m>Ax = 0</m> is the <m>x_1x_2</m>-plane in <m>{\bf R}^3</m> (this is the plane <m>z=0</m>).</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>Suppose that the set of solutions to <m>Ax = 0</m> is the plane
-      <m>y=x</m> in <m>{\bf R}^2</m>.  Is it possible that there is a <m>b</m> so that
-      the set of solutions to <m>Ax = b</m> is the line <m>x+y=1</m>?  Justify your answer.</p>
-    </statement>
-    <solution>
-      <p>No.  If <m>Ax=b</m> is consistent, then its solution set must be parallel to the solution set to <m>Ax=0</m>, namely the line <m>y=x</m> which has slope <m>1</m>.  The line <m>x+y=1</m> is the line <m>y= -x + 1</m>, which has slope <m>-1</m>, so it cannot be the solution set to any consistent system <m>Ax=b</m>.</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>Suppose that the set of solutions to <m>Ax = 0</m> is the plane
-      <m>x+y = 0</m> in <m>{\bf R}^3</m>.  Is it possible that there is a <m>b</m> so that
-      the set of solutions to <m>Ax = b</m> is the <m>z</m>-axis in <m>{\bf R}^3</m>?  Justify your answer.</p>
-    </statement>
-    <solution>
-      <p>No.  The solution set to <m>Ax=0</m> is a plane, then the solution set of any
-        consistent equation <m>Ax=b</m> must be a parallel plane, but the <m>z</m>-axis is a
-        line.</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <introduction>
-      <p>Suppose that the set of solutions to <m>Ax = 0</m> is the plane
-      <m>x + 2y - 3z = 0</m> in <m>{\bf R}^3</m> and that the vector <m>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix}</m> is a solution to <m>Ax = b</m>.</p>
-    </introduction>
-    <task>
-      <statement>
-        <p>Find one other solution to <m>Ax=b</m>.</p>
-      </statement>
-      <solution>
         <p>
-          We can get the solution set to <m>Ax=b</m> by taking any particular solution to <m>Ax = b</m> (in this case, <m>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix}</m>) and then adding all homogeneous solutions.  The solution set to <m>Ax=0</m> is the plane <m>x+2y-3z=0</m>, and we can find a homogeneous solution by just guessing and checking to find <m>x</m>, <m>y</m>, and <m>z</m> that satisfy the equation.  One such homogeneous solution is <m>\begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix}</m>.  Another solution to <m>Ax = b</m> is
-          <md><mrow>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix} + \begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix} = \begin{pmatrix}4 \\ 3 \\ 6\end{pmatrix}</mrow></md>.
+            Compare as well with the later <xref ref="pivot-cols-dim"/>.
         </p>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>Find all solutions to <m>Ax=b</m>.  Write your answer in parametric vector form.</p>
-      </statement>
-      <solution>
+    </subsection>
+
+    <subsection xml:id="subsec-solnsets-ss-and-cs">
+        <title>Solution Sets and Column Spans</title>
+
+        <idx><h>Column space</h><h>versus the solution set</h></idx>
+        <idx><h>Solution set</h><h>versus the column space</h></idx>
         <p>
-          The homogeneous equation <m>x+2y-3z=0</m> corresponds to <m>\left(\begin{array}{rrr|r}1 \amp 2 \amp -3 \amp 0\end{array}\right)</m>, which gives <m>x = -2y + 3z</m> where <m>y</m> and <m>z</m> are free.
-          <md><mrow>\begin{pmatrix}x \\ y \\ z\end{pmatrix} = \begin{pmatrix}-2y+3z \\ y \\ z\end{pmatrix} = \begin{pmatrix}-2y \\ y \\ 0\end{pmatrix} + \begin{pmatrix}3z \\ 0 \\ z\end{pmatrix}
-          = y \begin{pmatrix}-2 \\ 1 \\ 0\end{pmatrix} + z \begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix}</mrow></md>.
-          The solution set to <m>Ax = b</m> is the translation of the homogeneous solution set by the particular solution <m>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix}</m>:
-          <md><mrow>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix} + y \begin{pmatrix}-2 \\ 1 \\ 0\end{pmatrix} + z \begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix}, \quad \textup{ where } y, z \textup{ real}</mrow></md>.
+            To every <m>m\times n</m> matrix <m>A</m>, we have now associated
+            two completely different geometric objects, both described using
+            spans.
+            <ul>
+                <li>
+                    <p>
+                        The <term>solution set</term>: for fixed <m>b</m>, this
+                        is the set of all <m>x</m> such that <m>Ax=b</m>.
+                        <ul>
+                            <li>
+                                <p>
+                                    This is a span if <m>b=0</m>, and it is a
+                                    translate of a span if <m>b\neq 0</m> (and
+                                    <m>Ax=b</m> is consistent).
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    It is a subset of <m>\R^n</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    It is computed by solving a system of
+                                    equations: usually by row reducing and
+                                    finding the parametric vector form.
+                                </p>
+                            </li>
+                        </ul>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        The <term>span of the columns of <m>A</m></term>: this
+                        is the set of all <m>b</m> such that <m>Ax=b</m> is
+                        consistent.
+                        <ul>
+                            <li>
+                                <p>
+                                    This is always a span.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    It is a subset of <m>\R^m</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    It is not computed by solving a system of
+                                    equations: row reduction plays no role.
+                                </p>
+                            </li>
+                        </ul>
+                    </p>
+                </li>
+            </ul>
         </p>
-      </solution>
-    </task>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>Is there a <m>2 \times 2</m> matrix so that the set of solutions to <m>Av = \begin{pmatrix}1 \\ 2\end{pmatrix}</m> is the line <m>y = x + 1</m>?  If so, find such an <m>A</m>.  If not, explain why not.</p>
-    </statement>
-    <solution>
-      <p>
-        Yes: we need <m>\begin{pmatrix}1 \\ 2\end{pmatrix}</m> to be in the span of the columns of <m>A</m>, so that <m>Av = \begin{pmatrix}1 \\ 2\end{pmatrix}</m> is consistent.  Also, we need for the line <m>y=x</m> to be the set of solutions to <m>Ax=0</m> since that is the line through the origin parallel to <m>y=x+1</m>.  One way to get <m>A</m> is to start as if both columns are <m>\begin{pmatrix}1 \\ 2\end{pmatrix}</m>, then modify <m>A</m> until we satisfy the above.  One such matrix is
-        <md><mrow>A = \begin{pmatrix}-1 \amp 1 \\ -2 \amp 2\end{pmatrix}</mrow></md>.
-      </p>
-    </solution>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>Fill in the blanks: If <m>A</m> is a <m>5 \times 3</m> matrix with two pivots,
-      then the set of solutions to <m>Ax = 0</m> is a \underline{\qquad \quad}
-      that lives in \underline{\qquad}.</p>
-    </statement>
-    <solution>
-      <p><m>A</m> has two pivot columns, so we will get one free variable in the
-        when we solve <m>Ax = 0</m>, therefore the solution set will be a line.
-        The solution set lives in <m>{\bf R}^3</m> since <m>A</m> has three columns.</p>
-    </solution>
-  </exercise>
-  <exercise>
-    <introduction>
-      <p>
-        Let
-        <md><mrow>A = \begin{pmatrix}1 \amp -2 \amp 1 \\ 0 \amp 1 \amp 2\end{pmatrix}, \qquad
+
+        <assemblage>
+            <p>
+                Do not confuse these two geometric constructions!
+                In the first the question is which <m>x</m>’s work for a given
+                <m>b</m> and in the second the question is which <m>b</m>’s work
+                for some <m>x</m>.
+            </p>
+        </assemblage>
+
+        <question>
+            <title>Solution Set and Span of the Columns (1)</title>
+
+            <figure>
+                <caption>
+                    Solution set and span of columns for a <m>2\times 2</m> matrix.
+                </caption>
+
+                <interactive iframe="iframes/Axequalsb-if.html?mat=1,3:2,6&amp;x=1,1" width="90%" aspect="4:4">
+                    <shortdescription>
+                        Interactive to explore the solution set and span of the columns of a 2x2 matrix.
+                    </shortdescription>
+                    <instructions>
+                        <p>
+                          Left: the solution set of <m>Ax=b</m> is in violet.
+                    Right: the span of the columns of <m>A</m> is in violet.
+                    As you move <m>x</m>, you change <m>b</m>, so the solution
+                    set changes<mdash/>but all solution sets are parallel
+                    planes.
+                    If you move <m>b</m> within the span of the columns, the
+                    solution set also changes, and the demo solves the equation
+                    to find a particular solution <m>x</m>.
+                    If you move <m>b</m> outside of the span of the columns, the
+                    system becomes inconsistent, and the solution set
+                    disappears.
+                        </p>
+                    </instructions>
+                </interactive>
+            </figure>
+        </question>
+
+        <question>
+            <title>Solution Set and Span of the Columns (2)</title>
+
+            <figure>
+                <caption>
+                    Solution set and span of columns for a <m>2\times 3</m> matrix.
+                </caption>
+
+                <interactive iframe="iframes/Axequalsb-if.html" width="90%" aspect="4:4">
+                    <shortdescription>
+                        Interactive to explore the solution set and span of the columns of a 2x3 matrix.
+                    </shortdescription>
+                    <instructions>
+                        <p>
+                          Left: the solution set of <m>Ax=b</m> is in violet.
+                    Right: the span of the columns of <m>A</m> is in violet.
+                    As you move <m>x</m>, you change <m>b</m>, so the solution
+                    set changes<mdash/>but all solution sets are parallel
+                    planes.
+                    If you move <m>b</m> within the span of the columns, the
+                    solution set also changes, and the demo solves the equation
+                    to find a particular solution <m>x</m>.
+                    If you move <m>b</m> outside of the span of the columns, the
+                    system becomes inconsistent, and the solution set
+                    disappears.
+                        </p>
+                    </instructions>
+                </interactive>
+            </figure>
+        </question>
+
+        <question xml:id="solnsets-line-plane">
+            <title>Solution Set and Span of the Columns (3)</title>
+
+            <figure>
+                <caption>
+                    Solution set and span of columns for a <m>3\times 3</m> matrix.
+                </caption>
+
+                <interactive iframe="iframes/Axequalsb-if.html?mat=1,0,-1:0,1,1:1,1,0" width="90%" aspect="4:4">
+                    <shortdescription>
+                        Interactive to explore the solution set and span of the columns of a 3x3 matrix.
+                    </shortdescription>
+                    <instructions>
+                        <p>
+                          Left: the solution set of <m>Ax=b</m> is in violet.
+                          Right: the span of the columns of <m>A</m> is in violet.
+                          As you move <m>x</m>, you change <m>b</m>, so the solution
+                          set changes<mdash/>but all solution sets are parallel
+                          planes.
+                          If you move <m>b</m> within the span of the columns, the
+                          solution set also changes, and the demo solves the equation
+                          to find a particular solution <m>x</m>.
+                          If you move <m>b</m> outside of the span of the columns, the
+                          system becomes inconsistent, and the solution set
+                          disappears.
+                        </p>
+                    </instructions>
+                </interactive>
+            </figure>
+        </question>
+    </subsection>
+
+    <exercises>
+        <exercise>
+            <statement correct="yes">
+                <p>
+                    If <m>A</m> is a <m>4 \times 6</m> matrix with four pivots,
+                    then the matrix equation <m>Ax = b</m> must be consistent
+                    for every <m>b</m> in <m>{\bf R}^4</m>.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    True.
+                    Since <m>A</m> has <m>4</m> pivots, it follows that for any
+                    vector <m>b</m> in <m>{\bf R}^4</m>, the matrix
+                    <m>(A \ | \ b)</m> will have a pivot in each of its <m>4</m>
+                    rows, and each pivot will be to the left of the augment bar.
+                    Therefore, the system <m>Ax = b</m> will be consistent.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <statement correct="yes">
+                <p>
+                    If <m>A</m> is a <m>3 \times 5</m> matrix with three pivots,
+                    then the set of solutions to <m>Ax = 0</m> is a plane.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    True.
+                    Since <m>A</m> has <m>3</m> pivots but <m>5</m> columns,
+                    there will be exactly <m>2</m> columns that do not have a
+                    pivot.
+                    Therefore, the system <m>Ax = 0</m> will have exactly two
+                    free variables, which means that its solution set is a
+                    plane.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <statement correct="yes">
+                <p>
+                    If <m>b</m> is a nonzero vector and <m>Ax=b</m> has
+                    infinitely many solutions, then <m>Ax=0</m> must have
+                    infinitely many solutions.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    True.
+                    The solution set to <m>Ax=b</m> is a translate of the
+                    solution set to <m>Ax=0</m>, hence <m>Ax=0</m> must also
+                    have infinitely many solutions.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <statement correct="no">
+                <p>
+                    If <m>A</m> is a <m>3 \times 4</m> matrix and the solution
+                    set for <m>Ax=0</m> is a line, then <m>A</m> has exactly
+                    <m>2</m> pivots.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    False.
+                    The solution set to <m>Ax=0</m> will be a line if and only
+                    if <m>A</m> has exactly <m>1</m> free variable.
+                    Since <m>A</m> has <m>4</m> columns, this means <m>A</m> has
+                    exactly <m>3</m> (not <m>2</m>) pivots.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <statement correct="no">
+                <p>
+                    There is a <m>3 \times 2</m> matrix <m>A</m> whose
+                    homogeneous solution set <m>Ax=0</m> is the line
+                    <m>x_1 + x_2 = 1</m>.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    False.
+                    The zero vector <m>x_1 = x_2 = 0</m> does not satisfy the
+                    equation <m>x_1 + x_2 = 1</m>.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <statement>
+                <p>
+                    Suppose that the set of solutions to <m>Ax = b</m> is the
+                    plane <m>z=1</m>.
+                    What is the set of solutions to <m>Ax = 0</m>?
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    From the theory of <xref ref="sec-solution-sets" text="type-global"/> , the solution set to
+                    <m>Ax = 0</m> is the plane through the origin parallel to
+                    the plane <m>z=1</m>.
+                    Therefore, the solution set to <m>Ax = 0</m> is the
+                    <m>x_1x_2</m>-plane in <m>{\bf R}^3</m> (this is the plane
+                    <m>z=0</m>).
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <statement>
+                <p>
+                    Suppose that the set of solutions to <m>Ax = 0</m> is the
+                    plane <m>y=x</m> in <m>{\bf R}^2</m>.
+                    Is it possible that there is a <m>b</m> so that the set of
+                    solutions to <m>Ax = b</m> is the line <m>x+y=1</m>?
+                    Justify your answer.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    No.
+                    If <m>Ax=b</m> is consistent, then its solution set must be
+                    parallel to the solution set to <m>Ax=0</m>, namely the line
+                    <m>y=x</m> which has slope <m>1</m>.
+                    The line <m>x+y=1</m> is the line <m>y= -x + 1</m>, which
+                    has slope <m>-1</m>, so it cannot be the solution set to any
+                    consistent system <m>Ax=b</m>.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <statement>
+                <p>
+                    Suppose that the set of solutions to <m>Ax = 0</m> is the
+                    plane <m>x+y = 0</m> in <m>{\bf R}^3</m>.
+                    Is it possible that there is a <m>b</m> so that the set of
+                    solutions to <m>Ax = b</m> is the <m>z</m>-axis in
+                    <m>{\bf R}^3</m>?
+                    Justify your answer.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    No.
+                    The solution set to <m>Ax=0</m> is a plane, then the
+                    solution set of any consistent equation <m>Ax=b</m> must be
+                    a parallel plane, but the <m>z</m>-axis is a line.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <introduction>
+                <p>
+                    Suppose that the set of solutions to <m>Ax = 0</m> is the
+                    plane <m>x + 2y - 3z = 0</m> in <m>{\bf R}^3</m> and that
+                    the vector <m>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix}</m> is
+                    a solution to <m>Ax = b</m>.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>
+                        Find one other solution to <m>Ax=b</m>.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        We can get the solution set to <m>Ax=b</m> by taking any
+                        particular solution to <m>Ax = b</m> (in this case,
+                        <m>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix}</m>) and then
+                        adding all homogeneous solutions.
+                        The solution set to <m>Ax=0</m> is the plane
+                        <m>x+2y-3z=0</m>, and we can find a homogeneous solution
+                        by just guessing and checking to find <m>x</m>,
+                        <m>y</m>, and <m>z</m> that satisfy the equation.
+                        One such homogeneous solution is
+                        <m>\begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix}</m>.
+                        Another solution to <m>Ax = b</m> is
+                        <md>
+                            <mrow>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix} + \begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix} = \begin{pmatrix}4 \\ 3 \\ 6\end{pmatrix}</mrow>
+                        </md>.
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        Find all solutions to <m>Ax=b</m>.
+                        Write your answer in parametric vector form.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        The homogeneous equation <m>x+2y-3z=0</m> corresponds to
+                        <m>\left(\begin{array}{rrr|r}1 \amp 2 \amp -3 \amp 0\end{array}\right)</m>,
+                        which gives <m>x = -2y + 3z</m> where <m>y</m> and
+                        <m>z</m> are free.
+                        <md>
+                            <mrow>\begin{pmatrix}x \\ y \\ z\end{pmatrix} = \begin{pmatrix}-2y+3z \\ y \\ z\end{pmatrix} = \begin{pmatrix}-2y \\ y \\ 0\end{pmatrix} + \begin{pmatrix}3z \\ 0 \\ z\end{pmatrix}
+          = y \begin{pmatrix}-2 \\ 1 \\ 0\end{pmatrix} + z \begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix}</mrow>
+                        </md>.
+                        The solution set to <m>Ax = b</m> is the translation of
+                        the homogeneous solution set by the particular solution
+                        <m>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix}</m>:
+                        <md>
+                            <mrow>\begin{pmatrix}1 \\ 3 \\ 5\end{pmatrix} + y \begin{pmatrix}-2 \\ 1 \\ 0\end{pmatrix} + z \begin{pmatrix}3 \\ 0 \\ 1\end{pmatrix}, \quad \textup{ where } y, z \textup{ real}</mrow>
+                        </md>.
+                    </p>
+                </solution>
+            </task>
+        </exercise>
+
+        <exercise>
+            <statement>
+                <p>
+                    Is there a <m>2 \times 2</m> matrix so that the set of
+                    solutions to <m>Av = \begin{pmatrix}1 \\ 2\end{pmatrix}</m>
+                    is the line <m>y = x + 1</m>?
+                    If so, find such an <m>A</m>.
+                    If not, explain why not.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    Yes: we need <m>\begin{pmatrix}1 \\ 2\end{pmatrix}</m> to be
+                    in the span of the columns of <m>A</m>, so that
+                    <m>Av = \begin{pmatrix}1 \\ 2\end{pmatrix}</m> is
+                    consistent.
+                    Also, we need for the line <m>y=x</m> to be the set of
+                    solutions to <m>Ax=0</m> since that is the line through the
+                    origin parallel to <m>y=x+1</m>.
+                    One way to get <m>A</m> is to start as if both columns are
+                    <m>\begin{pmatrix}1 \\ 2\end{pmatrix}</m>, then modify
+                    <m>A</m> until we satisfy the above.
+                    One such matrix is
+                    <md>
+                        <mrow>A = \begin{pmatrix}-1 \amp 1 \\ -2 \amp 2\end{pmatrix}</mrow>
+                    </md>.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <statement>
+                <p>
+                    Fill in the blanks: If <m>A</m> is a <m>5 \times 3</m>
+                    matrix with two pivots, then the set of solutions to
+                    <m>Ax = 0</m> is a <fillin characters="5" /> that lives in
+                    <fillin characters="5" />.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    <m>A</m> has two pivot columns, so we will get one free
+                    variable in the when we solve <m>Ax = 0</m>, therefore the
+                    solution set will be a line.
+                    The solution set lives in <m>{\bf R}^3</m> since <m>A</m>
+                    has three columns.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <introduction>
+                <p>
+                    Let
+                    <md>
+                        <mrow>A = \begin{pmatrix}1 \amp -2 \amp 1 \\ 0 \amp 1 \amp 2\end{pmatrix}, \qquad
           b_1 = \begin{pmatrix}1 \\ -1 \\ 0\end{pmatrix}, \qquad
-          b_2 = \begin{pmatrix}2 \\ 3\end{pmatrix}</mrow></md>.
-      </p>
-    </introduction>
-    <task>
-      <statement>
-        <p>Which matrix equation makes sense: <m>Ax = b_1</m> or
-          <m>Ax = b_2</m>?</p>
-      </statement>
-      <solution>
-        <p><m>A</m> is a <m>2 \times 3</m> matrix, so any solution <m>x</m> must
-            be in <m>{\bf R}^3</m> and the target vector must be in <m>{\bf R}^2</m>.
-            Therefore, <m>Ax = b_2</m> makes sense but <m>Ax = b_1</m> does not. One way
-            to check this is to translate the matrix equation into a system of
-            equations to confirm our answer, which we do in part (b).</p>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>For the answer you chose in part (a), write the matrix
-          equation as a system of equations.</p>
-      </statement>
-      <solution>
-        <p>
-          The linear system corresponding to <m>Ax = b_2</m> is
-          <md><mrow>x_1 - 2x_2 + x_3 = 2</mrow></md>
-          <md><mrow>0x_1 + x_2 + 2x_3 = 3</mrow></md>.
-        </p>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>For the answer you chose in part (a), write the matrix
-          equation as a vector equation.</p>
-      </statement>
-      <solution>
-        <p>
-          The corresponding vector equation is
-          <md><mrow>x_1 \begin{pmatrix}1 \\ 0\end{pmatrix} + x_2 \begin{pmatrix}-2 \\ 1\end{pmatrix} + x_3 \begin{pmatrix}1 \\ 2\end{pmatrix} = \begin{pmatrix}2 \\ 3\end{pmatrix}</mrow></md>.
-        </p>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>Solve the matrix equation and write your answer in
-          parametric vector form.</p>
-      </statement>
-      <solution>
-        <p>
-          We row-reduce <m>(A \ | \ b_2)</m>:
-          <md><mrow>\left(\begin{array}{rrr|r}1 \amp -2 \amp 1 \amp 2 \\ 0 \amp 1 \amp 2 \amp 3\end{array}\right) \xrightarrow[]{R_1 = R_1 + 2R_2}
-                \left(\begin{array}{rrr|r}1 \amp 0 \amp 5 \amp 8 \\ 0 \amp 1 \amp 2 \amp 3\end{array}\right)</mrow></md>.
-          This gives us <m>x_1 + 5 x_3 = 8</m> and
-              <m>x_2 + 2x_3 = 3</m>, with <m>x_3</m> free.
-          <md><mrow>x_1 = 8 - 5x_3, \qquad x_2 = 3 - 2x_3, \qquad x_3 = x_3
-                \textup{ (free)}</mrow></md>.
-          We finish the problem by putting this into parametric vector form:
-          <md><mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3\end{pmatrix} = \begin{pmatrix}8-5x_3 \\ 3-2x_3 \\ x_3\end{pmatrix}
+          b_2 = \begin{pmatrix}2 \\ 3\end{pmatrix}</mrow>
+                    </md>.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>
+                        Which matrix equation makes sense: <m>Ax = b_1</m> or
+                        <m>Ax = b_2</m>?
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        <m>A</m> is a <m>2 \times 3</m> matrix, so any solution
+                        <m>x</m> must be in <m>{\bf R}^3</m> and the target
+                        vector must be in <m>{\bf R}^2</m>.
+                        Therefore, <m>Ax = b_2</m> makes sense but
+                        <m>Ax = b_1</m> does not.
+                        One way to check this is to translate the matrix
+                        equation into a system of equations to confirm our
+                        answer, which we do in part (b).
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        For the answer you chose in part (a), write the matrix
+                        equation as a system of equations.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        The linear system corresponding to <m>Ax = b_2</m> is
+                        <md>
+                            <mrow>x_1 - 2x_2 + x_3 = 2</mrow>
+                        </md>
+                        <md>
+                            <mrow>0x_1 + x_2 + 2x_3 = 3</mrow>
+                        </md>.
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        For the answer you chose in part (a), write the matrix
+                        equation as a vector equation.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        The corresponding vector equation is
+                        <md>
+                            <mrow>x_1 \begin{pmatrix}1 \\ 0\end{pmatrix} + x_2 \begin{pmatrix}-2 \\ 1\end{pmatrix} + x_3 \begin{pmatrix}1 \\ 2\end{pmatrix} = \begin{pmatrix}2 \\ 3\end{pmatrix}</mrow>
+                        </md>.
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        Solve the matrix equation and write your answer in
+                        parametric vector form.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        We row-reduce <m>(A \ | \ b_2)</m>:
+                        <md>
+                            <mrow>\left(\begin{array}{rrr|r}1 \amp -2 \amp 1 \amp 2 \\ 0 \amp 1 \amp 2 \amp 3\end{array}\right) \xrightarrow[]{R_1 = R_1 + 2R_2}
+                \left(\begin{array}{rrr|r}1 \amp 0 \amp 5 \amp 8 \\ 0 \amp 1 \amp 2 \amp 3\end{array}\right)</mrow>
+                        </md>.
+                        This gives us <m>x_1 + 5 x_3 = 8</m> and
+                        <m>x_2 + 2x_3 = 3</m>, with <m>x_3</m> free.
+                        <md>
+                            <mrow>x_1 = 8 - 5x_3, \qquad x_2 = 3 - 2x_3, \qquad x_3 = x_3
+                \textup{ (free)}</mrow>
+                        </md>.
+                        We finish the problem by putting this into parametric
+                        vector form:
+                        <md>
+                            <mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3\end{pmatrix} = \begin{pmatrix}8-5x_3 \\ 3-2x_3 \\ x_3\end{pmatrix}
                 \ = \ \begin{pmatrix}8 \\ 3 \\ 0\end{pmatrix} + \begin{pmatrix}-5x_3 \\ -2x_3 \\ x_3\end{pmatrix}
-                \ = \ \begin{pmatrix}8 \\ 3 \\ 0\end{pmatrix} + x_3 \begin{pmatrix}-5 \\ -2 \\ 1\end{pmatrix}</mrow></md>.
-        </p>
-      </solution>
-    </task>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>
-        Consider the system of equations in <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, and <m>x_4</m>
-          given below.
-        <md><mrow>x_1 - x_2 + 2x_3 - 2x_4 \ = \ -1</mrow></md>
-        <md><mrow>-x_1 + x_2 -2x_3 + x_4 = \ 2</mrow></md>
-        <md><mrow>-4x_1 + 4x_2 -8x_3 + 6x_4 \ = \ 6</mrow></md>.
-        Put an augmented matrix
-            into reduced row echelon form to solve the system of equations.
-            Write your answer in parametric vector form.
-      </p>
-    </statement>
-    <solution>
-      <p>
-        <md>
-          <mrow>\left(\begin{array}{rrrr|r}1 \amp -1 \amp 2 \amp -2 \amp -1</mrow>
-          <mrow>-1 \amp 1 \amp -2 \amp 1 \amp 2</mrow>
-          <mrow>-4 \amp 4 \amp -8 \amp 6 \amp 6\end{array}\right)
-                \amp
-                  \xrightarrow[R_3=R_3+4R_1]{R_2=R_2+R_1}
-                  \left(\begin{array}{rrrr|r}1 \amp -1 \amp 2 \amp -2 \amp -1</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp -1 \amp 1</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp -2 \amp 2\end{array}\right)
-                  \xrightarrow[R_3= R_3/-2]{R_2= \ -R_2}
-                  \left(\begin{array}{rrrr|r}1 \amp -1 \amp 2 \amp -2 \amp -1</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 1 \amp -1</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 1 \amp -1\end{array}\right)</mrow>
-          <mrow></mrow>
-          <mrow>\amp  \xrightarrow[R_1= R_1+2R_2]{R_3=R_3-R_2}
-                  \left(\begin{array}{rrrr|r}1 \amp -1 \amp 2 \amp 0 \amp -3</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 1 \amp -1</mrow>
-          <mrow>0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow>
-        </md>
-      </p>
-      <p>
-        The free variables are <m>x_2</m> and <m>x_3</m>:
-        <md><mrow>x_1= x_2-2x_3-3, \qquad x_2=x_2, \qquad x_3=x_3, \qquad x_4=
-                -1</mrow></md>.
-      </p>
-      <p>
-        <md><mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}x_2-2x_3-3 \\ x_2 \\ x_3 \\ -1\end{pmatrix}
-                = \begin{pmatrix}x_2 \\ x_2 \\ 0 \\ 0\end{pmatrix} + \begin{pmatrix}-2x_3 \\ 0 \\ x_3 \\ 0\end{pmatrix} + \begin{pmatrix}-3 \\ 0 \\ 0 \\ -1\end{pmatrix} \
-                = \ \boxed{\begin{pmatrix}-3 \\ 0 \\ 0 \\ -1\end{pmatrix} + x_2 \begin{pmatrix}1 \\ 1 \\ 0 \\ 0\end{pmatrix} + x_3 \begin{pmatrix}-2 \\ 0 \\ 1 \\ 0\end{pmatrix}}</mrow></md>.
-      </p>
-    </solution>
-  </exercise>
-  <exercise>
-    <introduction>
-      <p>
-        Consider the linear system of equations in <m>x_1</m>, <m>x_2</m>,
-        <m>x_3</m>, and <m>x_4</m> given below.
-        <md><mrow>-2x_1 - 2x_2 + x_3 - 4x_4 = -8</mrow></md>
-        <md><mrow>-x_1 - x_2 + x_3 - 2x_4 = -5</mrow></md>
-        <md><mrow>4x_1 + 4x_2 - x_3 + 8x_4 = 14</mrow></md>.
-      </p>
-    </introduction>
-    <task>
-      <statement>
-        <p>Write the set of solutions to the system in parametric
-          vector form.</p>
-      </statement>
-      <solution>
-        <p>
-          We put the system into an augmented matrix and
-            row-reduce:
-          <md><mrow>\left(\begin{array}{rrrr|r}-2 \amp -2 \amp 1 \amp -4 \amp -8 \\ -1 \amp -1 \amp 1 \amp -2 \amp -5 \\ 4 \amp 4 \amp -1 \amp 8 \amp 14\end{array}\right)
+                \ = \ \begin{pmatrix}8 \\ 3 \\ 0\end{pmatrix} + x_3 \begin{pmatrix}-5 \\ -2 \\ 1\end{pmatrix}</mrow>
+                        </md>.
+                    </p>
+                </solution>
+            </task>
+        </exercise>
+
+        <exercise>
+            <statement>
+                <p>
+                    Consider the system of equations in <m>x_1</m>, <m>x_2</m>,
+                    <m>x_3</m>, and <m>x_4</m> given below.
+                    <md>
+                        <mrow>x_1 - x_2 + 2x_3 - 2x_4 \ = \ -1</mrow>
+                    </md>
+                    <md>
+                        <mrow>-x_1 + x_2 -2x_3 + x_4 = \ 2</mrow>
+                    </md>
+                    <md>
+                        <mrow>-4x_1 + 4x_2 -8x_3 + 6x_4 \ = \ 6</mrow>
+                    </md>.
+                    Put an augmented matrix into reduced row echelon form to
+                    solve the system of equations.
+                    Write your answer in parametric vector form.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    <md>
+                      <mrow>
+                        \left(\begin{array}{rrrr|r}
+                          1 \amp -1 \amp 2 \amp -2 \amp -1 \\
+                          -1 \amp 1 \amp -2 \amp 1 \amp 2 \\
+                          -4 \amp 4 \amp -8 \amp 6 \amp 6
+                        \end{array}\right)
+                        \xrightarrow[R_3=R_3+4R_1]{R_2=R_2+R_1}
+                        \amp
+                        \left(\begin{array}{rrrr|r}
+                          1 \amp -1 \amp 2 \amp -2 \amp -1 \\
+                          0 \amp 0 \amp 0 \amp -1 \amp 1 \\
+                          0 \amp 0 \amp 0 \amp -2 \amp 2
+                        \end{array}\right)
+                      </mrow>
+                      <mrow>
+                        \xrightarrow[R_3=R_3/-2]{R_2=-R_2}
+                        \amp
+                        \left(\begin{array}{rrrr|r}
+                          1 \amp -1 \amp 2 \amp -2 \amp -1 \\
+                          0 \amp 0 \amp 0 \amp 1 \amp -1 \\
+                          0 \amp 0 \amp 0 \amp 1 \amp -1
+                        \end{array}\right)
+                      </mrow>
+                      <mrow>
+                        \xrightarrow[R_1=R_1+2R_2]{R_3=R_3-R_2}
+                        \amp
+                        \left(\begin{array}{rrrr|r}
+                          1 \amp -1 \amp 2 \amp 0 \amp -3 \\
+                          0 \amp 0 \amp 0 \amp 1 \amp -1 \\
+                          0 \amp 0 \amp 0 \amp 0 \amp 0
+                        \end{array}\right)
+                      </mrow>
+                    </md>
+                </p>
+
+                <p>
+                    The free variables are <m>x_2</m> and <m>x_3</m>:
+                    <md>
+                        <mrow>x_1= x_2-2x_3-3, \qquad x_2=x_2, \qquad x_3=x_3, \qquad x_4=
+                -1</mrow>
+                    </md>.
+                </p>
+
+                <p>
+                    The set of solutions is:
+                    <md>
+                      <mrow>
+                        \begin{pmatrix}
+                          x_1 \\ x_2 \\ x_3 \\ x_4
+                        \end{pmatrix}
+                        \amp =
+                        \begin{pmatrix}
+                          x_2-2x_3-3 \\ x_2 \\ x_3 \\ -1
+                        \end{pmatrix}
+                      </mrow>
+                      <mrow>
+                        \amp =
+                        \begin{pmatrix}
+                          x_2 \\ x_2 \\ 0 \\ 0
+                        \end{pmatrix}
+                        +
+                        \begin{pmatrix}
+                          -2x_3 \\ 0 \\ x_3 \\ 0
+                        \end{pmatrix}
+                        +
+                        \begin{pmatrix}
+                          -3 \\ 0 \\ 0 \\ -1
+                        \end{pmatrix}
+                      </mrow>
+                      <mrow>
+                        \amp =
+                        \boxed{
+                          \begin{pmatrix}
+                            -3 \\ 0 \\ 0 \\ -1
+                          \end{pmatrix}
+                          + x_2
+                          \begin{pmatrix}
+                            1 \\ 1 \\ 0 \\ 0
+                          \end{pmatrix}
+                          + x_3
+                          \begin{pmatrix}
+                            -2 \\ 0 \\ 1 \\ 0
+                          \end{pmatrix}
+                        }
+                      </mrow>
+                    </md>.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <introduction>
+                <p>
+                    Consider the linear system of equations in <m>x_1</m>,
+                    <m>x_2</m>, <m>x_3</m>, and <m>x_4</m> given below.
+                    <md>
+                        <mrow>-2x_1 - 2x_2 + x_3 - 4x_4 = -8</mrow>
+                    </md>
+                    <md>
+                        <mrow>-x_1 - x_2 + x_3 - 2x_4 = -5</mrow>
+                    </md>
+                    <md>
+                        <mrow>4x_1 + 4x_2 - x_3 + 8x_4 = 14</mrow>
+                    </md>.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>
+                        Write the set of solutions to the system in parametric
+                        vector form.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        We put the system into an augmented matrix and
+                        row-reduce:
+                        <md>
+                            <mrow>\left(\begin{array}{rrrr|r}-2 \amp -2 \amp 1 \amp -4 \amp -8 \\ -1 \amp -1 \amp 1 \amp -2 \amp -5 \\ 4 \amp 4 \amp -1 \amp 8 \amp 14\end{array}\right)
               \xrightarrow[]{RREF}
-              \left(\begin{array}{rrrr|r}1 \amp 1 \amp 0 \amp 2 \amp 3 \\ 0 \amp 0 \amp 1 \amp 0 \amp -2 \\ 0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow></md>.
-          Therefore, <m>x_1 = 3 - x_2 - 2x_4</m> and <m>x_3 = -2</m> while <m>x_2</m> and
-            <m>x_4</m> are free:
-          <md><mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}3-x_2-2x_4 \\ x_2 \\ -2 \\ x_4\end{pmatrix}
-              = \boxed{\begin{pmatrix}3 \\ 0 \\ -2 \\ 0\end{pmatrix} + x_2 \begin{pmatrix}-1 \\ 1 \\ 0 \\ 0\end{pmatrix} + x_4 \begin{pmatrix}-2 \\ 0 \\ 0 \\ 1\end{pmatrix}}</mrow></md>.
-        </p>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>Write two different solutions to the system of equations.</p>
-      </statement>
-      <solution>
-        <p>
-          We can obtain a solution to the system by choosing any
-            values we wish for <m>x_2</m> and <m>x_4</m>.  For example, if we choose <m>x_2 = 0</m>
-            and <m>x_4 = 0</m> we get
-          <md><mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}3 \\ 0 \\ -2 \\ 0\end{pmatrix}</mrow></md>.
-          If we choose <m>x_2 = 1</m> and <m>x_4 = 0</m> we get
-          <md><mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}2 \\ 1 \\ -2 \\ 0\end{pmatrix}</mrow></md>.
-        </p>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>Write two <em>nonzero</em> solutions to the corresponding
-          <em>homogeneous</em> linear system of equations.</p>
-      </statement>
-      <solution>
-        <p>The solutions to the corresponding homogeneous system
-          (where <m>-8</m>, <m>-5</m>, and <m>14</m> are all replaced by zero) are given by
-          everything in the span of the two vectors <m>\begin{pmatrix}-1 \\ 1 \\ 0 \\ 0\end{pmatrix}</m> and
-          <m>\begin{pmatrix}-2 \\ 0 \\ 0 \\ 1\end{pmatrix}</m>.  Therefore, <m>\begin{pmatrix}-1 \\ 1 \\ 0 \\ 0\end{pmatrix}</m> and <m>\begin{pmatrix}-2 \\ 0 \\ 0 \\ 1\end{pmatrix}</m>
-          are two solutions to the homogeneous equations.</p>
-      </solution>
-    </task>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>Suppose <m>A</m> is a <m>2 \times 2</m> matrix and that for some vector <m>b</m>, the
-      set of solutions to <m>Ax = b</m> is the line <m>x_2 = 4-x_1</m>.  Write the
-      general solution to the homogeneous equation <m>Ax=0</m> in parametric
-      vector form.</p>
-    </statement>
-    <solution>
-      <p>
-        The solution set for <m>Ax = 0</m> must include the origin and also must
-          be a translate to the solution set to <m>Ax = b</m>.  In other words,
-          the solution set for <m>Ax = 0</m> is the line through the origin that
-          is parallel to <m>x_2 = 4-x_1</m>.  This is the line <m>x_2 = -x_1</m>,
-          so <m>x_1 = -x_2</m> and <m>x_2</m> is free.
-        <md><mrow>\begin{pmatrix}x_1 \\ x_2\end{pmatrix} = \begin{pmatrix}-x_2 \\ x_2\end{pmatrix} = x_2 \begin{pmatrix}-1 \\ 1\end{pmatrix}</mrow></md>.
-        Another way to do this problem is to draw the line <m>x_2 = 4-x_1</m>,
-          then draw its parallel line through the origin and notice that this
-          line is the span of <m>\begin{pmatrix}-1 \\ 1\end{pmatrix}</m> (or equivalently the span of
-          <m>\begin{pmatrix}1 \\ -1\end{pmatrix}</m>).
-      </p>
-    </solution>
-  </exercise>
-  <exercise>
-    <introduction>
-      <p>For some matrix <m>A</m> and some vector <m>b</m>, the dashed line below
-      is the solution set to the matrix equation <m>Ax = b</m>.</p>
-      <image source="images/2_4/solution_sets1.pdf">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
-      </image>
-    </introduction>
-    <task>
-      <statement>
-        <p>On the same graph, draw the solution set to <m>Ax = 0</m>.</p>
-      </statement>
-      <solution>
-        <p>The solution set is the line through the origin that
-            is parallel to the dashed blue line.</p>
-        <image source="images/2_4/solution_sets1-sol.pdf">
-          <shortdescription><!-- FILL: concise image description --></shortdescription>
-          <description><p><!-- FILL: complete image description --></p></description>
-        </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>True or false: It is possible that for some vector <m>v</m>,
-          the solution set to <m>Ax = v</m> is a single point.</p>
-      </statement>
-      <solution>
-        <p>False.  If <m>Ax = v</m> is consistent, then its solution
-            set must be a translation of the solution set to <m>Ax = 0</m>, which
-            is a line.  If <m>Ax = v</m> is inconsistent, then it has no solution.
-            Either way, it is not possible for <m>Ax = v</m> to have exactly one
-            solution.</p>
-      </solution>
-    </task>
-  </exercise>
-  <exercise>
-    <statement>
-      <p>
-        Write a system of linear equations whose solution set has parametric
-        form
-        <md><mrow>x = \begin{pmatrix}3 \\ 0\end{pmatrix} + x_2 \begin{pmatrix}2 \\ 1\end{pmatrix}</mrow></md>.
-      </p>
-    </statement>
-    <solution>
-      <p>
-        Writing <m>x</m> as a single vector, we get:
-        <md><mrow>x = \begin{pmatrix}3 \\ 0\end{pmatrix} + \begin{pmatrix}2x_2 \\ x_2\end{pmatrix} = \begin{pmatrix}3+2x_2 \\ x_2\end{pmatrix}</mrow></md>.
-        Therefore,
-          <m>x_1 = 3+x_2</m> and <m>x_2 = x_2</m> (free).  One possible answer is the
-          following single equation, which will give us <m>x_1 = 3+x_2</m> with <m>x_2</m>
-          as a free variable:
-        <md><mrow>x_1 - x_2 = 3</mrow></md>.
-      </p>
-    </solution>
-  </exercise>
-  <exercise>
-    <introduction>
-      <p>The diagram below describes traffic in a part of town.</p>
-      <image>
-        <shortdescription><!-- TODO: concise alt text for this TikZ image --></shortdescription>
-        <description>
-          <p><!-- TODO: complete description of this TikZ image --></p>
-        </description>
-        <latex-image>
+              \left(\begin{array}{rrrr|r}1 \amp 1 \amp 0 \amp 2 \amp 3 \\ 0 \amp 0 \amp 1 \amp 0 \amp -2 \\ 0 \amp 0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow>
+                        </md>.
+                        Therefore, <m>x_1 = 3 - x_2 - 2x_4</m> and
+                        <m>x_3 = -2</m> while <m>x_2</m> and <m>x_4</m> are
+                        free:
+                        <md>
+                            <mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}3-x_2-2x_4 \\ x_2 \\ -2 \\ x_4\end{pmatrix}
+              = \boxed{\begin{pmatrix}3 \\ 0 \\ -2 \\ 0\end{pmatrix} + x_2 \begin{pmatrix}-1 \\ 1 \\ 0 \\ 0\end{pmatrix} + x_4 \begin{pmatrix}-2 \\ 0 \\ 0 \\ 1\end{pmatrix}}</mrow>
+                        </md>.
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        Write two different solutions to the system of
+                        equations.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        We can obtain a solution to the system by choosing any
+                        values we wish for <m>x_2</m> and <m>x_4</m>.
+                        For example, if we choose <m>x_2 = 0</m> and
+                        <m>x_4 = 0</m> we get
+                        <md>
+                            <mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}3 \\ 0 \\ -2 \\ 0\end{pmatrix}</mrow>
+                        </md>.
+                        If we choose <m>x_2 = 1</m> and <m>x_4 = 0</m> we get
+                        <md>
+                            <mrow>\begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}2 \\ 1 \\ -2 \\ 0\end{pmatrix}</mrow>
+                        </md>.
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        Write two <em>nonzero</em> solutions to the
+                        corresponding <em>homogeneous</em> linear system of
+                        equations.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        The solutions to the corresponding homogeneous system
+                        (where <m>-8</m>, <m>-5</m>, and <m>14</m> are all
+                        replaced by zero) are given by everything in the span of
+                        the two vectors
+                        <m>\begin{pmatrix}-1 \\ 1 \\ 0 \\ 0\end{pmatrix}</m> and
+                        <m>\begin{pmatrix}-2 \\ 0 \\ 0 \\ 1\end{pmatrix}</m>.
+                        Therefore,
+                        <m>\begin{pmatrix}-1 \\ 1 \\ 0 \\ 0\end{pmatrix}</m> and
+                        <m>\begin{pmatrix}-2 \\ 0 \\ 0 \\ 1\end{pmatrix}</m> are
+                        two solutions to the homogeneous equations.
+                    </p>
+                </solution>
+            </task>
+        </exercise>
+
+        <exercise>
+            <statement>
+                <p>
+                    Suppose <m>A</m> is a <m>2 \times 2</m> matrix and that for
+                    some vector <m>b</m>, the set of solutions to <m>Ax = b</m>
+                    is the line <m>x_2 = 4-x_1</m>.
+                    Write the general solution to the homogeneous equation
+                    <m>Ax=0</m> in parametric vector form.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    The solution set for <m>Ax = 0</m> must include the origin
+                    and also must be a translate to the solution set to
+                    <m>Ax = b</m>.
+                    In other words, the solution set for <m>Ax = 0</m> is the
+                    line through the origin that is parallel to
+                    <m>x_2 = 4-x_1</m>.
+                    This is the line <m>x_2 = -x_1</m>, so <m>x_1 = -x_2</m> and
+                    <m>x_2</m> is free.
+                    <md>
+                        <mrow>\begin{pmatrix}x_1 \\ x_2\end{pmatrix} = \begin{pmatrix}-x_2 \\ x_2\end{pmatrix} = x_2 \begin{pmatrix}-1 \\ 1\end{pmatrix}</mrow>
+                    </md>.
+                    Another way to do this problem is to draw the line
+                    <m>x_2 = 4-x_1</m>, then draw its parallel line through the
+                    origin and notice that this line is the span of
+                    <m>\begin{pmatrix}-1 \\ 1\end{pmatrix}</m> (or equivalently
+                    the span of <m>\begin{pmatrix}1 \\ -1\end{pmatrix}</m>).
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <introduction>
+                <p>
+                    For some matrix <m>A</m> and some vector <m>b</m>, the
+                    dashed line below is the solution set to the matrix equation
+                    <m>Ax = b</m>.
+                </p>
+
+                <image width="50%">
+                <shortdescription>
+                  Grid with a dashed blue line through (-4,-1), (0,-2), and (4,-3) of slope -1/4.
+                </shortdescription>
+                <prefigure xmlns="https://prefigure.org" label="fig-line-slope-neg-quarter">
+                  <diagram dimensions="(300,300)" margins="(10,10,25,20)">
+                    <coordinates bbox="(-4,-4,4,4)">
+                      <grid spacings="((-4,1,4),(-4,1,4))"/>
+                      <axes xlabel="x_1" ylabel="x_2" hlabels="(-4,1,4)" vlabels="(-4,1,4)"/>
+                      <line endpoints="((-4,-1),(4,-3))" stroke="blue" thickness="2" dash="9 9"/>
+                    </coordinates>
+                  </diagram>
+                </prefigure>
+              </image>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>
+                        On the same graph, draw the solution set to
+                        <m>Ax = 0</m>.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        The solution set is the line through the origin that is
+                        parallel to the dashed blue line.
+                    </p>
+
+                    <image width="50%">
+                    <shortdescription>
+                      Grid with a dashed blue line through (-4,-1), (0,-2), and (4,-3) of slope -1/4 and the parallel line through the origin.
+                    </shortdescription>
+                    <prefigure xmlns="https://prefigure.org" label="fig-line-neg-quarter-homog-soln">
+                      <diagram dimensions="(300,300)" margins="(10,10,25,20)">
+                        <coordinates bbox="(-4,-4,4,4)">
+                          <grid spacings="((-4,1,4),(-4,1,4))"/>
+                          <axes xlabel="x_1" ylabel="x_2" hlabels="(-4,1,4)" vlabels="(-4,1,4)"/>
+                          <line endpoints="((-4,-1),(4,-3))" stroke="blue" thickness="2" dash="9 9"/>
+                          <line endpoints="((-4,1),(4,-1))" stroke="red" thickness="2"/>
+                        </coordinates>
+                      </diagram>
+                    </prefigure>
+                  </image>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        True or false: It is possible that for some vector
+                        <m>v</m>, the solution set to <m>Ax = v</m> is a single
+                        point.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        False.
+                        If <m>Ax = v</m> is consistent, then its solution set
+                        must be a translation of the solution set to
+                        <m>Ax = 0</m>, which is a line.
+                        If <m>Ax = v</m> is inconsistent, then it has no
+                        solution.
+                        Either way, it is not possible for <m>Ax = v</m> to have
+                        exactly one solution.
+                    </p>
+                </solution>
+            </task>
+        </exercise>
+
+        <exercise>
+            <statement>
+                <p>
+                    Write a system of linear equations whose solution set has
+                    parametric form
+                    <md>
+                        <mrow>x = \begin{pmatrix}3 \\ 0\end{pmatrix} + x_2 \begin{pmatrix}2 \\ 1\end{pmatrix}</mrow>
+                    </md>.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    Writing <m>x</m> as a single vector, we get:
+                    <md>
+                        <mrow>x = \begin{pmatrix}3 \\ 0\end{pmatrix} + \begin{pmatrix}2x_2 \\ x_2\end{pmatrix} = \begin{pmatrix}3+2x_2 \\ x_2\end{pmatrix}</mrow>
+                    </md>.
+                    Therefore, <m>x_1 = 3+x_2</m> and <m>x_2 = x_2</m> (free).
+                    One possible answer is the following single equation, which
+                    will give us <m>x_1 = 3+x_2</m> with <m>x_2</m> as a free
+                    variable:
+                    <md>
+                        <mrow>x_1 - x_2 = 3</mrow>
+                    </md>.
+                </p>
+            </solution>
+        </exercise>
+
+        <exercise>
+            <introduction>
+                <p>
+                    The diagram below describes traffic in a part of town.
+                </p>
+
+                <image width="40%">
+                    <shortdescription>
+                        Traffic flow network with three intersections, known incoming and outgoing rates, and three unknown flows.
+                    </shortdescription>
+
+                    <description>
+                        <p>
+                          Three intersections form a triangle, with traffic flow measured
+                          in cars per hour. At the upper intersection, 110 cars enter
+                          and 40 leave. At the lower-left intersection, 200 cars enter
+                          from the left and 90 from below. At the lower-right intersection,
+                          320 cars leave to the right and 40 leave downward.
+                        </p>
+                        <p>
+                          The unknown flows are <m>x_1</m>, directed from the upper
+                          intersection to the lower-right intersection; <m>x_2</m>,
+                          directed from the lower-left intersection to the lower-right
+                          intersection; and <m>x_3</m>, directed from the lower-left
+                          intersection to the upper intersection.
+                        </p>
+                    </description>
+                    <latex-image>
           \begin{tikzpicture}[scale=1.4, thick,
                 every node/.style={inner sep=3pt, label distance=1mm}]
               \node at (0,2.4) {Traffic flow (cars/hr)};
@@ -1549,68 +2289,112 @@ x_3
               \draw[rmid arrow=.7] (D.center) to["$200$" swap] +(-1,0);
               \draw[rmid arrow=.3] (D.center) to["$90$" swap] +(0,-1);
             \end{tikzpicture}
-        </latex-image>
-      </image>
-    </introduction>
-    <task>
-      <statement>
-        <p>Write a system of three linear equations in <m>x_1</m>, <m>x_2</m>, and
-          <m>x_3</m> corresponding to the traffic flow.</p>
-      </statement>
-      <solution>
-        <p>
-          For the top, bottom right, and bottom left nodes, the
-             number of cars entering must match the number of cars exiting, so
-             the system is:
-          <md><mrow>x_1 + 40 = x_3 + 110</mrow></md>
-          <md><mrow>x_1 + x_2 = 360</mrow></md>
-          <md><mrow>x_2 + x_3 = 290</mrow></md>.
-        </p>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>Use an augmented matrix to solve this system of linear equations.</p>
-      </statement>
-      <solution>
-        <p>
-          The system can be written
-          <md><mrow>x_1 - x_3 = 70</mrow></md>
-          <md><mrow>x_1 + x_2 = 360</mrow></md>
-          <md><mrow>x_2 + x_3 = 290</mrow></md>.
-          We form an augmented matrix and perform row
-             operations.
-          <md><mrow>\left(\begin{array}{rrr|r}1 \amp 0 \amp -1 \amp 70 \\ 1 \amp 1 \amp 0 \amp 360 \\ 0 \amp 1 \amp 1 \amp 290\end{array}\right)
-               \xrightarrow[]{R_2 = R_2 - R_1} \left(\begin{array}{rrr|r}1 \amp 0 \amp -1 \amp 70 \\ 0 \amp 1 \amp 1 \amp 290 \\ 0 \amp 1 \amp 1 \amp 290\end{array}\right) \xrightarrow[]{R_3 = R_3 - R_2} \left(\begin{array}{rrr|r}1 \amp 0 \amp -1 \amp 70 \\ 0 \amp 1 \amp 1 \amp 290 \\ 0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow></md>.
-          Therefore, <m>x_3</m> is a free variable,
-             <m>x_1 = x_3 + 70</m>, and <m>x_2 = 290-x_3</m>.
-        </p>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>Were we given enough information to know the exact
-          values of <m>x_1</m>, <m>x_2</m>, and <m>x_3</m>?  If your answer is yes, justify why.
-          If your answer is no, give the range of possible values for <m>x_1</m>,
-          <m>x_2</m>, and <m>x_3</m>.</p>
-      </statement>
-      <solution>
-        <p>We cannot know the exact values of <m>x_1</m>, <m>x_2</m>, and
-           <m>x_3</m> with the information we have only been given.  For example,
-           we could have <m>x_3=0</m>, <m>x_2 = 290</m>, <m>x_1=70</m>.  Or, we could have
-           <m>x_3= 100</m>, <m>x_2= 190</m>, <m>x_1=170</m>, etc.</p>
-        <p>Even though <m>x_3</m> is a free variable in the system of equations,
-           the real-world constraints of the problem make us consider what is
-           actually possible here.  Since the variables are counting the
-           number of cars at each intersection, they must all be at least
-           zero.  Therefore, we need to have <m>x_3 \geq 0</m> (whereby
-           <m>x_1 = x_3 + 70</m>), and since <m>x_2 = 290-x_3 \geq 0</m> we also need
-           <m>x_3 \leq 290</m>.</p>
-        <p>To summarize: As the values of <m>x_3</m> range from <m>0</m> to <m>290</m>, the
-           values of <m>x_1</m> range from <m>70</m> to <m>360</m> while the values for <m>x_3</m>
-           range from <m>290</m> (when <m>x_3=0</m>) down to <m>0</m> (when <m>x_3 = 290</m>).</p>
-      </solution>
-    </task>
-  </exercise>
-</exercises> 
+                    </latex-image>
+                </image>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>
+                        Write a system of three linear equations in <m>x_1</m>,
+                        <m>x_2</m>, and <m>x_3</m> corresponding to the traffic
+                        flow.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        For the top, bottom right, and bottom left nodes, the
+                        number of cars entering must match the number of cars
+                        exiting, so the system is:
+                        <md>
+                            <mrow>x_1 + 40 = x_3 + 110</mrow>
+                        </md>
+                        <md>
+                            <mrow>x_1 + x_2 = 360</mrow>
+                        </md>
+                        <md>
+                            <mrow>x_2 + x_3 = 290</mrow>
+                        </md>.
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        Use an augmented matrix to solve this system of linear
+                        equations.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        The system can be written
+                        <md>
+                            <mrow>x_1 - x_3 = 70</mrow>
+                        </md>
+                        <md>
+                            <mrow>x_1 + x_2 = 360</mrow>
+                        </md>
+                        <md>
+                            <mrow>x_2 + x_3 = 290</mrow>
+                        </md>.
+                        We form an augmented matrix and perform row operations.
+                        <md>
+                            <mrow>\left(\begin{array}{rrr|r}1 \amp 0 \amp -1 \amp 70 \\ 1 \amp 1 \amp 0 \amp 360 \\ 0 \amp 1 \amp 1 \amp 290\end{array}\right)\amp 
+               \xrightarrow[]{R_2 = R_2 - R_1} \left(\begin{array}{rrr|r}1 \amp 0 \amp -1 \amp 70 \\ 0 \amp 1 \amp 1 \amp 290 \\ 0 \amp 1 \amp 1 \amp 290\end{array}\right) </mrow>
+               <mrow> \amp \xrightarrow[]{R_3 = R_3 - R_2} \left(\begin{array}{rrr|r}1 \amp 0 \amp -1 \amp 70 \\ 0 \amp 1 \amp 1 \amp 290 \\ 0 \amp 0 \amp 0 \amp 0\end{array}\right)</mrow>
+                        </md>.
+                        Therefore, <m>x_3</m> is a free variable,
+                        <m>x_1 = x_3 + 70</m>, and <m>x_2 = 290-x_3</m>.
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        Were we given enough information to know the exact
+                        values of <m>x_1</m>, <m>x_2</m>, and <m>x_3</m>?
+                        If your answer is yes, justify why.
+                        If your answer is no, give the range of possible values
+                        for <m>x_1</m>, <m>x_2</m>, and <m>x_3</m>.
+                    </p>
+                </statement>
+
+                <solution>
+                    <p>
+                        We cannot know the exact values of <m>x_1</m>,
+                        <m>x_2</m>, and <m>x_3</m> with the information we have
+                        only been given.
+                        For example, we could have <m>x_3=0</m>,
+                        <m>x_2 = 290</m>, <m>x_1=70</m>.
+                        Or, we could have <m>x_3= 100</m>, <m>x_2= 190</m>,
+                        <m>x_1=170</m>, etc.
+                    </p>
+
+                    <p>
+                        Even though <m>x_3</m> is a free variable in the system
+                        of equations, the real-world constraints of the problem
+                        make us consider what is actually possible here.
+                        Since the variables are counting the number of cars at
+                        each intersection, they must all be at least zero.
+                        Therefore, we need to have <m>x_3 \geq 0</m> (whereby
+                        <m>x_1 = x_3 + 70</m>), and since
+                        <m>x_2 = 290-x_3 \geq 0</m> we also need
+                        <m>x_3 \leq 290</m>.
+                    </p>
+
+                    <p>
+                        To summarize: As the values of <m>x_3</m> range from
+                        <m>0</m> to <m>290</m>, the values of <m>x_1</m> range
+                        from <m>70</m> to <m>360</m> while the values for
+                        <m>x_3</m> range from <m>290</m> (when <m>x_3=0</m>)
+                        down to <m>0</m> (when <m>x_3 = 290</m>).
+                    </p>
+                </solution>
+            </task>
+        </exercise>
+    </exercises>
 </section>
