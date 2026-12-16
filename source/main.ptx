@@ -19,9 +19,12 @@
       <title>Systems of Linear Equations: Algebra</title>
 
       <introduction>
-        <convention>
+        <assemblage>
+          <title>Primary Goal</title>
+          
+          
          <p>Solve a system of linear equations algebraically in parametric form.</p>
-        </convention>
+        </assemblage>
         
 
         <p>
@@ -53,7 +56,8 @@
       <title>Systems of Linear Equations: Geometry</title>
 
       <introduction>
-        <convention>
+        <assemblage>
+          <title>Primary Goals</title>
           <p>We have already discussed systems of linear equations and how this is related to matrices.  In this chapter we will learn how to write a system of linear equations succinctly as a matrix equation, which looks like <m>Ax=b</m>, where <m>A</m> is an <m>m \times n</m> matrix, <m>b</m> is a vector in <m>\R^m</m> and <m>x</m> is a variable vector in <m>\R^n</m>.  As we will see, this is a powerful perspective.  We will study two related questions:
             <ol>
               <li><p>What is the set of solutions to <m>Ax=b</m>?</p></li>
@@ -61,7 +65,7 @@
             </ol>
 	The first question is the kind you are used to from your first algebra class: what is the set of solutions to <m>x^2-1=0</m>.  The second is also something you could have studied in your previous algebra classes: for which <m>b</m> does <m>x^2=b</m> have a solution?  This question is more subtle at first glance, but you can solve it in the same way as the first question, with the quadratic formula.
           </p>
-        </convention>
+        </assemblage>
 
         <p>
           In order to answer the two questions listed above, we will use geometry.  This will be analogous to how you used parabolas in order to understand the solutions to a quadratic equation in one variable.  Specifically, this chapter is devoted to the geometric study of two objects:
@@ -105,11 +109,12 @@
       <title>Linear Transformations and Matrix Algebra</title>
 
       <introduction>
-        <convention>
+        <assemblage>
+          <title>Primary Goal</title>
           <p>
             Learn about linear transformations and their relationship to matrices.
           </p>
-        </convention>
+        </assemblage>
 
         <p>
           In practice, one is often lead to ask questions about the geometry of a <em>transformation</em>: a function that takes an input and produces an output.  This kind of question can be answered by linear algebra if the transformation can be expressed by a matrix.
@@ -278,11 +283,12 @@
           At this point we have said all that we will say about the first part.  This chapter belongs to the second.
         </p>
 
-        <convention>
+        <assemblage>
+          <title>Primary Goal</title>
           <p>
             Learn about determinants: their computation and their properties.
           </p>
-        </convention>
+        </assemblage>
 
         <p>
           The <em>determinant</em> of a square matrix <m>A</m> is a number <m>\det(A)</m>.  This incredible quantity is one of the most important invariants of a matrix; as such, it forms the basis of most advanced computations involving matrices.
@@ -305,11 +311,12 @@
       <title>Eigenvalues and Eigenvectors</title>
 
       <introduction>
-        <convention>
+        <assemblage>
+          <title>Primary Goal</title>
           <p>
             Solve the matrix equation <m>Ax=\lambda x.</m>
           </p>
-        </convention>
+        </assemblage>
 
         <p>
           This chapter constitutes the core of any first course on linear algebra: eigenvalues and eigenvectors play a crucial role in most real-world applications of the subject.
@@ -367,11 +374,12 @@ Finally, we spend <xref ref="sec-stochastic-matrices"/> presenting a common kind
           We have now come to the third part.
         </p>
 
-        <convention>
+        <assemblage>
+          <title>Primary Goal</title>
           <p>
             Approximately solve the matrix equation <m>Ax=b.</m>
           </p>
-        </convention>
+        </assemblage>
 
         <p>
           Finding approximate solutions of equations generally requires computing the closest vector on a subspace to a given vector.  This becomes an <em>orthogonality</em> problem: one needs to know which vectors are perpendicular to the subspace.

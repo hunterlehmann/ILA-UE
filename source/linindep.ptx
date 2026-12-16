@@ -30,73 +30,68 @@ the license is included in gfdl.xml.
 number of vectors, as in the picture below.  This means that (at least) one of the vectors is redundant: it can be removed without affecting the span.  In the present section, we formalize this idea in the notion of <em>linear independence</em>.
     </p>
     <figure xml:id="linindep-intro-pic">
-      <caption>Pictures of sets of vectors that are linearly dependent.  Note that in each case, one vector is in the span of the others<mdash/>so it doesn<rsq/>t make the span bigger.</caption>
-      <image width="60%">
+      <caption>Pictures of sets of vectors where one of the vectors is redundant in the span.  Note that in each case, one vector is in the span of the others<mdash/>so it doesn<rsq/>t make the span bigger.</caption>
+      <image width="90%">
         <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}[thin border nodes, scale=.7, baseline=.5cm]
-  \draw[grid lines, light gray] (-3,-3) grid (4, 4);
-  \path[clip] (-3,-3) rectangle (4, 4);
-  \node[seq4] at (.5,2.5) {$\Span\{v,w\}$};
-  \draw[thin, seq4] ($-2*(2,2)$) -- ($2*(2,2)$);
-  \draw[vector, seq1] (0,0)
-    -- node[midway,above left,text=seq1] {$v$} (2,2);
-  \draw[vector, seq2] (0,0)
-    -- node[pos=.4,above left,text=seq2] {$w$} (-1,-1);
-  \point at (0,0);
-\end{tikzpicture}
-\qquad
-\begin{tikzpicture}[myxyz, thin border nodes, baseline=0cm]
-  \path[clip, resetxy] (-4,-3) rectangle (4,3);
+        Two vectors in R2 that span a single line and three vectors in R3 that span a single plan
+        </shortdescription>
+        <latex-image><![CDATA[
+        \begin{tikzpicture}[thin border nodes, scale=.7, baseline=.5cm]
+          \draw[grid lines, light gray] (-3,-3) grid (4, 4);
+          \path[clip] (-3,-3) rectangle (4, 4);
+          \node[seq4] at (.5,2.5) {$\Span\{v,w\}$};
+          \draw[thin, seq4] ($-2*(2,2)$) -- ($2*(2,2)$);
+          \draw[vector, seq1] (0,0)
+            -- node[midway,above left,text=seq1] {$v$} (2,2);
+          \draw[vector, seq2] (0,0)
+            -- node[pos=.4,above left,text=seq2] {$w$} (-1,-1);
+          \point at (0,0);
+        \end{tikzpicture}
+        \qquad
+        \begin{tikzpicture}[myxyz, thin border nodes, baseline=0cm]
+          \path[clip, resetxy] (-4,-3) rectangle (4,3);
 
-  \def\v{(-1,2,1)}
-  \def\w{(1,2,.3)}
-  \def\u{(0,2,.65)}
+          \def\v{(-1,2,1)}
+          \def\w{(1,2,.3)}
+          \def\u{(0,2,.65)}
 
-  \node[coordinate] (X) at \v {};
-  \node[coordinate] (Y) at \w {};
+          \node[coordinate] (X) at \v {};
+          \node[coordinate] (Y) at \w {};
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, -7) -- (-1.5, -7) -- cycle;
-    \fill[seq4!10, nearly opaque] (-1.5,-1) rectangle (1.5,2);
-    \draw[step=.5cm, seq4, very thin, opacity=.3] (-1.5,-1) grid (1.5,2);
-  \end{scope}
+          \begin{scope}[x=(X), y=(Y), transformxy]
+            \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, -7) -- (-1.5, -7) -- cycle;
+            \fill[seq4!10, nearly opaque] (-1.5,-1) rectangle (1.5,2);
+            \draw[step=.5cm, seq4, very thin, opacity=.3] (-1.5,-1) grid (1.5,2);
+          \end{scope}
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
-    \draw[grid lines] (-2, -2) grid (3, 3);
-  \end{scope}
+          \begin{scope}[transformxy]
+            \fill[white, nearly opaque] (-2, -2) rectangle (3, 3);
+            \draw[grid lines] (-2, -2) grid (3, 3);
+          \end{scope}
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, 7) -- (-1.5, 7) -- cycle;
-    \fill[seq4!10, nearly opaque] (-1.5,-1) rectangle (1.5,2);
-    \draw[step=.5cm, seq4, very thin, opacity=.3] (-1.5,-1) grid (1.5,2);
-  \end{scope}
+          \begin{scope}[x=(X), y=(Y), transformxy]
+            \path[clip] (-1.5, 5) -- (1.5, -5) -- (1.5, 7) -- (-1.5, 7) -- cycle;
+            \fill[seq4!10, nearly opaque] (-1.5,-1) rectangle (1.5,2);
+            \draw[step=.5cm, seq4, very thin, opacity=.3] (-1.5,-1) grid (1.5,2);
+          \end{scope}
 
-  \node[seq4] at (-1cm, 2cm) {$\Span\{u,v,w\}$};
+          \node[seq4] at (-1cm, 2cm) {$\Span\{u,v,w\}$};
 
-  \draw[vector, seq1] (0,0,0) --
-    node [midway, above] {$v$} \v;
-  %\draw[thin, densely dotted] \v -- \projxy\v;
-  \draw[vector, seq2] (0,0,0) --
-    node [midway, below] {\strut$w$} \w;
-  %\draw[thin, densely dotted] \w -- \projxy\w;
-  \draw[vector, seq3] (0,0,0) --
-    \u node [right] {$u$};
-  %\draw[thin, densely dotted] \u -- \projxy\u;
+          \draw[vector, seq1] (0,0,0) --
+            node [midway, above] {$v$} \v;
+          %\draw[thin, densely dotted] \v -- \projxy\v;
+          \draw[vector, seq2] (0,0,0) --
+            node [midway, below] {\strut$w$} \w;
+          %\draw[thin, densely dotted] \w -- \projxy\w;
+          \draw[vector, seq3] (0,0,0) --
+            \u node [right] {$u$};
+          %\draw[thin, densely dotted] \u -- \projxy\u;
 
-  \draw[thin, densely dotted] \v -- \w;
+          \draw[thin, densely dotted] \v -- \w;
 
-  \point at (0,0,0);
+          \point at (0,0,0);
 
-\end{tikzpicture}
+        \end{tikzpicture}
           ]]></latex-image>
       </image>
     </figure>
@@ -106,6 +101,7 @@ number of vectors, as in the picture below.  This means that (at least) one of t
     <title>The Definition of Linear Independence</title>
 
     <definition xml:id="linindep-defn-linindep">
+      <title>Linear Independence</title>
       <idx><h>Linear independence</h><h>definition of</h></idx>
       <idx><h>Linear dependence</h><see>Linear independence</see></idx>
       <statement>
@@ -136,11 +132,11 @@ number of vectors, as in the picture below.  This means that (at least) one of t
       This is called a <term>linear dependence relation</term> or <term>equation of linear dependence</term>.
     </p>
 
-    <insight>
+    <assemblage>
       <p>
         Note that linear dependence and linear independence are notions that apply to a <em>collection of vectors</em>.  It does not make sense to say things like <q>this vector is linearly dependent on these other vectors,</q> or <q>this matrix is linearly independent.</q>
       </p>
-    </insight>
+    </assemblage>
 
     <example>
       <title>Checking linear dependence</title>
@@ -223,23 +219,17 @@ number of vectors, as in the picture below.  This means that (at least) one of t
 </md>.
         </p>
         <figure>
-          <caption>Move the sliders to solve the homogeneous vector equation in this example.  Do you see why the vectors need to be coplanar in order for there to exist a nontrivial solution?</caption>
+          <caption>Interactive visualization of the linear dependence relation.</caption>
           <interactive
               iframe="iframes/spans-if.html?v1=1,1,1&amp;v2=1,-1,2&amp;v3=3,1,4&amp;target=0,0,0"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive demo allowing investigation of the linear dependence relation.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
-                
+                Move the sliders to solve the homogeneous vector equation in this example.  Do you see why the vectors need to be coplanar in order for there to exist a nontrivial solution?
               </p>
             </instructions>
           </interactive>
@@ -309,23 +299,17 @@ number of vectors, as in the picture below.  This means that (at least) one of t
           This says <m>x = y = z = 0</m>, i.e., the only solution is the trivial solution.  We conclude that the set is linearly independent.
         </p>
         <figure>
-          <caption>Move the sliders to solve the homogeneous vector equation in this example.  Do you see why the vectors would need to be coplanar in order for there to exist a nontrivial solution?</caption>
+          <caption>Interactive visualization of the linear independence relation.</caption>
           <interactive
               iframe="iframes/spans-if.html?v1=1,1,-2&amp;v2=1,-1,2&amp;v3=3,1,4&amp;target=0,0,0&amp;range=4"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive demo allowing investigation of the linear independence relation.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
-                
+                Move the sliders to solve the homogeneous vector equation in this example.  Do you see why the vectors would need to be coplanar in order for there to exist a nontrivial solution?
               </p>
             </instructions>
           </interactive>
@@ -387,7 +371,7 @@ x_3
     </p>
 
     <algorithm xml:id="linindep-matrix-cols">
-      <title>Checking linear independence</title>
+      <title>Checking Linear Independence</title>
       <idx><h>Linear Independence</h><h>verifying</h></idx>
     <p>
       A set of vectors <m>\{v_1,v_2,\ldots,v_k\}</m> is linearly independent if and only if the vector equation
@@ -404,10 +388,10 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 | \amp | \amp |
 \end{pmatrix}</mrow>
 </md>.
-      This is true if and only if <m>A</m> has a <xref ref="defn-pivot-pos" text="title">pivot position</xref> in every column.
+      This is true if and only if <m>A</m> has a <xref ref="defn-pivot-pos" text="custom">pivot position</xref> in every column.
     </p>
     <p>
-      Solving the matrix equatiion <m>Ax=0</m> will either verify that the columns <m>v_1,v_2,\ldots,v_k</m> are linearly independent, or will produce a linear dependence relation by substituting any nonzero values for the free variables.
+      Solving the matrix equation <m>Ax=0</m> will either verify that the columns <m>v_1,v_2,\ldots,v_k</m> are linearly independent, or will produce a linear dependence relation by substituting any nonzero values for the free variables.
     </p>
     </algorithm>
 
@@ -427,7 +411,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
       <p>For example, four vectors in <m>\R^3</m> are automatically linearly dependent.  Note that a tall matrix may or may not have linearly independent columns.</p>
 
     <fact xml:id="linindep-facts">
-      <title>Facts about linear independence</title>
+      <title>Facts about Linear Independence</title>
       <idx><h>Linear Independence</h><h>basic facts</h></idx>
       <statement>
         <p>
@@ -496,11 +480,11 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
           In this case, any linear combination of <m>v_1,v_2,v_3,v_4</m> is already a linear combination of <m>v_1,v_2,v_4</m>:
           <md>
             <mrow>
-              x_1v_1 + x_2v_2 + x_3v_3 + x_4v_4 \amp=
+              \small x_1v_1 + x_2v_2 + x_3v_3 + x_4v_4 \amp \small =
               x_1v_1 + x_2v_2 + x_3\left(2v_1-\frac 12v_2 + 6v_4\right) + x_4v_4
             </mrow>
             <mrow>
-              \amp= (x_1+2x_3)v_1 + \left(x_2-\frac 12x_3\right)v_2 + (x_4+6)v_4
+              \amp \small = (x_1+2x_3)v_1 + \left(x_2-\frac 12x_3\right)v_2 + (x_4+6)v_4
             </mrow>
           </md>.
           Therefore, <m>\Span\{v_1,v_2,v_3,v_4\}</m> is contained in <m>\Span\{v_1,v_2,v_4\}</m>.  Any linear combination of <m>v_1,v_2,v_4</m> is also a linear combination of <m>v_1,v_2,v_3,v_4</m> (with the <m>v_3</m>-coefficient equal to zero), so <m>\Span\{v_1,v_2,v_4\}</m> is also contained in <m>\Span\{v_1,v_2,v_3,v_4\}</m>, and thus they are equal.
@@ -522,9 +506,9 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
       </proof>
     </theorem>
 
-    <insight xml:id="linindep-not-any"><p>
+    <warning xml:id="linindep-not-any"><p>
       In a linearly dependent set <m>\{v_1,v_2,\ldots,v_k\}</m>, it is not generally true that <em>any</em> vector <m>v_j</m> is in the span of the others, only that <em>at least one</em> of them is.
-    </p></insight>
+    </p></warning>
 
     <p>
       For example, the set <m>\bigl\{{1\choose 0},\,{2\choose 0},\,{0\choose 1}\bigr\}</m> is linearly dependent, but <m>{0\choose 1}</m> is not in the span of the other two vectors.  Also see <xref ref="linindep-3d-4vecs"/> below.
@@ -549,7 +533,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 </md>
           with not all of <m>x_{j+1},\ldots,x_k</m> equal to zero.  Suppose for simplicity that <m>x_k\neq 0</m>.  Then we can rearrange:
           <md>
-<mrow>v_k = -\frac 1{x_k}\bigl( x_1v_1 + x_2v_2 + \cdots + x_{j-1}v_{j-1}
+<mrow>\small v_k = -\frac 1{x_k}\bigl( x_1v_1 + x_2v_2 + \cdots + x_{j-1}v_{j-1}
             - v_j + x_{j+1}v_{j+1} + \cdots + x_{p-1}v_{p-1}
             \bigr)</mrow>
 </md>.
@@ -562,9 +546,9 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
       We can rephrase this as follows:
     </p>
 
-    <insight>
+    <assemblage>
       <p>If you make a set of vectors by adding one vector at a time, and if the span got bigger every time you added a vector, then your set is linearly independent.</p>
-    </insight>
+    </assemblage>
 
   </subsection>
 

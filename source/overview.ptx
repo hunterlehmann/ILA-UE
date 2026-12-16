@@ -209,7 +209,7 @@ the license is included in gfdl.xml.
             Here we present some sample problems in science and engineering that
             require linear algebra to solve.
         </p>
-        <warning>
+        <convention>
             <title>Civil Engineering</title>
 
             <p>
@@ -275,8 +275,8 @@ the license is included in gfdl.xml.
         \right.
                 </md>
             </p>
-        </warning>
-        <warning>
+        </convention>
+        <convention>
             <title>Chemical Engineering</title>
 
             <p>
@@ -299,8 +299,8 @@ the license is included in gfdl.xml.
                     <mrow>2y &amp;= 2z+ w</mrow>
                 </md>.
             </p>
-        </warning>
-        <warning>
+        </convention>
+        <convention>
             <title>Biology</title>
 
             <p>
@@ -369,8 +369,8 @@ the license is included in gfdl.xml.
              width="90%"
              aspect="8:5"/>
             </figure>
-        </warning>
-        <warning>
+        </convention>
+        <convention>
             <title>Astronomy</title>
 
             <p>
@@ -443,8 +443,8 @@ the license is included in gfdl.xml.
                     </latex-image>
                 </image>
             </p>
-        </warning>
-        <warning>
+        </convention>
+        <convention>
             <title>Computer Science</title>
 
             <p component="default">
@@ -470,7 +470,7 @@ the license is included in gfdl.xml.
                 full version of the book for a detailed discussion of this
                 example.
             </p>
-        </warning>
+        </convention>
     </paragraphs>
 
     <paragraphs>

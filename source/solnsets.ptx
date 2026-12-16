@@ -175,7 +175,7 @@ the license is included in gfdl.xml.
             expressed as a span.
         </p>
 
-        <warning>
+        <convention>
             <title>Parametric Vector Form (Homogeneous Case)</title>
 
             <idx><h>Parametric vector form</h><h>of a homogeneous equation</h></idx>
@@ -257,7 +257,7 @@ x_4
 \end{pmatrix}\right\}</mrow>
                 </md>.
             </p>
-        </warning>
+        </convention>
 
         <p>
             Here is the general procedure.
