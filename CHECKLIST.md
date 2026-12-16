@@ -18,7 +18,7 @@ This file keeps track of which sections have been carefully edited for matching 
 | Section 2.4 |  |  |  |
 | Section 2.5 |  |  |  |
 | Section 2.6 |  |  |  |
-| Section 2.7 |  |  |  |
+| Section 2.7 |  |  |  | 
 | Section 2.8 |  |  |  |
 | Section 2.9 |  |  |  |
 | Section 3.1 |  |  |  |

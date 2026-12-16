@@ -560,7 +560,7 @@ z
       </figure>
     </question>
 
-    <observation>
+    <warning>
       <title>Linear Combinations of a Single Vector</title>
       <idx><h>Linear combination</h><h>single vector, picture of</h></idx>
       <p>A linear combination of a single vector <m>v = \begin{pmatrix} 1 \\ 2 \end{pmatrix}</m> is just a scalar multiple of <m>v</m>.  So some examples include
@@ -600,9 +600,9 @@ The vector <m>v</m> extends from the origin upward and
   \end{tikzpicture}
             ]]></latex-image>
 </image>
-    </observation>
+    </warning>
 
-    <observation>
+    <warning>
       <title>Linear Combinations of Collinear Vectors</title>
       <idx><h>Linear combination</h><h>collinear vectors, picture of</h></idx>
       <p>The set of all linear combinations of the vectors
@@ -645,7 +645,7 @@ The vectors <m>v_1</m> and <m>v_2</m> share a common
       The difference between this and the previous <xref ref="vectors-eg-lincombo-plane" /> is that both vectors lie on the same line.  Hence any scalar multiples of <m>v_1,v_2</m> lie on that line, as does their sum.
       </p>
 
-    </observation>
+    </warning>
 
     <question>
       <title>Linear combinations of two collinear vectors</title>

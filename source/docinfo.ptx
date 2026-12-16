@@ -10,7 +10,7 @@
   <blurb shelf="Mathematics"> An introduction to matrix algebra with an emphasis on geometric intuition. </blurb>
 
   <directories external="../assets" />
-  <rename element="observation">Example</rename>
+  <rename element="warning">Example</rename>
   <rename element="question">Interactive</rename>
   <rename element="problem">Remark</rename>
   <rename element="convention">Primary Goal</rename>

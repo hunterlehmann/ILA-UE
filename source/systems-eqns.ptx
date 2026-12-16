@@ -142,7 +142,7 @@ the license is included in gfdl.xml.
 
     <p>In other words, <m>\R^n</m> is just the set of all (ordered) lists of <m>n</m> real numbers.  We will draw pictures of <m>\R^n</m> in a moment, but keep in mind that <em>this is the definition</em>.  For example, <m>(0, \frac 32, -\pi)</m> and <m>(1,-2,3)</m> are points of <m>\R^3</m>.</p>
 
-    <observation>
+    <warning>
       <title>The number line</title>
       <idx><h>Real numbers <m>\R</m></h></idx>
       <idx><h>Line</h><h>number line</h></idx>
@@ -161,9 +161,9 @@ the license is included in gfdl.xml.
       </latex-image>
       </image>
 
-    </observation>
+    </warning>
 
-    <observation>
+    <warning>
       <title>The Euclidean plane</title>
       <idx><h>Plane</h><h><m>xy</m>-plane</h></idx>
       <p>When <m>n=2</m>, we can think of <m>\R^2</m> as the <m>xy</m>-plane.  We can do so because every point on the plane can be represented by an ordered pair of real numbers, namely, its <m>x</m>- and <m>y</m>-coordinates.
@@ -186,9 +186,9 @@ the license is included in gfdl.xml.
     \end{tikzpicture}
             ]]>
       </latex-image></image>
-    </observation>
+    </warning>
 
-    <observation>
+    <warning>
       <title>3-Space</title>
       <idx><h>Space</h><h><m>\R^3</m></h></idx>
       <p>When <m>n=3</m>, we can think of <m>\R^3</m> as the <em>space</em> we (appear to) live in.  We can do so because every point in space can be represented by an ordered triple of real numbers, namely, its <m>x</m>-, <m>y</m>-, and <m>z</m>-coordinates.
@@ -216,7 +216,7 @@ the license is included in gfdl.xml.
     \end{tikzpicture}
             ]]>
       </latex-image></image>
-    </observation>
+    </warning>
 
     <question>
       <title>Points in 3-Space</title>
@@ -371,7 +371,7 @@ the license is included in gfdl.xml.
 
     <p>Before discussing how to solve a system of linear equations below, it is helpful to see some pictures of what these solution sets look like geometrically.</p>
 
-    <observation xml:id="systems-eqns-picture-line">
+    <warning xml:id="systems-eqns-picture-line">
       <title>One Equation in Two Variables</title>
 
       <p>
@@ -393,7 +393,7 @@ the license is included in gfdl.xml.
                   ]]>
         </latex-image>
       </image>
-    </observation>
+    </warning>
 
     <definition xml:id="defn-lines">
       <title>Lines</title>
@@ -403,7 +403,7 @@ the license is included in gfdl.xml.
       </statement>
     </definition>
 
-    <observation xml:id="systems-eqns-picture-plane">
+    <warning xml:id="systems-eqns-picture-plane">
       <title>One Equation in Three Variables</title>
 
       <p>
@@ -431,7 +431,7 @@ the license is included in gfdl.xml.
           ]]>
         </latex-image>
 </image>
-    </observation>
+    </warning>
 
     <definition>
       <title>Planes</title>
@@ -448,7 +448,7 @@ the license is included in gfdl.xml.
       </p>
     </problem>
 
-    <observation xml:id="systems-eqns-picture-2lines">
+    <warning xml:id="systems-eqns-picture-2lines">
       <title>Two Equations in Two Variables</title>
 
       <p>
@@ -553,9 +553,9 @@ Two lines in the plane that are equal
 <p>
         In this case, there are infinitely many solutions of the system of equations.
       </p>
-    </observation>
+    </warning>
 
-    <observation xml:id="systems-eqns-two-planes">
+    <warning xml:id="systems-eqns-two-planes">
       <title>Two Equations in Three Variables</title>
 
       <p>
@@ -592,7 +592,7 @@ Two lines in the plane that are equal
           </description>
         </interactive>
       </figure>
-    </observation>
+    </warning>
 
     <problem>
       <p>
@@ -611,7 +611,7 @@ Two lines in the plane that are equal
       According to <xref ref="systems-eqns-soln-sets"/>, solving a system of equations means writing down all solutions in terms of some number of parameters.  We will give a systematic way of doing so in <xref ref="sec-parametric-form" text="type-global"/>; for now we give parametric descriptions in the examples of the previous <xref ref="subsec-systems-eqns-pictures" text="type-global"/>.
     </p>
 
-    <observation>
+    <warning>
       <title>Lines</title>
       <idx><h>Line</h><h>parametric form of</h></idx>
 
@@ -685,9 +685,9 @@ Two lines in the plane that are equal
       <p>
         Note that in each case, the parameter <m>t</m> allows us to use <m>\R</m> to <em>label</em> the points on the line.  However, neither line is the same as the number line <m>\R</m>: indeed, every point on the first line has two coordinates, like the point <m>(0,1)</m>, and every point on the second line has three coordinates, like <m>(0,1,0)</m>.
       </p>
-    </observation>
+    </warning>
 
-    <observation>
+    <warning>
       <title>Planes</title>
       <idx><h>Plane</h><h>parametric form of</h></idx>
 
@@ -728,7 +728,7 @@ Two lines in the plane that are equal
       <p>
         Note that the parameters <m>t,w</m> allow us to use <m>\R^2</m> to <em>label</em> the points on the plane.  However, this plane is <em>not</em> the same as the plane <m>\R^2</m>: indeed, every point on this plane has three coordinates, like the point <m>(0,0,1)</m>.
       </p>
-    </observation>
+    </warning>
 
     <p>
       When there is a unique solution, as in <xref ref="systems-eqns-picture-2lines"/>, it is not necessary to use parameters to describe the solution set.

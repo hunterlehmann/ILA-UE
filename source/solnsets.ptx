@@ -32,6 +32,7 @@ the license is included in gfdl.xml.
     <p>The equation <m>Ax=b</m> is easier to solve when <m>b=0</m>, so we start with this case.</p>
 
     <definition>
+      <title>System of (In)Homogeneous Linear Equations</title>
       <idx><h>System of linear equations</h><h>homogeneous</h></idx>
       <idx><h>System of linear equations</h><h>inhomogeneous</h></idx>
       <idx><h>Homogeneous</h><see>System of linear equations</see></idx>
@@ -55,7 +56,7 @@ the license is included in gfdl.xml.
 
     <observation xml:id="solnsets-nontrivial">
       <idx><h>System of linear equations</h><h>nontrivial solution</h><h>and free variables</h></idx>
-      <p>The equation <m>Ax=0</m> has a nontrivial solution <m>\iff</m> there is a free variable <m>\iff</m> <m>A</m> has a column without a <xref ref="defn-pivot-pos" text="title">pivot position</xref>.</p>
+      <p>The equation <m>Ax=0</m> has a nontrivial solution <m>\iff</m> there is a free variable <m>\iff</m> <m>A</m> has a column without a <xref ref="defn-pivot-pos" text="custom">pivot position</xref>.</p>
     </observation>
 
     <example xml:id="solnsets-eg-no-nontrivial">
@@ -91,7 +92,7 @@ the license is included in gfdl.xml.
     </example>
 
     <observation xml:id="solnsets-no-augment">
-      <p>When we row reduce the augmented matrix for a homogeneous system of linear equations, the last column will be zero throughout the row reduction process.  We saw this in the last <xref ref="solnsets-eg-no-nontrivial"/>:
+      <p>When we row reduce the augmented matrix for a homogeneous system of linear equations, the last column will be zero throughout the row reduction process.  We saw this in <xref ref="solnsets-eg-no-nontrivial" text="type-local"/>:
       <md>
 <mrow>\left(\begin{array}{rrr|r}
 1 \amp 3 \amp 4 \amp 0 \\
@@ -106,8 +107,8 @@ the license is included in gfdl.xml.
       When the homogeneous equation <m>Ax=0</m> does have nontrivial solutions, it turns out that the solution set can be conveniently expressed as a span.
     </p>
 
-    <observation>
-      <title>Parametric Vector Form (homogeneous case)</title>
+    <warning>
+      <title>Parametric Vector Form (Homogeneous Case)</title>
       <idx><h>Parametric vector form</h><h>of a homogeneous equation</h></idx>
       <p>
         Consider the following matrix in reduced row echelon form:
@@ -127,11 +128,11 @@ x_1 \amp {} \amp {} \amp {} \amp 8x_3 \amp {}-{} \amp 7x_4 \amp {}={} \amp 0 \am
 </md>
         We can write the parametric form as follows:
         <md>
-<mrow>\left\{\begin{alignedat}{2}
-x_1 \amp {}={} \amp 8x_3 + 7x_4 \amp {} \\
-x_2 \amp {}={} \amp -4x_3 - 3x_4 \amp {} \\
-x_3 \amp {}={} \amp x_3 \amp {} \\
-x_4 \amp {}={} \amp x_4 \amp .
+<mrow>\left\{\begin{alignedat}{3}
+x_1 \amp {}={} \amp  8x_3 \amp {}+{} \amp 7x_4 \\
+x_2 \amp {}={} \amp -4x_3 \amp {}-{} \amp 3x_4 \\
+x_3 \amp {}={} \amp    x_3 \amp      \amp      \\
+x_4 \amp {}={} \amp        \amp      \amp x_4 .
 \end{alignedat}\right.</mrow>
 </md>
         We wrote the redundant equations <m>x_3=x_3</m> and <m>x_4=x_4</m> in order to turn the above system into a <em>vector equation</em>:
@@ -179,12 +180,12 @@ x_4
 \end{pmatrix}\right\}</mrow>
 </md>.
       </p>
-    </observation>
+    </warning>
 
     <p>Here is the general procedure.</p>
 
     <algorithm>
-      <title>Parametric vector form (homogeneous case)</title>
+      <title>Parametric Vector Form (Homogeneous Case)</title>
       <idx><h>Parametric vector form</h><h>of a homogeneous equation</h></idx>
       <idx><h>System of linear equations</h><h>parametric vector form of</h><see>Parametric vector form</see></idx>
       <p>Let <m>A</m> be an <m>m\times n</m> matrix.  Suppose that the free variables in the homogeneous equation <m>Ax=0</m> are, for example, <m>x_3</m>, <m>x_6</m>, and <m>x_8</m>.
@@ -228,7 +229,7 @@ x_4
         </p>
       </statement>
       <solution>
-        <p>We row reduce (without augmenting, as suggested in the above <xref ref="solnsets-no-augment"/>):
+        <p>We row reduce (without augmenting, as suggested in <xref ref="solnsets-no-augment"/>):
         <md>
 <mrow>\begin{pmatrix}
 1 \amp -3 \\
@@ -266,15 +267,10 @@ x_2
 </md>.
         We know how to draw the picture of a span of a vector: it is a line.  Therefore, this is a picture of the the solution set:
         </p>
-<image width="60%">
+<image width="90%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+The line spanned by the solution vector
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}
   \path[clip] (-6,-2) rectangle (6,2);
@@ -282,30 +278,24 @@ x_2
   \draw[thick] (-6,0) -- (6,0);
   \draw[thick] (0,-2) -- (0,2);
   \draw[seq4] (-6,-2) -- node[pos=.4, above left=1pt, whitebg, thin border]
-   {$Ax=0$} (6,2);
+   {\large$Ax=0$} (6,2);
   \draw[vector, seq-green] (0,0) -- (3,1);
 \end{tikzpicture}
               ]]></latex-image>
 </image>
 
         <figure>
-          <caption>Interactive picture of the solution set of <m>Ax=0</m>.  If you drag <m>x</m> along the line spanned by <m>{3\choose 1}</m>, the product <m>Ax</m> is always equal to zero.  This is what it means for <m>\Span\{{3\choose 1}\}</m> to be the solution set of <m>Ax=0</m>.</caption>
+          <caption>Interactive picture of the solution set of <m>Ax=0</m>.</caption>
           <interactive
               iframe="iframes/Axequalsb-if.html?lock=true&amp;x=3,1&amp;mat=1,-3:2,-6&amp;range2=5&amp;closed=true"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive demo showing that the solution set of Ax equals 0 is confined to a line
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
-                
+                Drag the point <m>x</m> along the line spanned by <m>{3\choose 1}</m>.  The product <m>Ax</m> is always equal to zero.  This is what it means for <m>\Span\{{3\choose 1}\}</m> to be the solution set of <m>Ax=0</m>.
               </p>
             </instructions>
           </interactive>
@@ -313,15 +303,15 @@ x_2
       </solution>
     </example>
 
-    <p>Since there were <em>two</em> variables in the above <xref ref="solnsets-eg-line"/>, the solution set is a subset of <m>\R^2</m>.  Since <em>one</em> of the variables was free, the solution set is a <em>line</em>:
+    <p>Since there were <em>two</em> variables in <xref ref="solnsets-eg-line"/>, the solution set is a subset of <m>\R^2</m>.  Since <em>one</em> of the variables was free, the solution set is a <em>line</em>:
         </p>
-<image width="60%">
+<image width="90%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+The line spanned by the solution vector
 </shortdescription>
 <description>
 <p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+The line spanned by the solution vector <m>{3\choose 1}</m> represents the solution set of the homogeneous system <m>Ax=0</m>.
 </p>
 </description>
 <latex-image><![CDATA[
@@ -342,11 +332,11 @@ x_2
 
     <assemblage>
       <idx><h>System of linear equations</h><h>nontrivial solution</h><h>finding</h></idx>
-      <p>In order to actually <em>find</em> a nontrivial solution to <m>Ax=0</m> in the above <xref ref="solnsets-eg-line"/>, it suffices to substitute any nonzero value for the free variable <m>x_2</m>.  For instance, taking <m>x_2=1</m> gives the nontrivial solution <m>x = 1\cdot{3\choose 1} = {3\choose 1}.</m>  Compare to <xref ref="finding-actual-soln" text="title"/>.</p>
+      <p>In order to actually <em>find</em> a nontrivial solution to <m>Ax=0</m> in <xref ref="solnsets-eg-line"/>, it suffices to substitute any nonzero value for the free variable <m>x_2</m>.  For instance, taking <m>x_2=1</m> gives the nontrivial solution <m>x = 1\cdot{3\choose 1} = {3\choose 1}.</m>  Compare to <xref ref="finding-actual-soln" text="title"/>.</p>
     </assemblage>
 
     <example xml:id="solnsets-eg-plane">
-      <title>The solution set is a plane</title>
+      <title>The Solution Set is a Plane</title>
       <statement>
         <p>Compute the parametric vector form of the solution set of <m>Ax=0</m>, where
         <md>
@@ -371,10 +361,10 @@ x_2
 </md>.
         This corresponds to the single equation <m>x_1 - x_2 + 2x_3 = 0</m>.  We  write the parametric form including the redundant equations <m>x_2=x_2</m> and <m>x_3=x_3</m>:
         <md>
-<mrow>\left\{\begin{alignedat}{2}
-x_1 \amp {}={} \amp x_2 - 2x_3 \amp {} \\
-x_2 \amp {}={} \amp x_2 \amp {} \\
-x_3 \amp {}={} \amp x_3 \amp .
+<mrow>\left\{\begin{alignedat}{3}
+x_1 \amp {}={} \amp x_2 \amp {}-{} \amp 2x_3 \\
+x_2 \amp {}={} \amp x_2 \amp       \amp      \\
+x_3 \amp {}={} \amp     \amp       \amp x_3 .
 \end{alignedat}\right.</mrow>
 </md>
         We turn these into a single vector equation:
@@ -416,15 +406,10 @@ x_3
 </md>.
         We know how to draw the span of two noncollinear vectors in <m>\R^3</m>: it is a plane.  Therefore, this is a picture of the solution set:
         </p>
-<image width="60%">
+<image width="90%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Plane spanned by solution vectors in space along with coordinate axes and the xy-plane
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[myxyz]
   \path[clip, resetxy] (-6,-4) rectangle (6,4);
@@ -471,23 +456,17 @@ x_3
 </image>
 
         <figure>
-          <caption>Interactive picture of the solution set of <m>Ax=0</m>.  If you drag <m>x</m> along the violet plane, the product <m>Ax</m> is always equal to zero.  This is what it means for the plane to be the solution set of <m>Ax=0</m>.</caption>
+          <caption>Interactive picture of the solution set of <m>Ax=0</m>.</caption>
           <interactive
               iframe="iframes/Axequalsb-if.html?lock=true&amp;closed=true&amp;x=0,0,0"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive demo showing that the solution set of Ax equals 0 is confined to a plane
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
             <instructions>
               <p>
-                
+                Drag <m>x</m> along the violet plane to see that the product <m>Ax</m> is always equal to zero.  This is what it means for the plane to be the solution set of <m>Ax=0</m>
               </p>
             </instructions>
           </interactive>
@@ -495,7 +474,7 @@ x_3
       </solution>
     </example>
 
-    <p>Since there were <em>three</em> variables in the above <xref ref="solnsets-eg-plane"/>, the solution set is a subset of <m>\R^3</m>.  Since <em>two</em> of the variables were free, the solution set is a <em>plane</em>.</p>
+    <p>Since there were <em>three</em> variables in <xref ref="solnsets-eg-plane"/>, the solution set is a subset of <m>\R^3</m>.  Since <em>two</em> of the variables were free, the solution set is a <em>plane</em>.</p>
 
     <p>
       There is a natural question to ask here: is it possible to write the solution to a homogeneous matrix equation using fewer vectors than the one given in the above recipe?  We will see in <xref ref="param-vect-form-lin-ind"/> that the answer is <em>no</em>: the vectors from the recipe are always linearly independent, which means that there is no way to write the solution with fewer vectors.
@@ -509,7 +488,7 @@ x_3
     There is a natural relationship between the number of free variables and the <q>size</q> of the solution set, as follows.
     </p>
 
-    <assemblage xml:id="soln-sets-dim-hom"><title>Dimension of the solution set</title>
+    <assemblage xml:id="soln-sets-dim-hom"><title>Dimension of the Solution Set</title>
     <idx><h>Line</h><h>dimension-1 solution set</h></idx>
     <idx><h>Plane</h><h>dimension-2 solution set</h></idx>
     <idx><h>Space</h><h>dimension-3 solution set</h></idx>
@@ -534,7 +513,7 @@ x_3
     </p>
 
     <example xml:id="solnsets-eg-line2">
-      <title>The solution set is a line</title>
+      <title>The Solution Set is a Line</title>
       <statement>
         <p>What is the solution set of <m>Ax=b</m>, where
         <md>
@@ -594,13 +573,17 @@ x_2
 </md>.
         Here is a picture of the the solution set:
         </p>
-<image width="60%">
+<image width="90%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+  Two parallel lines in the plane, one through the origin representing the solution set of Ax=0 and one shifted representing the solution set of Ax=b
 </shortdescription>
 <description>
 <p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+The parallel lines <m>Ax=0</m> (through the origin) and <m>Ax=b</m> (not passing through the origin) are shown.
+    A vector <m>-3\choose 0</m> extends from the origin on <m>Ax=0</m> to a
+    point on <m>Ax=b</m>, illustrating a particular solution
+    that translates the solution set of the homogeneous equation
+    to the solution set of <m>Ax=b</m>.
 </p>
 </description>
 <latex-image><![CDATA[
@@ -613,7 +596,7 @@ x_2
   \draw[seq4] (-6,-1) -- node[pos=.7,above left=1pt,whitebg] {$Ax=b$} (6,3);
   \point (a) at (-3,0);
   \draw[vector, seq1] (a) -- (0,1);
-  \draw[->, vector, seq3] (0,0) -- node[pos=.3,above] {$p$} (a);
+  \draw[->, vector, seq3] (0,0) -- node[pos=.3,above] {${-3\choose 0}$} (a);
   \point at (0,0);
 \end{tikzpicture}
               ]]></latex-image>
@@ -624,7 +607,7 @@ x_2
           <interactive
               iframe="iframes/Axequalsb-if.html?x=-3,0&amp;mat=1,-3:2,-6&amp;lock=true&amp;closed=true"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
               <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
             </shortdescription>
@@ -846,7 +829,7 @@ x_3
           <interactive
               iframe="iframes/Axequalsb-if.html?lock=true&amp;closed=true&amp;range1=3&amp;x=1,0,0"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
               <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
             </shortdescription>
@@ -1065,7 +1048,7 @@ x_3
         <interactive
             iframe="iframes/Axequalsb-if.html?mat=1,3:2,6&amp;x=1,1"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
             <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
           </shortdescription>
@@ -1092,7 +1075,7 @@ x_3
         <interactive
             iframe="iframes/Axequalsb-if.html"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
             <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
           </shortdescription>
@@ -1119,7 +1102,7 @@ x_3
         <interactive
             iframe="iframes/Axequalsb-if.html?mat=1,0,-1:0,1,1:1,1,0"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
             <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
           </shortdescription>

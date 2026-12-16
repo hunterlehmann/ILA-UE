@@ -26,7 +26,7 @@ the license is included in gfdl.xml.
 
     <p>There is one possibility for the row reduced form of a matrix that we did not see in <xref ref="sec-row-reduction" text="type-global"/>.</p>
 
-    <observation xml:id="row-reduction-eg-free">
+    <warning xml:id="row-reduction-eg-free">
       <title>A System with a Free Variable</title>
       <p>Consider the linear system
       <md>
@@ -125,9 +125,12 @@ z \amp {}={} \amp z \amp {}
           <p>Move the slider to change <m>z</m>.</p></instructions>
         </interactive>
       </figure>
-    </observation>
+    </warning>
 
     <assemblage xml:id="finding-actual-soln">
+      <title>Finding Specific Solutions</title>
+      
+      
       <p>Given the parametric form for the solution to a linear system, we can obtain specific solutions by replacing the free variables with any specific real numbers.  For instance, setting <m>z=0</m> in the last example gives the solution <m>(x,y,z)=(1,-1,0)</m>, and setting <m>z=1</m> gives the solution <m>(x,y,z)=(-4,-3,1)</m>.</p>
     </assemblage>
 
