@@ -50,15 +50,10 @@ the license is included in gfdl.xml.
     </ul>
     The set of all possible output vectors are the vectors <m>b</m> such that <m>Ax=b</m> has some solution; this is the same as the column space of <m>A</m> by <xref ref="matrixeq-spans-consistency"/>.
     </p>
-<image width="60%">
+<image width="90%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Mapping a point x in Rn to a point Ax in the column space of A inside Rm
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
 \begin{tikzpicture}[thin border nodes]
   \path[use as bounding box] (-3,-5.5) -- (15,3);
@@ -109,25 +104,19 @@ the license is included in gfdl.xml.
 </image>
 
   <question>
-    <title>A <m>2\times 3</m> matrix</title>
+    <title>A <m>2\times 3</m> Matrix</title>
     <figure>
       <caption>A picture of a <m>2\times 3</m> matrix, regarded as a function.  The input vector is <m>x</m>, which is a vector in <m>\R^3</m>, and the output vector is <m>b=Ax</m>, which is a vector in <m>\R^2</m>.  The violet line on the right is the column space; as you vary <m>x</m>, the output <m>b</m> is constrained to lie on this line.</caption>
       <interactive
           iframe="iframes/Axequalsb-if.html?show=false"
           width="90%"
-          aspect="4:3">
+          aspect="4:4">
         <shortdescription>
-          <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+          Interactive to explore how a 2 by 3 matrix acts as a function
         </shortdescription>
-        <description>
-          <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-          <p>
-            
-          </p>
-        </description>
         <instructions>
           <p>
-            
+            Move <m>x</m> to see how the function output <m>Ax</m> changes.
           </p>
         </instructions>
       </interactive>
@@ -135,25 +124,19 @@ the license is included in gfdl.xml.
   </question>
 
   <question>
-    <title>A <m>3\times 2</m> matrix</title>
+    <title>A <m>3\times 2</m> Matrix</title>
     <figure>
       <caption>A picture of a <m>3\times 2</m> matrix, regarded as a function.  The input vector is <m>x</m>, which is a vector in <m>\R^2</m>, and the output vector is <m>b=Ax</m>, which is a vector in <m>\R^3</m>.  The violet plane on the right is the column space; as you vary <m>x</m>, the output <m>b</m> is constrained to lie on this plane.</caption>
       <interactive
           iframe="iframes/Axequalsb-if.html?mat=1,0:0,1:1,0&amp;range2=5&amp;closed=true&amp;show=false"
           width="90%"
-          aspect="4:3">
+          aspect="4:4">
         <shortdescription>
-          <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+          Interactive to explore how a 3 by 2 matrix acts as a function
         </shortdescription>
-        <description>
-          <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-          <p>
-            
-          </p>
-        </description>
         <instructions>
           <p>
-            
+            Move <m>x</m> to see how the function output <m>Ax</m> changes.
           </p>
         </instructions>
       </interactive>
@@ -161,7 +144,7 @@ the license is included in gfdl.xml.
   </question>
 
   <example xml:id="matrix-trans-eg-projection">
-    <title>Projection onto the <m>xy</m>-plane</title>
+    <title>Projection Onto the <m>xy</m>-Plane</title>
     <idx><h>Projection</h><see>Orthogonal projection</see></idx>
     <idx><h>Orthogonal projection</h><h>onto the <m>xy</m>-plane</h></idx>
     <statement>
@@ -198,15 +181,10 @@ y \\
 </md>.
         Multiplication by <m>A</m> simply sets the <m>z</m>-coordinate equal to zero: it <em>projects vertically onto the <m>xy</m>-plane</em>.
         </p>
-<image width="60%">
+<image width="90%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Five points above and below the xy plane which are projected vertically onto it.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
 \begin{tikzpicture}[myxyz]
   \begin{scope}[arrows={|[width=4pt]->[width=4pt]}, shorten=4pt]
@@ -236,23 +214,17 @@ y \\
         </latex-image>
 </image>
       <figure>
-        <caption>Multiplication by the matrix <m>A</m> projects a vector onto the <m>xy</m>-plane.  Move the input vector <m>x</m> to see how the output vector <m>b</m> changes.</caption>
+        <caption>Multiplication by the matrix <m>A</m> projects a vector onto the <m>xy</m>-plane.</caption>
         <interactive
             iframe="iframes/Axequalsb-if.html?mat=1,0,0:0,1,0:0,0,0&amp;range2=5&amp;closed=true"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo to see how the matrix A projects points onto the xy plane.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Move the input vector <m>x</m> to see how the output vector <m>b</m> changes.
             </p>
           </instructions>
         </interactive>
@@ -291,8 +263,12 @@ y
 \end{pmatrix}</mrow>
 </md>.
         Multiplication by <m>A</m> negates the <m>x</m>-coordinate: it <em>reflects over the <m>y</m>-axis</em>.
-        <latex-code>
-\def\theo{\includegraphics[width=4cm]{theo2.jpg}}
+      </p>
+        <image>
+          <shortdescription>A picture of a toddler is reflected over the y axis</shortdescription>
+          <latex-image>
+\def\theo{\includegraphics[width=4cm]{
+  external/images/theo2.jpg}}
 \begin{tikzpicture}
   \node (theo1) at (0,0,0) {\theo};
   \draw[->,opacity=.3] (-1.8,0) -- (1.8,0);
@@ -307,8 +283,7 @@ y
   \draw[->] (theo1.20)
     to[out=20,in=160] node[midway,above] {$b=Ax$} (theo2.20);
 \end{tikzpicture}
-        </latex-code>
-      </p>
+        </latex-image></image>
       <figure>
         <caption>Multiplication by the matrix <m>A</m> reflects over the <m>y</m>-axis.  Move the input vector <m>x</m> to see how the output vector <m>b</m> changes.</caption>
         <interactive
@@ -372,7 +347,7 @@ y
 </md>.
         Multiplication by <m>A</m> is the same as scalar multiplication by <m>1.5</m>: it <em>scales</em> or <em>dilates</em> the plane by a factor of <m>1.5</m>.
         <latex-code>
-\def\theo{\includegraphics[width=3.5cm]{theo3.jpg}}
+\def\theo{\includegraphics[width=3.5cm]{external/images/theo3.jpg}}
 \begin{tikzpicture}
   \node (theo1) at (0,0,0) {\theo};
   \draw[->,opacity=.6] (-1.3,0) -- (1.3,0);
@@ -446,7 +421,7 @@ y
 </md>.
         Multiplication by <m>A</m> does not change the input vector at all: it is the <em>identity transformation which does nothing</em>.
         <latex-code>
-\def\theo{\includegraphics[width=4cm]{theo11.jpg}}
+\def\theo{\includegraphics[width=4cm]{external/images/theo11.jpg}}
 \begin{tikzpicture}
   \node (theo1) at (0,0,0) {\theo};
   \draw[->,opacity=.6] (-1.3,0) -- (1.3,0);
@@ -574,7 +549,7 @@ x
         </latex-code>
         Multiplication by <m>A</m> is <em>counterclockwise rotation by <m>90^\circ</m></em>.
         <latex-code>
-\def\theo{\includegraphics[width=4cm]{theo8.jpg}}
+\def\theo{\includegraphics[width=4cm]{external/images/theo8.jpg}}
 \begin{tikzpicture}
   \node (theo1) at (0,0,0) {\theo};
   \draw[->,opacity=.6] (-1.3,0) -- (1.3,0);

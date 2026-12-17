@@ -9,7 +9,7 @@
             <stringparams html.css.extra="external/css/highlight-math.css"/>
         </target>
         <target name="1553-web" format="html" publication="publication-1553.ptx" output-dir="1553-web" deploy-dir="1553"/>
-        <target name="test" format="html" divisions="sec-rank-thm" publication="publication-master.ptx" output-dir="div-test">
+        <target name="test" format="html" divisions="sec-matrix-transformations" publication="publication-master.ptx" output-dir="div-test">
            <stringparams html.css.extra="external/css/highlight-math.css"/>
            </target>
         <target name="print" format="pdf" publication="publication-master.ptx" latex-source="yes"/>
