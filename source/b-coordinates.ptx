@@ -53,7 +53,7 @@ the license is included in gfdl.xml.
     </proof>
   </fact>
 
-  <observation>
+  <convention>
     <p>
       Consider the standard basis of <m>\R^3</m> from <xref ref="dimension-eg-Rn"/>:
       <md>
@@ -71,39 +71,40 @@ the license is included in gfdl.xml.
 1
 \end{pmatrix}</mrow>
 </md>.
-      According to the above <xref ref="dimension-unique-coeff"/>, every vector in <m>\R^3</m> can be written as a linear combination of <m>e_1,e_2,e_3</m>, with unique coefficients.  For example,
+      According to <xref ref="dimension-unique-coeff"/>, every vector in <m>\R^3</m> can be written as a linear combination of <m>e_1,e_2,e_3</m>, with unique coefficients.  For example,
       <md>
 <mrow>v = \begin{pmatrix}
-\color{seq1}3 \\
-\color{seq2}5 \\
-\color{seq3}{-2}
+\mh{3}\\
+\mhb{5} \\
+\mhp{-2}
 \end{pmatrix}
-      = \textcolor{seq1}{3}\begin{pmatrix}
+      = \mh{3}\begin{pmatrix}
 1 \\
 0 \\
 0
-\end{pmatrix} + \textcolor{seq2}{5}\begin{pmatrix}
+\end{pmatrix} + \mhb{5}\begin{pmatrix}
 0 \\
 1 \\
 0
 \end{pmatrix}
-      \textcolor{seq3}{{}- 2}\begin{pmatrix}
+      \mhp{- 2}\begin{pmatrix}
 0 \\
 0 \\
 1
 \end{pmatrix}
-      = \textcolor{seq1}{3}e_1 + \textcolor{seq2}{5}e_2
-      \textcolor{seq3}{{}- 2}e_3</mrow>
+      = \mh{3}e_1 + \mhb{5}e_2
+      \mhp{- 2}e_3</mrow>
 </md>.
       In this case, <em>the coordinates of <m>v</m> are exactly the coefficients of <m>e_1,e_2,e_3</m>.</em>
     </p>
-  </observation>
+  </convention>
 
   <p>
     What exactly are coordinates, anyway?  One way to think of coordinates is that they give directions for how to get to a certain point from the origin.  In the above example, the linear combination <m>3e_1+5e_2-2e_3</m> can be thought of as the following list of instructions: start at the origin, travel <m>3</m> units north, then travel <m>5</m> units east, then <m>2</m> units down.
   </p>
 
   <definition xml:id="dimension-defn-Bcoords">
+    <title><m>\cB</m>-Coordinates</title>
     <idx><h><m>\cB</m>-coordinates</h><h>definition of</h></idx>
     <statement>
       <p>
@@ -149,12 +150,12 @@ c_m
   <assemblage>
     <idx><h><m>\cB</m>-coordinates</h><h>labeling points</h></idx>
     <p>
-      The above <xref ref="dimension-defn-Bcoords"/> gives a way of using <m>\R^m</m> to <em>label</em> the points of a subspace of dimension <m>m</m>: a point is simply labeled by its <m>\cB</m>-coordinate vector.  For instance, if we choose a basis for a plane, we can label the points of that plane with the points of <m>\R^2</m>.
+      <xref ref="dimension-defn-Bcoords"/> gives a way of using <m>\R^m</m> to <em>label</em> the points of a subspace of dimension <m>m</m>: a point is simply labeled by its <m>\cB</m>-coordinate vector.  For instance, if we choose a basis for a plane, we can label the points of that plane with the points of <m>\R^2</m>.
     </p>
   </assemblage>
 
   <example>
-    <title>A nonstandard coordinate system on <m>\R^2</m></title>
+    <title>A Non-Standard Coordinate System on <m>\R^2</m></title>
     <statement>
       <p>
         Define
@@ -179,7 +180,7 @@ c_m
       <p>
         <ol>
           <li><p>
-            By the <xref ref="basis-theorem"/>, any two linearly independent vectors form a basis for <m>\R^2</m>.  Clearly <m>v_1,v_2</m> are not multiples of each other, so they are linearly independent.
+            By the <xref ref="basis-theorem" text="title"/>, any two linearly independent vectors form a basis for <m>\R^2</m>.  Clearly <m>v_1,v_2</m> are not multiples of each other, so they are linearly independent.
           </p></li>
           <li><p>
             To say <m>[w]_\cB={1\choose 2}</m> means that <m>1</m> is the <m>v_1</m>-coordinate of <m>w</m>, and that <m>2</m> is the <m>v_2</m>-coordinate:
@@ -213,56 +214,50 @@ c_m
             <m>[v]_\cB = {4\choose1}.</m>
           </p></li>
         </ol>
-        In the following picture, we indicate the coordinate system defined by <m>\cB</m> by drawing lines parallel to the <q><m>v_1</m>-axis</q> and <q><m>v_2</m>-axis</q>.  Using this grid it is easy to see that the <m>\cB</m>-coordinates of <m>v</m> are <m>{5\choose 1}</m>, and that the <m>\cB</m>-coordinates of <m>w</m> are <m>{1\choose 2}</m>.
+        In the following picture, we indicate the coordinate system defined by <m>\cB</m> by drawing lines parallel to the <q><m>v_1</m>-axis</q> and <q><m>v_2</m>-axis</q>.  Using this grid it is easy to see that the <m>\cB</m>-coordinates of <m>v</m> are <m>{4\choose 1}</m>, and that the <m>\cB</m>-coordinates of <m>w</m> are <m>{1\choose 2}</m>.
         </p>
 <image width="60%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Diagonal grid with vectors v1 and v2 along the grid at the origin and two marked points v and w.
 </shortdescription>
 <description>
 <p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+A grid in the <m>v_1,v_2</m> coordinate system, with the vectors <m>v_1</m> and <m>v_2</m> drawn at the origin 1 unit along the grid in their respective directions.  The point <m>v</m> lies <m>4</m> units in the <m>v_1</m> direction and <m>1</m> unit in the <m>v_2</m> direction from the origin.  The point <m>w</m> lies <m>1</m> unit in the <m>v_1</m> direction and <m>2</m> units in the <m>v_2</m> direction from the origin.
 </p>
 </description>
-<latex-image>
-\begin{tikzpicture}[scale=.7, thin border nodes]
-
-  \draw (-6, -6) rectangle (6, 6);
-  \clip (-6, -6) rectangle (6, 6);
-
-  \draw[scale={sqrt(2)}, rotate=45, help lines] (-7, -7) grid (7, 7);
-  \draw[vector, seq-blue] (0, 0) to["$v_1$" above left] (1, 1);
-  \draw[vector, seq-green] (0, 0) to["$v_2$" below left] (1, -1);
-
-  \point[seq-red, "$w$" {above,text=seq-red}] at (3, -1);
-  \point[seq-orange, "$v$" {above,text=seq-orange}] at (5, 3);
-
-  \point at (0, 0);
-
-\end{tikzpicture}
-        </latex-image>
+<prefigure xmlns="https://prefigure.org" label="prefig-bcoords-first-ex">
+    <diagram dimensions="(300,300)" margins="(1,1,1,1)">
+        <coordinates bbox="(-6,-6,6,6)">
+            <rectangle center="(0,0)" dimensions="(12,12)" stroke="lightgray"/>
+            <grid spacings="((-6,1,6),(-6,1,6))" basis="(1,1),(1,-1)" stroke="lightgray"/>
+            <point p="(5,3)" size="5" fill="red" stroke="red"/>
+            <label anchor="(5,3)" color="red" offset="(0,5)" alignment="north"><m>v</m></label>
+            <point p="(3,-1)" size="5" fill="red" stroke="red"/>
+            <label anchor="(3,-1)" color="red" offset="(0,5)" alignment="north"><m>w</m></label>
+            <line endpoints="((0,0), (1,1))" stroke="blue" thickness="3" arrows="1"/>
+            <label anchor="(0.5,0.5)" color="blue"  alignment="northwest"><m>v_1</m></label>
+            <line endpoints="((0,0), (1,-1))" stroke="green" thickness="3" arrows="1"/>
+            <label anchor="(0.5,-0.5)" color="green"  alignment="southwest"><m>v_2</m></label>
+            <point p="(0,0)" size="5" fill="black"/>
+        </coordinates>
+    </diagram>
+</prefigure>
 </image>
 <p>
         This picture could be the grid of streets in <url href="https://www.google.com/maps/place/Palo+Alto,+CA/@37.4387098,-122.1548738,15.75z/data=!4m5!3m4!1s0x808fb07b9dba1c39:0xe1ff55235f576cf!8m2!3d37.4418834!4d-122.1430195?hl=en">Palo Alto, California</url>.  Residents of Palo Alto refer to northwest as <q>north</q> and to northeast as <q>east</q>.  There is a reason for this: the old road to San Francisco is called El Camino Real, and that road runs from the southeast to the northwest in Palo Alto.  So when a Palo Alto resident says <q>go south two blocks and east one block</q>, they are giving directions from the origin to the Whole Foods at <m>w</m>.
       </p>
       <figure>
-        <caption>A picture of the basis <m>\cB = \{v_1,v_2\}</m> of <m>\R^2</m>.  The grid indicates the coordinate system defined by the basis <m>\cB</m>; one set of lines measures the <m>v_1</m>-coordinate, and the other set measures the <m>v_2</m>-coordinate.  Use the sliders to find the <m>\cB</m>-coordinates of <m>w</m>.</caption>
+        <caption>A picture of the basis <m>\cB = \{v_1,v_2\}</m> of <m>\R^2</m>.  The grid indicates the coordinate system defined by the basis <m>\cB</m>; one set of lines measures the <m>v_1</m>-coordinate, and the other set measures the <m>v_2</m>-coordinate.  </caption>
         <interactive
             iframe="iframes/spans-if.html?v1=1,1&amp;v2=1,-1&amp;target=3,-1&amp;range=6&amp;&amp;tlabel=w"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo to explore the v1, v2 basis for R2
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Use the sliders to find the <m>\cB</m>-coordinates of <m>w</m>.
             </p>
           </instructions>
         </interactive>
@@ -270,7 +265,7 @@ c_m
     </solution>
   </example>
 
-  <observation>
+  <convention>
     <idx><h><m>\cB</m>-coordinates</h><h>nonstandard grid</h></idx>
     <p>
       Let
@@ -287,15 +282,10 @@ c_m
 </md>.
       These form a basis <m>\cB</m> for a plane <m>V = \Span\{v_1,v_2\}</m> in <m>\R^3</m>.  We indicate the coordinate system defined by <m>\cB</m> by drawing lines parallel to the <q><m>v_1</m>-axis</q> and <q><m>v_2</m>-axis</q>:
       </p>
-<image width="60%">
+<image width="50%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Plane spanned by v1 and v2 with four points u1 to u4 marked
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
   \begin{tikzpicture}[myxyz, z={(0cm,1.2cm)}, thin border nodes]
     \useasboundingbox[resetxy] (-3,-3) rectangle (3,2.3);
@@ -312,10 +302,10 @@ c_m
     \end{scope}
 
     \begin{scope}[x=($.5*(X)$), y=($.5*(Y)$), every label/.append style={fill=none}]
-      \point[minimum size=1.5mm, seq1, "$u_1$" {seq1, xshift=-2mm}] at (1,1);
+      \point[minimum size=1.5mm, seq5, "$u_1$" {seq5, xshift=-2mm}] at (1,1);
       \point[minimum size=1.5mm, seq2, "$u_2$" {seq2, right}] at (-1,.5);
       \point[minimum size=1.5mm, seq3, "$u_3$" seq3] at (1.5,-.5);
-      \point[minimum size=1.5mm, seq5, "$u_4$" {seq5, right}] at (0,1.5);
+      \point[minimum size=1.5mm, seq4, "$u_4$" {seq4, right}] at (0,1.5);
     \end{scope}
 
     \draw[vector] (0,0,0) to["$v_1$"'] ($.5*(X)$);
@@ -329,20 +319,20 @@ c_m
 </image>
 <p>
       We can see from the picture that the <m>v_1</m>-coordinate of <m>\mh{u_1}</m> is equal to <m>1</m>, as is the <m>v_2</m>-coordinate, so
-      <m>[\textcolor{seq1}{u_1}]_\cB = {1\choose 1}.</m>
+      <m>[\mh{u_1}]_\cB = {1\choose 1}.</m>
       Similarly, we have
       <md>
-<mrow>[\textcolor{seq2}{u_2}]_\cB
+<mrow>[\mhb{u_2}]_\cB
         = \begin{pmatrix}
 -1 \\
 \frac 12
 \end{pmatrix}\qquad
-        [\textcolor{seq3}{u_3}]_\cB
+        [\mhg{u_3}]_\cB
         = \begin{pmatrix}
 \frac 32 \\
 -\frac 12
 \end{pmatrix}\qquad
-        [\textcolor{seq5}{u_4}]_\cB
+        [\mhp{u_4}]_\cB
         = \begin{pmatrix}
 0 \\
 \frac 32
@@ -350,32 +340,26 @@ c_m
 </md>.
     </p>
     <figure xml:id="dimension-coordinates">
-      <caption>Left: the <m>\cB</m>-coordinates of a vector <m>x</m>.  Right: the vector <m>x</m>.  The violet grid on the right is a picture of the coordinate system defined by the basis <m>\cB</m>; one set of lines measures the <m>v_1</m>-coordinate, and the other set measures the <m>v_2</m>-coordinate.  Drag the heads of the vectors <m>x</m> and <m>[x]_\cB</m> to understand the correspondence between <m>x</m> and its <m>\cB</m>-coordinate vector.
+      <caption>Left: the <m>\cB</m>-coordinates of a vector <m>x</m>.  Right: the vector <m>x</m>.  The violet grid on the right is a picture of the coordinate system defined by the basis <m>\cB</m>; one set of lines measures the <m>v_1</m>-coordinate, and the other set measures the <m>v_2</m>-coordinate.  
       </caption>
       <interactive
           iframe="iframes/Axequalsb-if.html?captions=basis&amp;mat=2,1:-1,0:1,-1&amp;range2=5"
           width="90%"
-          aspect="4:3">
+          aspect="4:4">
         <shortdescription>
-          <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+          Interactive demo to explore B coordinates.
         </shortdescription>
-        <description>
-          <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-          <p>
-            
-          </p>
-        </description>
         <instructions>
           <p>
-            
+            Drag the heads of the vectors <m>x</m> and <m>[x]_\cB</m> to understand the correspondence between <m>x</m> and its <m>\cB</m>-coordinate vector.
           </p>
         </instructions>
       </interactive>
     </figure>
-  </observation>
+  </convention>
 
   <example>
-    <title>A coordinate system on a plane</title>
+    <title>A Coordinate System on a Plane</title>
     <statement>
       <p>
         Define
@@ -449,23 +433,17 @@ c_m
         </ol>
       </p>
       <figure xml:id="dimension-coordinates-1">
-        <caption>A picture of the plane <m>V</m> and the basis <m>\cB = \{v_1,v_2\}</m>.  The violet grid is a picture of the coordinate system defined by the basis <m>\cB</m>; one set of lines measures the <m>v_1</m>-coordinate, and the other set measures the <m>v_2</m>-coordinate.  Use the sliders to find the <m>\cB</m>-coordinates of <m>v</m>.</caption>
+        <caption>A picture of the plane <m>V</m> and the basis <m>\cB = \{v_1,v_2\}</m>.  The violet grid is a picture of the coordinate system defined by the basis <m>\cB</m>; one set of lines measures the <m>v_1</m>-coordinate, and the other set measures the <m>v_2</m>-coordinate. </caption>
         <interactive
             iframe="iframes/spans-if.html?v1=1,0,1&amp;v2=1,1,1&amp;target=5,3,5&amp;range=6&amp;camera=-3,0,2&amp;tlabel=v"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo to explore graphically finding B coordinates in a plane in 3 space.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+               Use the sliders to find the <m>\cB</m>-coordinates of <m>v</m>.
             </p>
           </instructions>
         </interactive>
@@ -474,7 +452,7 @@ c_m
   </example>
 
   <example>
-    <title>A coordinate system on another plane</title>
+    <title>A Coordinate System on Another Plane</title>
     <statement>
       <p>Define
       <md>
@@ -543,23 +521,17 @@ c_m
         </ol>
       </p>
       <figure xml:id="dimension-coordinates-2">
-        <caption>A picture of the plane <m>V</m> and the basis <m>\cB = \{v_1,v_2\}</m>.  The violet grid is a picture of the coordinate system defined by the basis <m>\cB</m>; one set of lines measures the <m>v_1</m>-coordinate, and the other set measures the <m>v_2</m>-coordinate.  Use the sliders to find the <m>\cB</m>-coordinates of <m>x</m>.</caption>
+        <caption>A picture of the plane <m>V</m> and the basis <m>\cB = \{v_1,v_2\}</m>.  The violet grid is a picture of the coordinate system defined by the basis <m>\cB</m>; one set of lines measures the <m>v_1</m>-coordinate, and the other set measures the <m>v_2</m>-coordinate.  </caption>
         <interactive
             iframe="iframes/spans-if.html?v1=2,3,2&amp;v2=-1,1,1&amp;target=4,11,8&amp;tlabel=x&amp;range=12&amp;camera=.5,-3,2&amp;tlabel=x"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo to explore graphically finding the B coordinates of a point in a plane.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Use the sliders to find the <m>\cB</m>-coordinates of <m>x</m>.
             </p>
           </instructions>
         </interactive>
@@ -567,8 +539,8 @@ c_m
     </solution>
   </example>
 
-  <assemblage>
-    <title>Recipes: <m>\cB</m>-coordinates</title>
+  <algorithm>
+    <title><m>\cB</m>-coordinates</title>
     <idx><h><m>\cB</m>-coordinates</h><h>computing</h><h>row reduction</h></idx>
     <p>
       If <m>\cB = \{v_1,v_2,\ldots,v_m\}</m> is a basis for a subspace <m>V</m> and <m>x</m> is in <m>V</m>, then
@@ -588,15 +560,15 @@ c_m
       in the unknowns <m>c_1,c_2,\ldots,c_m</m>.  This generally means row reducing the augmented matrix
       <md>
 <mrow>\left(\begin{array}{cccc|c}
-| \amp | \amp | \amp | \\
+| \amp | \amp \amp | \amp | \\
 v_1 \amp v_2 \amp \cdots \amp v_m \amp x \\
-| \amp | \amp | \amp |
+| \amp | \amp \amp | \amp |
 \end{array}\right)</mrow>
 </md>.
     </p>
-  </assemblage>
+  </algorithm>
 
-  <remark>
+  <problem>
     <p>
       Let <m>\cB = \{v_1,v_2,\ldots,v_m\}</m> be a basis of a subspace <m>V</m>.
       Finding the <m>\cB</m>-coordinates of a vector <m>x</m> means solving the vector equation
@@ -605,6 +577,6 @@ v_1 \amp v_2 \amp \cdots \amp v_m \amp x \\
 </md>.
       If <m>x</m> is <em>not</em> in <m>V</m>, then this equation has no solution, as <m>x</m> is not in <m>V = \Span\{v_1,v_2,\ldots,v_m\}</m>.  In other words, the above equation is <em>inconsistent</em> when <m>x</m> is not in <m>V</m>.
     </p>
-  </remark>
+  </problem>
 
 </section>
