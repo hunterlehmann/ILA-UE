@@ -349,7 +349,7 @@ the license is included in gfdl.xml.
       </latex-image></image>
     </example>
 
-    <example>
+    <example xml:id="ex-qrcode-intro">
       <title>QR Codes</title>
       <idx><h>QR codes</h></idx>
       <p>

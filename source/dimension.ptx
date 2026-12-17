@@ -57,6 +57,8 @@ the license is included in gfdl.xml.
     <p>We leave it as an exercise to prove that any two bases have the same number of vectors; one might want to wait until after learning the invertible matrix theorem in <xref ref="sec-matrix-inverses" text="type-global"/>.</p>
 
     <definition xml:id="dimension-defn-dimension">
+      <title>Dimension</title>      
+      
       <idx><h>Dimension</h><h>definition of</h></idx>
       <notation><usage><m>\dim V</m></usage><description>Dimension of a subspace</description></notation>
       <statement>

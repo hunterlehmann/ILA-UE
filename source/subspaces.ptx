@@ -30,13 +30,8 @@ the license is included in gfdl.xml.
       </p>
 <image width="60%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+The subspace of R3 defined by x+3y+z=0 is a plane.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[myxyz, z={(0cm,0.8cm)}, scale=.75]
   \def\v{(2,-1,1)}
@@ -65,6 +60,7 @@ the license is included in gfdl.xml.
     <title>Subspaces: Definition and Examples</title>
 
     <definition>
+      <title>Subset</title>
       <idx><h>Subset</h><h>definition of</h></idx>
       <statement>
         <p>A <term>subset</term> of <m>\R^n</m> is any collection of points of <m>\R^n</m>.</p>
@@ -80,10 +76,11 @@ the license is included in gfdl.xml.
     </p>
 
     <p>
-      Above we expressed <m>C</m> in <xref ref="set-builder-notation" text="title">set builder notation</xref>: in English, it reads <q><m>C</m> is the set of all ordered pairs <m>(x,y)</m> in <m>\R^2</m> such that <m>x^2+y^2=1</m>.</q>
+      Above we expressed <m>C</m> in <xref ref="set-builder-notation" text="title"/>: in English, it reads <q><m>C</m> is the set of all ordered pairs <m>(x,y)</m> in <m>\R^2</m> such that <m>x^2+y^2=1</m>.</q>
     </p>
 
     <definition xml:id="subspaces-defn-of">
+      <title>Subspace</title>
       <idx><h>Subspace</h><h>definition of</h></idx>
       <statement>
         <p>
@@ -106,35 +103,30 @@ the license is included in gfdl.xml.
     If you choose enough vectors, then eventually their span will fill up <m>V</m>, so we already see that a <em>subspace is a span</em>.  See <xref ref="subspaces-spans-are-subspaces"/> below for a precise statement.
     </p>
 
-    <remark>
+    <problem>
       <p>Suppose that <m>V</m> is a non-empty subset of <m>\R^n</m> that satisfies properties 2 and 3.  Let <m>v</m> be any vector in <m>V</m>.  Then <m>0v = 0</m> is in <m>V</m> by the third property, so <m>V</m> automatically satisfies property 1.  It follows that the only subset of <m>\R^n</m> that satisfies properties 2 and 3 but <em>not</em> property 1 is the empty subset <m>\{\}</m>.  This is why we call the first property <q>non-emptiness</q>.
       </p>
-    </remark>
+    </problem>
 
-    <observation>
+    <convention>
       <idx><h>Real <m>n</m>-space</h><h>as a subspace of itself</h></idx>
       <idx><h>Subspace</h><h>real <m>n</m>-space</h></idx>
       <p>The set <m>\R^n</m> is a subspace of itself: indeed, it contains zero, and is closed under addition and scalar multiplication.</p>
-    </observation>
+    </convention>
 
-    <observation>
+    <convention>
       <idx><h>Subspace</h><h>zero</h></idx>
       <p>The set <m>\{0\}</m> containing only the zero vector is a subspace of <m>\R^n</m>: it contains zero, and if you add zero to itself or multiply it by a scalar, you always get zero.</p>
-    </observation>
+    </convention>
 
     <example>
-      <title>A line through the origin</title>
+      <title>A Line Through the Origin</title>
       <p>A line <m>L</m> through the origin is a subspace.
       </p>
-<image width="60%">
+<image width="50%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A line L through the origin with a vector along it.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
   \begin{tikzpicture}
     \draw[seq4] (-3,-1) -- (3,1);
@@ -150,18 +142,13 @@ the license is included in gfdl.xml.
     </example>
 
     <example>
-      <title>A plane through the origin</title>
+      <title>A Plane Through the Origin</title>
       <p>A plane <m>P</m> through the origin is a subspace.
       </p>
 <image width="60%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A plane P through the origin with two spanning vectors inside it.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
   \begin{tikzpicture}[myxyz]
     \def\v{(-1,2,1)}
@@ -189,18 +176,13 @@ the license is included in gfdl.xml.
     </example>
 
     <example>
-      <title>Non-example (A line not containing the origin)</title>
+      <title>Non-Example (A Line Not Containing the Origin)</title>
         <p>A line <m>L</m> (or any other subset) that does not contain the origin is not a subspace.  It fails the first defining property: <em>every subspace contains the origin</em> by definition.
         </p>
-<image width="60%">
+<image width="50%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A line away from the origin
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
   \begin{tikzpicture}
     \draw[seq4] (-3,-1) -- (3,1);
@@ -212,18 +194,13 @@ the license is included in gfdl.xml.
     </example>
 
     <example>
-      <title>Non-example (A circle)</title>
+      <title>Non-Example (A Circle)</title>
         <p>The unit circle <m>C</m> is not a subspace.  It fails all three defining properties: it does not contain the origin, it is not closed under addition, and it is not closed under scalar multiplication.  In the picture, one red vector is the sum of the two black vectors (which are contained in <m>C</m>), and the other is a scalar multiple of a black vector.
         </p>
-<image width="60%">
+<image width="30%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A unit circle with two vectors in the x and y directions in black and two red vectors: one at 45 degrees extending beyond the circle, and one in the x direction extending beyond the circle.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
   \begin{tikzpicture}
     \draw[seq4] (0,0) circle [radius=2cm];
@@ -239,18 +216,13 @@ the license is included in gfdl.xml.
     </example>
 
     <example>
-      <title>Non-example (The first quadrant)</title>
+      <title>Non-Example (The First Quadrant)</title>
         <p>The first quadrant in <m>\R^2</m> is not a subspace.  It contains the origin and is closed under addition, but it is not closed under scalar multiplication (by negative numbers).
         </p>
-<image width="60%">
+<image width="30%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+R2 with the first quadrant shaded.  A vector in the quadrant is shown in black, and a red vector is shown in the opposite direction outside the quadrant.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
   \begin{tikzpicture}
     \fill[seq4!20] (0,0) rectangle (2,2);
@@ -265,18 +237,13 @@ the license is included in gfdl.xml.
     </example>
 
     <example>
-      <title>Non-example (A line union a plane)</title>
+      <title>Non-Example (A Line Union a Plane)</title>
         <p>The union of a line and a plane in <m>\R^3</m> is not a subspace.  It contains the origin and is closed under scalar multiplication, but it is not closed under addition: the sum of a vector on the line and a vector on the plane is not contained in the line or in the plane.
         </p>
-<image width="60%">
+<image width="40%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A plane and a line outside the plane in R3, both containing the origin.  A vector on the line and a vector on the plane are shown in black, and their sum is shown in red outside both the line and the plane.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
   \begin{tikzpicture}[myxyz]
     \path[clip, resetxy] (-4,-2) rectangle (4,2);
@@ -319,7 +286,7 @@ the license is included in gfdl.xml.
     </p>
 
     <example xml:id="subspaces-eg-byhand">
-      <title>Verifying that a subset is a subspace</title>
+      <title>Verifying That a Subset is a Subspace</title>
       <statement>
         <p>
           Let
@@ -379,15 +346,10 @@ cb
           Since <m>V</m> satisfies all three defining properties, it is a subspace.
           In fact, it is the line through the origin with slope <m>2/3</m>.
           </p>
-<image width="60%">
+<image width="45%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+The line through the origin with slope 2/3 in R2, labeled V.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
   \begin{tikzpicture}
     \draw[help lines] (-3, -3) grid (3, 3);
@@ -401,7 +363,7 @@ cb
     </example>
 
     <example>
-      <title>Showing that a subset is not a subspace</title>
+      <title>Showing That a Subset is Not a Subspace</title>
       <statement>
         <p>
           Let
@@ -460,15 +422,10 @@ cb
         <p>
           Since <m>V</m> does not satisfy the second property (it is not closed under addition), we conclude that <m>V</m> is <em>not</em> a subspace.  Indeed, it is the union of the two coordinate axes, which is not a span.
           </p>
-<image width="60%">
+<image width="45%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+The union of the two coordinate axes in R2, labeled V.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
 \begin{tikzpicture}[scale=3]
   \draw[grid lines, step=.25] (-1,-1) grid (1,1);
@@ -521,7 +478,7 @@ cb
         Since <m>\Span\{v_1,v_2,\ldots,v_p\}</m> satisfies the three defining properties of a subspace, it is a subspace.
         </p>
         <p>
-          Now let <m>V</m> be a subspace of <m>\R^n</m>.  If <m>V</m> is the zero subspace, then it is the span of the empty set, so we may assume <m>V</m> is nonzero. Choose a nonzero vector <m>v_1</m> in <m>V</m>.  If <m>V = \Span\{v_1\}</m>, then we are done.  Otherwise, there exists a vector <m>v_2</m> that is in <m>V</m> but not in <m>\Span\{v_1\}</m>.  Then <m>\Span\{v_1,v_2\}</m> is contained in <m>V</m>, and by the <xref ref="linindep-increasing-span">increasing span criterion</xref>, the set <m>\{v_1,v_2\}</m> is linearly independent.  If <m>V = \Span\{v_1,v_2\}</m> then we are done.  Otherwise, we continue in this fashion until we have written <m>V = \Span\{v_1,v_2,\ldots,v_p\}</m> for some linearly independent set <m>\{v_1,v_2,\ldots,v_p\}</m>.  This process terminates after at most <m>n</m> steps by <xref ref="linindep-wide-matrix"/>.
+          Now let <m>V</m> be a subspace of <m>\R^n</m>.  If <m>V</m> is the zero subspace, then it is the span of the empty set, so we may assume <m>V</m> is nonzero. Choose a nonzero vector <m>v_1</m> in <m>V</m>.  If <m>V = \Span\{v_1\}</m>, then we are done.  Otherwise, there exists a vector <m>v_2</m> that is in <m>V</m> but not in <m>\Span\{v_1\}</m>.  Then <m>\Span\{v_1,v_2\}</m> is contained in <m>V</m>, and by the <xref ref="linindep-increasing-span" text="title"/>, the set <m>\{v_1,v_2\}</m> is linearly independent.  If <m>V = \Span\{v_1,v_2\}</m> then we are done.  Otherwise, we continue in this fashion until we have written <m>V = \Span\{v_1,v_2,\ldots,v_p\}</m> for some linearly independent set <m>\{v_1,v_2,\ldots,v_p\}</m>.  This process terminates after at most <m>n</m> steps by <xref ref="linindep-wide-matrix"/>.
         </p>
       </proof>
     </theorem>
@@ -531,6 +488,7 @@ cb
     <p>Any matrix naturally gives rise to <em>two</em> subspaces.</p>
 
     <definition>
+      <title>Column Space &amp; Null Space</title>      
       <idx><h>Column space</h><h>definition of</h></idx>
       <idx><h>Null space</h><h>definition of</h></idx>
       <notation><usage><m>\Col(A)</m></usage><description>Column space</description></notation>
@@ -554,7 +512,7 @@ cb
 
     <p>
       <idx><h>Column space</h><h>is a subspace</h></idx>
-      The column space is defined to be a span, so it is a subspace by the above <xref ref="subspaces-spans-are-subspaces"/>.  We need to verify that the null space is really a subspace.  In <xref ref="sec-solution-sets" text="type-global"/> we already saw that the set of solutions of <m>Ax=0</m> is always a span, so the fact that the null spaces is a subspace should not come as a surprise.
+      The column space is defined to be a span, so it is a subspace by <xref ref="subspaces-spans-are-subspaces"/>.  We need to verify that the null space is really a subspace.  In <xref ref="sec-solution-sets" text="type-global"/> we already saw that the set of solutions of <m>Ax=0</m> is always a span, so the fact that the null spaces is a subspace should not come as a surprise.
     </p>
 
     <proof>
@@ -571,14 +529,14 @@ cb
             <md>
 <mrow>A(u+v) = Au + Av = 0 + 0 = 0</mrow>
 </md>
-            by the <xref ref="matrix-linearity">linearity of the matrix-vector product</xref>.  Therefore, <m>u+v</m> is in <m>\Nul(A)</m>.
+            by the <xref ref="matrix-linearity" text="custom"> linearity of the matrix-vector product</xref>.  Therefore, <m>u+v</m> is in <m>\Nul(A)</m>.
           </p></li>
           <li><p>
             Suppose that <m>v</m> is in <m>\Nul(A)</m> and <m>c</m> is a scalar.  Then
             <md>
 <mrow>A(cv) = cAv = c\cdot 0 = 0</mrow>
 </md>
-            by the <xref ref="matrix-linearity">linearity of the matrix-vector product</xref>, so <m>cv</m> is also in <m>\Nul(A)</m>.
+            by the <xref ref="matrix-linearity" text="custom">linearity of the matrix-vector product</xref>, so <m>cv</m> is also in <m>\Nul(A)</m>.
           </p></li>
         </ol>
         Since <m>\Nul(A)</m> satisfies the three defining properties of a subspace, it is a subspace.
@@ -616,15 +574,10 @@ cb
 </md>.
           This is a line in <m>\R^3</m>.
           </p>
-<image width="60%">
+<image width="40%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A line in R3 through the origin, labeled Col(A).
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
 \begin{tikzpicture}[myxyz, x={(-.3cm,-.4cm)}, z={(0cm,1cm)}]
   \path[clip, resetxy] (-4,-2) rectangle (4,2);
@@ -669,9 +622,9 @@ y
 </md>.
           Hence the null space is <m>\Span\bigl\{{-1\choose 1}\bigr\}</m>, which is a line in <m>\R^2</m>.
           </p>
-<image width="60%">
+<image width="50%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A line in R2 through the origin, labeled Nul(A).
 </shortdescription>
 <description>
 <p>
@@ -728,7 +681,7 @@ x \amp {}+{} \amp 7y \amp {}+{} \amp 2z \amp {}={} \amp 0 \amp {} \\
     </p>
 
     <algorithm xml:id="subspaces-span-nullspace">
-      <title>Compute a spanning set for a null space</title>
+      <title>Compute a Spanning Set for a Null Space</title>
       <idx><h>Null space</h><h>computing</h></idx>
       <p>
         To find a spanning set for <m>\Nul(A)</m>, compute the parametric vector form of the solutions to the homogeneous equation <m>Ax=0</m>.  The vectors attached to the free variables form a spanning set for <m>\Nul(A)</m>.
@@ -736,7 +689,7 @@ x \amp {}+{} \amp 7y \amp {}+{} \amp 2z \amp {}={} \amp 0 \amp {} \\
     </algorithm>
 
     <example>
-      <title>Two free variables</title>
+      <title>Two Free Variables</title>
       <statement>
         <p>Find a spanning set for the null space of the matrix
         <md>
@@ -801,7 +754,7 @@ x_4
     </example>
 
     <example>
-      <title>No free variables</title>
+      <title>No Free Variables</title>
       <statement>
         <p>Find a spanning set for the null space of the matrix
         <md>
@@ -825,7 +778,7 @@ x_4
           <md>
 <mrow>\Nul(A) = \{0\} = \Span\{0\}</mrow>
 </md>.
-          It is natural to define <m>\Span\{\} = \{0\}</m>, so that we can take our spanning set to be empty.  This is consistent with the <xref ref="dimension-defn-dimension">definition of dimension</xref>.
+          It is natural to define <m>\Span\{\} = \{0\}</m>, so that we can take our spanning set to be empty.  This is consistent with <xref ref="dimension-defn-dimension" text="type-global-title"/>.
         </p>
       </solution>
     </example>
@@ -838,17 +791,17 @@ x_4
         A subspace can be given to you in many different forms.  In practice, computations involving subspaces are much easier if your subspace is the column space or null space of a matrix.  The simplest example of such a computation is finding a spanning set: a column space is by definition the span of the columns of a matrix, and we showed above how to compute a spanning set for a null space using parametric vector form.  For this reason, it is useful to rewrite a subspace as a column space or a null space before trying to answer questions about it.
       </p>
 
-      <assemblage xml:id="subspace-is-col-or-nul">
+      <insight xml:id="subspace-is-col-or-nul">
         <p>
           When asking questions about a subspace, it is usually best to rewrite the subspace as a column space or a null space.
         </p>
-      </assemblage>
+      </insight>
 
       <p>
         This also applies to the question <q>is my subset a subspace?</q>  If your subset is a column space or null space of a matrix, then the answer is yes.
       </p>
 
-      <observation>
+      <convention>
         <p>
           Let
           <md>
@@ -857,7 +810,7 @@ a \\
 b
 \end{pmatrix} \text{ in } \R^2 \bigm| 2a = 3b\right\}</mrow>
 </md>
-          be the subset of a previous <xref ref="subspaces-eg-byhand"/>.  The subset <m>V</m> is exactly the solution set of the homogeneous equation <m>2x - 3y = 0</m>.
+          be the subset of the previous <xref ref="subspaces-eg-byhand"/>.  The subset <m>V</m> is exactly the solution set of the homogeneous equation <m>2x - 3y = 0</m>.
           Therefore,
           <md>
 <mrow>V = \Nul\begin{pmatrix}
@@ -870,7 +823,7 @@ b
 1 \amp -3/2
 \end{pmatrix}</m>, so the parametric form of <m>V</m> is <m>x = 3/2y</m>, so the parametric vector form is <m>{x\choose y} = y{3/2\choose 1},</m> and hence <m>\bigl\{{3/2\choose 1}\bigr\}</m> spans <m>V</m>.
         </p>
-      </observation>
+      </convention>
 
       <example>
         <statement>
@@ -981,15 +934,29 @@ x-y \\
       <m>S</m> a subspace of <m>{\bf R}^2</m>?  If not, which properties does it fail?</p>
     </statement>
     <solution>
-      <p>(1) <m>S</m> contains the zero vector, since <m>0\cdot 0 = 0 \geq 0</m>.</p>
-      <p>(2) <m>S</m> is not closed under addition.  For example, take <m>u = \begin{pmatrix}1 \\ 2\end{pmatrix}</m> and
+      <p>
+        <ol>
+          <li>
+            <p>
+              <m>S</m> contains the zero vector, since <m>0\cdot 0 = 0 \geq 0</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>S</m> is not closed under addition.  For example, take <m>u = \begin{pmatrix}1 \\ 2\end{pmatrix}</m> and
         <m>v = \begin{pmatrix}-2 \\ -1\end{pmatrix}</m>.  Both vectors are in <m>S</m> since <m>1\cdot 2 > 0</m> and
         <m>(-2)(-1) = 2 >0</m>.  However, their sum is <m>u+v = \begin{pmatrix}-1 \\ 1\end{pmatrix}</m>, which is not in
-        <m>S</m> since <m>(-1)(1)\lt 0</m>.</p>
-      <p>
-        (3) <m>S</m> is closed under scalar multiplication.  If <m>u = \begin{pmatrix}x \\ y\end{pmatrix}</m> is in <m>S</m>
+        <m>S</m> since <m>(-1)(1)\lt 0</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>S</m> is closed under scalar multiplication.  If <m>u = \begin{pmatrix}x \\ y\end{pmatrix}</m> is in <m>S</m>
           and <m>c</m> is any scalar, then for <m>cu = \begin{pmatrix}cx \\ cy\end{pmatrix}</m> we have
         <md><mrow>(cx)(cy) = c^2 (xy) \geq 0 \quad \textup{ since } c^2 \geq 0 \textup{ and } xy \geq 0</mrow></md>.
+            </p>
+          </li>
+        </ol>
       </p>
       <p>Most students find it easier if we first draw a picture of <m>S</m> to gain
           intuition, rather than plugging in random vectors to test properties.  In
@@ -1006,7 +973,7 @@ x-y \\
     </statement>
     <solution>
       <p>Yes: the <m>x</m>-axis in <m>{\bf R}^3</m> is the span of <m>\begin{pmatrix}1 \\ 0 \\ 0\end{pmatrix}</m>, and spans are
-        automatically subspaces of the appropriate <m>{\bf R}^n</m>how, so the <m>x</m>-axis is a
+        automatically subspaces of the appropriate <m>{\bf R}^n</m>, so the <m>x</m>-axis is a
         subspace of <m>{\bf R}^3</m>.</p>
     </solution>
   </exercise>
@@ -1027,17 +994,44 @@ x-y \\
     <statement>
       <p>Let <m>W</m> be the green graph below.  Determine which properties
       of a subspace of <m>{\bf R}^2</m> are satisfied by <m>W</m>.</p>
-      <image source="images/2_6/2_6-lineorigin">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org" label="prefig-exercise-line-subspace-props">
+          <diagram dimensions="(300,300)" margins="(10,10,25,20)">
+            <coordinates bbox="(-4,-4,4,4)">
+              <grid spacings="((-4,1,4),(-4,1,4))"/>
+              <axes hlabels="(-4,1,4)" vlabels="(-4,1,4)">
+                <xlabel><m>x_1</m></xlabel>
+                <ylabel><m>x_2</m></ylabel>
+            </axes>
+              <line endpoints="((-.8,4),(0.8,-4))" stroke="green" thickness="2"/>
+            </coordinates>
+          </diagram>
+        </prefigure>
+        <shortdescription>A line through the origin</shortdescription>
+        <description><p><m>W</m> is the line through the origin in the <m>x_1x_2</m>-plane with slope <m>-5</m>.</p></description>
       </image>
     </statement>
     <solution>
-      <p>(1) <m>W</m> contains the zero vector, since the line passes through the origin.</p>
-      <p>(2) <m>W</m> is closed under addition.  If <m>v</m> and <m>w</m> are vectors along the line
+      <p>
+        <ol>
+          <li>
+            <p>
+              <m>W</m> contains the zero vector, since the line passes through the origin.
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>W</m> is closed under addition.  If <m>v</m> and <m>w</m> are vectors along the line
         <m>W</m>, their sum is just another vector along the line.</p>
-      <p>(3) <m>W</m> is closed under scalar multiplication.  If you scale any vector along
-        <m>W</m>, the result is still a vector along <m>W</m>.</p>
+          </li>
+          <li>
+            <p>
+              <m>W</m> is closed under scalar multiplication.  If you scale any vector along
+        <m>W</m>, the result is still a vector along <m>W</m>.
+            </p>
+          </li>
+        </ol>
+      </p>
     </solution>
   </exercise>
   <exercise>
@@ -1058,8 +1052,7 @@ x-y \\
   </exercise>
   <exercise>
     <introduction>
-      <p>Which of the following are subspaces of <m>{\bf R}^4</m>?  Answer yes or nox
-      in each case.</p>
+      <p>Which of the following are subspaces of <m>{\bf R}^4</m>?  Answer yes or no in each case.</p>
     </introduction>
     <task>
       <statement>
@@ -1096,7 +1089,7 @@ x-y \\
   </exercise>
   <exercise>
     <statement>
-      <p>If <m>V</m> and <m>W</m> are sets in <m>{\bf R}^n</m>, then their \textit{union},
+      <p>If <m>V</m> and <m>W</m> are sets in <m>{\bf R}^n</m>, then their <em>union</em>,
       denoted <m>V \cup W</m>, is the set of all vectors that are in at least one of <m>V</m>
       and <m>W</m>.  In other words, a vector <m>x</m> is in <m>V \cup W</m> if <m>x</m> is in <m>V</m> or <m>x</m>
       is in <m>W</m> (or <m>x</m> is in both <m>V</m> and <m>W</m>).</p>
@@ -1125,18 +1118,44 @@ x-y \\
     <statement>
       <p>Let <m>W</m> be the green graph below.  Determine which properties
       of a subspace of <m>{\bf R}^2</m> are satisfied by <m>W</m>.</p>
-      <image source="images/2_6/2_6-which.pdf">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org" label="prefig-exercise-line-no-subspace-props">
+          <diagram dimensions="(300,300)" margins="(10,10,25,20)">
+            <coordinates bbox="(-4,-4,4,4)">
+              <grid spacings="((-4,1,4),(-4,1,4))"/>
+              <axes hlabels="(-4,1,4)" vlabels="(-4,1,4)">
+                <xlabel><m>x_1</m></xlabel>
+                <ylabel><m>x_2</m></ylabel>
+            </axes>
+              <line endpoints="((-4,-2),(2,4))" stroke="green" thickness="2"/>
+            </coordinates>
+          </diagram>
+        </prefigure>
+        <shortdescription>A line not through the origin</shortdescription>
+        <description><p><m>W</m> is the line in the <m>x_1x_2</m>-plane with slope <m>2</m> and <m>x_2</m>-intercept <m>2</m>.</p></description>
       </image>
     </statement>
     <solution>
-      <p><m>W</m> doesn't satisfy any of the properties of a subspace:</p>
-      <p>(1) <m>W</m> does not pass through the origin.</p>
-      <p>(2) <m>W</m> is not closed under addition since for example <m>(-2,0)</m> and
-        <m>(0, 2)</m> are in <m>W</m> but their sum <m>(-2,2)</m> is not in <m>W</m>.</p>
-      <p>(3) <m>W</m> is not closed under multiplication since, for example,
-        <m>(-2, 0)</m> is in <m>W</m> but <m>-(-2,0)=(2, 0)</m> is not in <m>W</m>.</p>
+      <p><m>W</m> doesn't satisfy any of the properties of a subspace:
+      <ol>
+        <li>
+          <p>
+            <m>W</m> does not pass through the origin.
+          </p>
+        </li>
+        <li>
+          <p>
+            <m>W</m> is not closed under addition since for example <m>(-2,0)</m> and
+        <m>(0, 2)</m> are in <m>W</m> but their sum <m>(-2,2)</m> is not in <m>W</m>.
+          </p>
+        </li>
+        <li>
+          <p>
+            <m>W</m> is not closed under multiplication since, for example,
+        <m>(-2, 0)</m> is in <m>W</m> but <m>-(-2,0)=(2, 0)</m> is not in <m>W</m>.
+          </p>
+        </li>
+      </ol></p>
       <p>Although it fails all subspace properties, the truth is that <m>W</m> is
         <em>almost</em> a subspace because it is a line in <m>{\bf R}^2</m>, but
         the fact that it does not pass through the origin ruins all three
@@ -1148,28 +1167,42 @@ x-y \\
       <p>Let <m>W</m> be the red graph below.  It is the paraboloid
       <m>z = x^2 + y^2</m>. Determine which properties of a subspace of
       <m>{\bf R}^3</m> are satisfied by <m>W</m>.</p>
-      <image source="images/2_6/paraboloid">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
+      <image source="images/2_6/paraboloid.png" width="25%">
+        <shortdescription>Graph of upward opening paraboloid from the origin</shortdescription>
       </image>
     </statement>
     <solution>
-      <p>(1) <m>W</m> contains the zero vector since it passes through the
-        origin.</p>
-      <p>(2) <m>W</m> is not closed under scalar multiplication because if <m>u</m> is
+      <p>
+        <ol>
+          <li>
+            <p>
+              <m>W</m> contains the zero vector since it passes through the
+        origin.
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>W</m> is not closed under scalar multiplication because if <m>u</m> is
         any nonzero vector in <m>W</m> then it is above the <m>z</m>-axis, but <m>-u</m> is
-        below the <m>z</m>-axis and thus not in <m>W</m>.</p>
-      <p>(3) <m>W</m> is not closed under addition because, for example, the point
-        <m>(0, 1, 1)</m> is in <m>W</m> but <m>(0, 2, 2)</m> is not in <m>W</m>.</p>
+        below the <m>z</m>-axis and thus not in <m>W</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>W</m> is not closed under addition because, for example, the point
+        <m>(0, 1, 1)</m> is in <m>W</m> but <m>(0, 2, 2)</m> is not in <m>W</m>.
+            </p>
+          </li>
+        </ol>
+      </p>
     </solution>
   </exercise>
   <exercise>
     <statement>
       <p>Let <m>W</m> be the light blue graph below.  Determine which
       properties of a subspace of <m>{\bf R}^3</m> are satisfied by <m>W</m>.</p>
-      <image source="images/2_6/planeno0">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
+      <image source="images/2_6/planeno0.png" width="75%">
+        <shortdescription>A plane in R3 which does not contain the origin</shortdescription>
       </image>
     </statement>
     <solution>
@@ -1181,7 +1214,7 @@ x-y \\
   </exercise>
   <exercise>
     <introduction>
-      <p>Recall from section 2.1 that a QR code is a
+      <p>Recall from <xref ref="ex-qrcode-intro" /> that a QR code is a
       <m>29 \times 29</m> grid of boxes, where each box is colored black or
       white.  We can think of each box as labeled by <m>1</m> (if white) or <m>0</m>
       (if black).  Reading from top to bottom and left to right, we can
@@ -1267,9 +1300,7 @@ x-y \\
         <p>No: for example, <m>u = \begin{pmatrix}1 \\ 0\end{pmatrix}</m> is in <m>V</m>, but
             <m>-u = \begin{pmatrix}-1 \\ 0\end{pmatrix}</m> is not in <m>V</m> since <m>-1 - 0 = -1</m> which is not
             greater than <m>1</m>.</p>
-      </solution>
-    </task>
-    <solution>
+        
       <p>An alternative approach is to draw <m>V</m>, which is relatively
         straightforward since <m>V</m> consists of all points satisfying
         <m>y \lt x - 1</m>, which is all points that are strictly below the line
@@ -1277,7 +1308,8 @@ x-y \\
         not contain the zero vector and is not closed under scalar
         multiplication, and you can also deduce that it is closed under
         addition.</p>
-    </solution>
+      </solution>
+    </task>
   </exercise>
   <exercise>
     <introduction>
@@ -1311,6 +1343,13 @@ x-y \\
       <statement>
         <p>Is <m>V</m> closed under scalar multiplication?</p>
       </statement>
+      <solution>
+        <p>
+          No: for example, let
+          <md><mrow>u = \begin{pmatrix}1 \\ -1 \\ -1\end{pmatrix}</mrow></md>.
+          Then <m>u</m> is in <m>V</m> but <m>-u = \begin{pmatrix}-1 \\ 1 \\ 1\end{pmatrix}</m> is not in <m>V</m> since <m>(-1)(1)(1) = -1 \lt 0</m>.
+        </p>
+      </solution>
     </task>
   </exercise>
   <exercise>
@@ -1332,6 +1371,11 @@ x-y \\
         <p><m>W</m> contains the zero polynomial.  In other words, <m>W</m>
             contains the polynomial given by <m>p(x) = 0</m> for all <m>x</m>.</p>
       </statement>
+      <solution>
+        <p>
+          Take <m>a_0 = a_1 = a_2 = 0</m>.  Then <m>p(x) = 0 + 0x + 0x^2 = 0</m> is in <m>W</m>.
+        </p>
+      </solution>
     </task>
     <task>
       <statement>
@@ -1341,12 +1385,26 @@ x-y \\
           <md><mrow>(f+g)(x) = f(x) + g(x)</mrow></md>.
         </p>
       </statement>
+      <solution>
+        <p>
+          Let <m>f(x) = a_0 + a_1 x + a_2 x^2</m> and <m>g(x) = b_0 + b_1 x + b_2 x^2</m> be in <m>W</m>.  Then
+          <md><mrow>(f+g)(x) = f(x) + g(x) = (a_0+b_0) + (a_1+b_1)x + (a_2+b_2)x^2</mrow></md>.
+          Since <m>a_i+b_i</m> is a real number for each <m>i=0,1,2</m>, we see that <m>f+g</m> is also in <m>W</m>.
+        </p>
+      </solution>
     </task>
     <task>
       <statement>
         <p>If <m>f</m> is in <m>W</m> and <m>c</m> is a scalar, then the
             polynomial <m>cf</m> given by <m>(cf)(x) = cf(x)</m> is also in <m>W</m>.</p>
       </statement>
+      <solution>
+        <p>
+          Let <m>f(x) = a_0 + a_1 x + a_2 x^2</m> be in <m>W</m> and let <m>c</m> be a scalar.  Then
+          <md><mrow>(cf)(x) = cf(x) = c(a_0 + a_1 x + a_2 x^2) = (ca_0) + (ca_1)x + (ca_2)x^2</mrow></md>.
+          Since <m>ca_i</m> is a real number for each <m>i=0,1,2</m>, we see that <m>cf</m> is also in <m>W</m>.
+        </p>
+      </solution>
     </task>
   </exercise>
 </exercises>
