@@ -115,7 +115,7 @@ the license is included in gfdl.xml.
         </observation>
 
         <example xml:id="solnsets-eg-no-nontrivial">
-            <title>No nontrivial solutions</title>
+            <title>No Nontrivial Solutions</title>
 
             <statement>
                 <p>
@@ -327,7 +327,7 @@ x_4
         </assemblage>
 
         <example xml:id="solnsets-eg-line">
-            <title>The solution set is a line</title>
+            <title>The Solution Set is a Line</title>
 
             <statement>
                 <p>
@@ -911,7 +911,7 @@ x_2
         </image>
 
         <example xml:id="solnsets-eg-plane2">
-            <title>The solution set is a plane</title>
+            <title>The Solution Set is a Plane</title>
 
             <statement>
                 <p>

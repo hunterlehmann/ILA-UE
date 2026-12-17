@@ -74,7 +74,7 @@ Vector (1,3) drawn as an arrow from the origin to the point (1,3)
     <p>The difference is purely psychological: <em>points and vectors are both just lists of numbers</em>.</p>
 
     <question>
-      <title>A vector in <m>\R^3</m>, by coordinates</title>
+      <title>A Vector in <m>\R^3</m>, by Coordinates</title>
       <figure>
         <caption>A vector in <m>\R^3</m>, and its coordinates.</caption>
         <interactive
@@ -311,7 +311,7 @@ z
       </image>
 
       <question>
-        <title>The parallelogram law for vector addition</title>
+        <title>The Parallelogram Law for Vector Addition</title>
         <figure>
           <caption>The parallelogram law for vector addition.</caption>
           <interactive
@@ -377,7 +377,7 @@ z
 
 
       <question>
-        <title>Vector subtraction</title>
+        <title>Vector Subtraction</title>
         <figure>
           <caption>Vector subtraction.  </caption>
           <interactive
@@ -435,7 +435,7 @@ z
       </image>
 
       <question>
-        <title>Scalar multiplication</title>
+        <title>Scalar Multiplication</title>
         <figure>
           <caption>Scalar multiplication.  </caption>
           <interactive
@@ -541,7 +541,7 @@ z
     </figure>
 
     <question>
-      <title>Linear combinations of three vectors</title>
+      <title>Linear Combinations of Three Vectors</title>
       <figure>
         <caption>Linear combinations of three vectors. </caption>
         <interactive
@@ -648,7 +648,7 @@ The vectors <m>v_1</m> and <m>v_2</m> share a common
     </convention>
 
     <question>
-      <title>Linear combinations of two collinear vectors</title>
+      <title>Linear Combinations of Two Collinear Vectors</title>
       <figure>
         <caption>Linear combinations of two collinear vectors in <m>\R^2</m>. </caption>
         <interactive

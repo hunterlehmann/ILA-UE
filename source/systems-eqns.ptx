@@ -67,7 +67,7 @@ the license is included in gfdl.xml.
     </p>
 
     <definition xml:id="systems-eqns-soln-sets">
-      <title>Solution sets</title>
+      <title>Solution Sets</title>
       <statement>
         <p>
           <ul>
@@ -143,7 +143,7 @@ the license is included in gfdl.xml.
     <p>In other words, <m>\R^n</m> is just the set of all (ordered) lists of <m>n</m> real numbers.  We will draw pictures of <m>\R^n</m> in a moment, but keep in mind that <em>this is the definition</em>.  For example, <m>(0, \frac 32, -\pi)</m> and <m>(1,-2,3)</m> are points of <m>\R^3</m>.</p>
 
     <convention>
-      <title>The number line</title>
+      <title>The Number Line</title>
       <idx><h>Real numbers <m>\R</m></h></idx>
       <idx><h>Line</h><h>number line</h></idx>
       <p>When <m>n=1</m>, we just get <m>\R</m> back: <m>\R^1=\R</m>.  Geometrically, this is the number line.
@@ -164,7 +164,7 @@ the license is included in gfdl.xml.
     </convention>
 
     <convention>
-      <title>The Euclidean plane</title>
+      <title>The Euclidean Plane</title>
       <idx><h>Plane</h><h><m>xy</m>-plane</h></idx>
       <p>When <m>n=2</m>, we can think of <m>\R^2</m> as the <m>xy</m>-plane.  We can do so because every point on the plane can be represented by an ordered pair of real numbers, namely, its <m>x</m>- and <m>y</m>-coordinates.
         

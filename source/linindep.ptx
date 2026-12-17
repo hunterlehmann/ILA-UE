@@ -139,7 +139,7 @@ number of vectors, as in the picture below.  This means that (at least) one of t
     </assemblage>
 
     <example>
-      <title>Checking linear dependence</title>
+      <title>Checking Linear Dependence</title>
       <statement>
         <p>
           Is the set
@@ -238,7 +238,7 @@ number of vectors, as in the picture below.  This means that (at least) one of t
     </example>
 
     <example>
-      <title>Checking linear independence</title>
+      <title>Checking Linear Independence</title>
       <statement>
         <p>
           Is the set
@@ -318,7 +318,7 @@ number of vectors, as in the picture below.  This means that (at least) one of t
     </example>
 
     <example xml:id="param-vect-form-lin-ind">
-      <title>Vector parametric form</title>
+      <title>Vector Parametric Form</title>
       <p>An important observation is that the vectors coming from the parametric vector form of the solution of a matrix equation <m>Ax=0</m> are linearly independent.  In <xref ref="solnsets-eg-plane"/> we saw that the solution set of <m>Ax=0</m> for 
         <md>
 <mrow>A = \begin{pmatrix}
@@ -559,15 +559,10 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 
     <p>A set containg one vector <m>\{v\}</m> is linearly independent when <m>v\neq 0</m>, since <m>xv = 0</m> implies <m>x=0</m>.
     </p>
-<image width="60%">
+<image width="70%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+A single nonzero vector in the plane, with its span shown as a line through the origin.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[thin border nodes, scale=1.5]
   \path[use as bounding box] (-3,-3) rectangle (3,3);
@@ -585,19 +580,14 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 <p>
     A set of two noncollinear vectors <m>\{v,w\}</m> is linearly independent:
     <ul>
-      <li><p>Neither is in the span of the other, so we can apply the first <xref ref="linindep-criterion-inspan">criterion</xref>.</p></li>
-      <li><p>The span got bigger when we added <m>w</m>, so we can apply the <xref ref="linindep-increasing-span">increasing span criterion</xref>.</p></li>
+      <li><p>Neither is in the span of the other, so we can apply the first <xref ref="linindep-criterion-inspan" text="custom">criterion</xref>.</p></li>
+      <li><p>The span got bigger when we added <m>w</m>, so we can apply the <xref ref="linindep-increasing-span" text="title"/>.</p></li>
     </ul>
     </p>
-<image width="60%">
+<image width="70%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Two noncollinear vectors in the plane, with their individual spans shown as lines through the origin.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[thin border nodes, scale=1.5]
   \path[use as bounding box] (-3,-3) rectangle (3,3);
@@ -619,20 +609,15 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 <p>
     The set of three vectors <m>\{v,w,u\}</m> below is linearly dependent:
     <ul>
-      <li><p><m>u</m> is in <m>\Span\{v,w\}</m>, so we can apply the first <xref ref="linindep-criterion-inspan">criterion</xref>.</p></li>
-      <li><p>The span did not increase when we added <m>u</m>, so we can apply the <xref ref="linindep-increasing-span">increasing span criterion</xref>.</p></li>
+      <li><p><m>u</m> is in <m>\Span\{v,w\}</m>, so we can apply the first <xref ref="linindep-criterion-inspan" text="custom">criterion</xref>.</p></li>
+      <li><p>The span did not increase when we added <m>u</m>, so we can apply the <xref ref="linindep-increasing-span" text="title"/>.</p></li>
     </ul>
     In the picture below, note that <m>v</m> is in <m>\Span\{u,w\}</m>, and <m>w</m> is in <m>\Span\{u,v\}</m>, so we can remove any of the three vectors without shrinking the span.
     </p>
-<image width="60%">
+<image width="70%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Three pairwise noncollinear vectors in the plane, with the spans of v and w separately shown as lines through the origin and the span of v and w together shown as the entire plane.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[scale=1.5, thin border nodes]
   \path[use as bounding box] (-3,-3) rectangle (3,3);
@@ -658,19 +643,14 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 <p>
     Two collinear vectors are always linearly dependent:
       <ul>
-        <li><p><m>w</m> is in <m>\Span\{v\}</m>, so we can apply the first <xref ref="linindep-criterion-inspan">criterion</xref>.</p></li>
-        <li><p>The span did not increase when we added <m>w</m>, so we can apply the <xref ref="linindep-increasing-span">increasing span criterion</xref>.</p></li>
+        <li><p><m>w</m> is in <m>\Span\{v\}</m>, so we can apply the first <xref ref="linindep-criterion-inspan" text="custom">criterion</xref>.</p></li>
+        <li><p>The span did not increase when we added <m>w</m>, so we can apply the <xref ref="linindep-increasing-span" text="title"/>.</p></li>
       </ul>
       </p>
-<image width="60%">
+<image width="70%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Two collinear vectors in the plane, with the span of one shown as a line through the origin containing both vectors.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[scale=1.5, thin border nodes]
   \path[use as bounding box] (-3,-3) rectangle (3,3);
@@ -688,17 +668,12 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
           ]]></latex-image>
 </image>
 <p>
-    These three vectors <m>\{v,w,u\}</m> are linearly dependent: indeed, <m>\{v,w\}</m> is already linearly dependent, so we can use the third <xref ref="linindep-facts"/>.
+    These three vectors <m>\{v,w,u\}</m> are linearly dependent: indeed, <m>\{v,w\}</m> is already linearly dependent, so we can use the third part of <xref ref="linindep-facts"/>.
     </p>
-<image width="60%">
+<image width="70%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Two collinear vectors and a third vector not on the line, with the span of the first two shown as a line through the origin containing both vectors.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[scale=1.5, thin border nodes]
   \path[use as bounding box] (-3,-3) rectangle (3,3);
@@ -719,25 +694,19 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 </image>
 
     <question>
-      <title>Linear independence of two vectors in <m>\R^2</m></title>
+      <title>Linear Independence of Two Vectors in <m>\R^2</m></title>
       <figure>
-        <caption>Move the vector heads and the demo will tell you if they are linearly independent and show you their span.</caption>
+        <caption>Investigate linear independence of two vectors in the plane.</caption>
         <interactive
             iframe="iframes/spans-if.html?captions=indep&amp;v1=2,1&amp;v2=-1,-.5&amp;labels=v,w&amp;range=5&amp;showPlane=true&amp;closed"
             width="90%"
             aspect="4:3">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo allowing investigation of the linear independence relation of two vectors in the plane.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Move the vector heads and the demo will tell you if they are linearly independent and show you their span.
             </p>
           </instructions>
         </interactive>
@@ -745,25 +714,19 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
     </question>
 
     <question>
-      <title>Linear dependence of three vectors in <m>\R^2</m></title>
+      <title>Linear Dependence of Three Vectors in <m>\R^2</m></title>
       <figure>
-        <caption>Move the vector heads and the demo will tell you that they are linearly dependent and show you their span.</caption>
+        <caption>Investigate linear dependence of three vectors in the plane.</caption>
         <interactive
             iframe="iframes/spans-if.html?captions=indep&amp;v1=2,1&amp;v2=-1,-.5&amp;v3=0,-1.5&amp;labels=v,w,u&amp;range=5&amp;showPlane=true&amp;closed"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo allowing investigation of the linear dependence relation of three vectors in the plane.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Move the vector heads and the demo will tell you that they are linearly dependent and show you their span.
             </p>
           </instructions>
         </interactive>
@@ -772,15 +735,10 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 
     <p>The two vectors <m>\{v,w\}</m> below are linearly independent because they are not collinear.
     </p>
-<image width="60%">
+<image width="70%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Two noncollinear vectors in three-dimensional space, with their individual spans shown as lines through the origin.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[myxyz, thin border nodes, scale=1.25]
   \path[clip, resetxy] (-4,-4) rectangle (4,4);
@@ -822,15 +780,15 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
           ]]></latex-image>
 </image>
 <p>
-    The three vectors <m>\{v,w,u\}</m> below are linearly independent: the span got bigger when we added <m>w</m>, then again when we added <m>u</m>, so we can apply the <xref ref="linindep-increasing-span">increasing span criterion</xref>.
+    The three vectors <m>\{v,w,u\}</m> below are linearly independent: the span got bigger when we added <m>w</m>, then again when we added <m>u</m>, so we can apply the <xref ref="linindep-increasing-span" text="title"/>.
     </p>
-<image width="60%">
+<image width="70%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Three vectors in R3 that are not coplanar.
 </shortdescription>
 <description>
 <p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
+The vectors <m>v,w,u</m> are shown in 3 space, along with the spans of <m>v</m> and <m>w</m> separately as lines through the origin, and the span of <m>v</m> and <m>w</m> together as a plane through the origin. <m>u</m> does not lie in the plane spanned by <m>v</m> and <m>w</m>, so the span increases when <m>u</m> is added.
 </p>
 </description>
 <latex-image><![CDATA[
@@ -893,19 +851,14 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
 <p>
     The three coplanar vectors <m>\{v,w,u\}</m> below are linearly dependent:
     <ul>
-      <li><p><m>u</m> is in <m>\Span\{v,w\}</m>, so we can apply the first <xref ref="linindep-criterion-inspan">criterion</xref>.</p></li>
-      <li><p>The span did not increase when we added <m>u</m>, so we can apply the <xref ref="linindep-increasing-span">increasing span criterion</xref>.</p></li>
+      <li><p><m>u</m> is in <m>\Span\{v,w\}</m>, so we can apply the first <xref ref="linindep-criterion-inspan" text="custom">criterion</xref>.</p></li>
+      <li><p>The span did not increase when we added <m>u</m>, so we can apply the <xref ref="linindep-increasing-span" text="title"/>.</p></li>
     </ul>
     </p>
-<image width="60%">
+<image width="70%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+Three coplanar vectors in R3, with the spans of v and w separately shown as lines through the origin and the span of v and w together shown as a plane through the origin.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[myxyz, scale=1.25, thin border nodes]
   \path[clip, resetxy] (-4,-4) rectangle (4,4);
@@ -967,19 +920,14 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
     Note that three vectors are linearly dependent if and only if they are <em>coplanar</em>.  Indeed, <m>\{v,w,u\}</m> is linearly dependent if and only if one vector is in the span of the other two, which is a plane (or a line) (or <m>\{0\}</m>).
     </p>
 
-    <p>The four vectors <m>\{v,w,u,x\}</m> below are linearly dependent: they are the columns of a <xref ref="linindep-wide-matrix">wide matrix</xref>.  Note however that <m>u</m> is not contained in <m>\Span\{v,w,x\}</m>.  See <xref ref="linindep-not-any"/>.</p>
+    <p>The four vectors <m>\{v,w,u,x\}</m> below are linearly dependent: they are the columns of a <xref ref="linindep-wide-matrix" text="custom">wide matrix</xref>.  Note however that <m>u</m> is not contained in <m>\Span\{v,w,x\}</m>.  See <xref ref="linindep-not-any"/>.</p>
 
     <figure xml:id="linindep-3d-4vecs">
       <caption>The vectors <m>\{v,w,u,x\}</m> are linearly dependent, but <m>u</m> is not contained in <m>\Span\{v,w,x\}</m>.</caption>
-      <image width="60%">
+      <image width="70%">
         <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+ Four vectors in R3, with the individual spans of v and w as lines through the origin, the span of v and w together as a plane through the origin, u a vector not in that plane, and x a vector in that plane.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image><![CDATA[
 \begin{tikzpicture}[myxyz, scale=1.25, thin border nodes]
   \path[clip, resetxy] (-4,-4) rectangle (4,4);
@@ -1044,25 +992,19 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
     </figure>
 
     <question>
-      <title>Linear independence of two vectors in <m>\R^3</m></title>
+      <title>Linear Independence of Two Vectors in <m>\R^3</m></title>
       <figure>
-        <caption>Move the vector heads and the demo will tell you if they are linearly independent and show you their span.</caption>
+        <caption>Explore the linear independence of two vectors in <m>\R^3</m>.</caption>
         <interactive
             iframe="iframes/spans-if.html?captions=indep&amp;v1=2,-1,1&amp;v2=1,0,-1&amp;labels=v,w&amp;range=5&amp;closed"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo allowing investigation of the linear independence relation of two vectors in three-dimensional space.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Move the vector heads and the demo will tell you if they are linearly independent and show you their span.
             </p>
           </instructions>
         </interactive>
@@ -1070,25 +1012,19 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
     </question>
 
     <question>
-      <title>Linear independence of three vectors in <m>\R^3</m></title>
+      <title>Linear Independence of Three Vectors in <m>\R^3</m></title>
       <figure>
-        <caption>Move the vector heads and the demo will tell you if they are linearly independent and show you their span.</caption>
+        <caption>Explore the linear independence of three vectors in <m>\R^3</m>.</caption>
         <interactive
             iframe="iframes/spans-if.html?captions=indep&amp;v1=2,-1,1&amp;v2=1,0,-1&amp;v3=.5,-.5,1&amp;labels=v,w,u&amp;range=5&amp;closed"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo allowing investigation of the linear independence relation of three vectors in three-dimensional space.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Move the vector heads and the demo will tell you if they are linearly independent and show you their span.
             </p>
           </instructions>
         </interactive>
@@ -1110,9 +1046,9 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
           Let <m>v_1,v_2,\ldots,v_k</m> be vectors in <m>\R^n</m>, and consider the matrix
           <md>
 <mrow>A = \begin{pmatrix}
-| \amp | \amp | \\
+| \amp | \amp  \amp |\\
 v_1 \amp v_2 \amp \cdots \amp v_k \\
-| \amp | \amp |
+| \amp | \amp  \amp |
 \end{pmatrix}</mrow>
 </md>.
           Then we can delete the columns of <m>A</m> <em>without</em> pivots (the columns corresponding to the free variables), without changing <m>\Span\{v_1,v_2,\ldots,v_k\}</m>.
@@ -1194,39 +1130,40 @@ x_4
 </md>.
           The following two vector equations have the same solution set, as they come from row-equivalent matrices:
           <md>
-<mrow>\spalignsysdelims..\left\{\begin{alignedat}{8}
+<mrow>
 x_1\begin{pmatrix}
-1 \\
-2 \\ \amp {}-{} \amp 1
-\end{pmatrix} \amp {}+{} \amp x_2\begin{pmatrix}
-7 \\
-4 \\ \amp {}-{} \amp 2
-\end{pmatrix} \amp {}+{} \amp x_3\begin{pmatrix}
-23 \\
-16 \\ \amp {}-{} \amp 8
-\end{pmatrix} \amp {}+{} \amp x_4\begin{pmatrix}
-3 \\
-0 \\
-4
-\end{pmatrix} \amp {}={} \amp 0 \amp {} \\
+1 \\ 2 \\ -1
+\end{pmatrix}
++
+x_2\begin{pmatrix}
+7 \\ 4 \\ -2
+\end{pmatrix}
++
+x_3\begin{pmatrix}
+23 \\ 16 \\ -8
+\end{pmatrix}
++
+x_4\begin{pmatrix}
+3 \\ 0 \\ 4
+\end{pmatrix}
+\amp = 0 </mrow>
+<mrow>
 x_1\begin{pmatrix}
-1 \\
-0 \\
-0
-\end{pmatrix} \amp {}+{} \amp x_2\begin{pmatrix}
-0 \\
-1 \\
-0
-\end{pmatrix} \amp {}+{} \amp x_3\begin{pmatrix}
-2 \\
-3 \\
-0
-\end{pmatrix} \amp {}+{} \amp x_4\begin{pmatrix}
-0 \\
-0 \\
-1
-\end{pmatrix} \amp {} \amp {} \amp {} \amp {} \amp {} \amp {} \amp {}={} \amp 0 \amp .
-\end{alignedat}\right</mrow>
+1 \\ 0 \\ 0
+\end{pmatrix}
++
+x_2\begin{pmatrix}
+0 \\ 1 \\ 0
+\end{pmatrix}
++
+x_3\begin{pmatrix}
+2 \\ 3 \\ 0
+\end{pmatrix}
++
+x_4\begin{pmatrix}
+0 \\ 0 \\ 1
+\end{pmatrix}
+\amp = 0</mrow>
 </md>.
           We conclude that
           <md>
@@ -1270,7 +1207,7 @@ x_1\begin{pmatrix}
     </theorem>
 
     <p>
-      Note that it is necessary to row reduce <m>A</m> to find which are its <xref ref="defn-pivot-pos" text="title">pivot columns</xref>.  However, the span of the columns of the row reduced matrix is generally <em>not</em> equal to the span of the columns of <m>A</m>: one must use the pivot columns of the <em>original</em> matrix.  See <xref ref="dimension-basis-colspace"/> for a restatement of the above theorem.
+      Note that it is necessary to row reduce <m>A</m> to find which columns are its <xref ref="defn-pivot-pos" text="custom">pivot columns</xref>.  However, the span of the columns of the row reduced matrix is generally <em>not</em> equal to the span of the columns of <m>A</m>: one must use the pivot columns of the <em>original</em> matrix.  See <xref ref="dimension-basis-colspace"/> for a restatement of the above theorem.
     </p>
 
     <example>
@@ -1330,9 +1267,9 @@ x_1\begin{pmatrix}
         Let <m>d</m> be the number of pivot columns in the matrix
         <md>
 <mrow>A = \begin{pmatrix}
-| \amp | \amp | \\
+| \amp | \amp \amp | \\
 v_1 \amp v_2 \amp \cdots \amp v_k \\
-| \amp | \amp |
+| \amp | \amp \amp |
 \end{pmatrix}</mrow>
 </md>.
         <ul>
@@ -1371,7 +1308,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
       <m>\{v_1, v_2, v_3\}</m> is a linearly independent set.</p>
     </statement>
     <solution>
-      <p>False.  Let <m>v_1 = \begin{pmatrix}1 \\ 0 \\ 0\end{pmatrix}</m>, \ <m>v_2 = \begin{pmatrix}0 \\ 1 \\ 0\end{pmatrix}</m>, \
+      <p>False.  Let <m>v_1 = \begin{pmatrix}1 \\ 0 \\ 0\end{pmatrix}</m>, <m>v_2 = \begin{pmatrix}0 \\ 1 \\ 0\end{pmatrix}</m>,
       <m>v_3 = \begin{pmatrix}1 \\ 1 \\ 0\end{pmatrix}</m>.  No two among them are collinear, so any two vectors
       chosen among them will span a plane.  However, they are linearly dependent
       since <m>v_1 + v_2 = v_3</m>.</p>
@@ -1383,7 +1320,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
       is a line, then the columns of <m>A</m> are linearly dependent.</p>
     </statement>
     <solution>
-      <p>True.  From section 2.4, we know that the solution set of any consistent
+      <p>True.  From <xref ref="solnsets-translate-span" text="title"/>, we know that the solution set of any consistent
       system <m>Ax=b</m> is a translation of the homogeneous solution set.  Here, the
       system <m>Ax=\begin{pmatrix}1 \\ 2 \\ 2 \\ 1\end{pmatrix}</m> has a line as its solution set, so the
       homogeneous system <m>Ax=0</m> has a line as its solution set and
@@ -1444,7 +1381,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
       </statement>
       <solution>
         <p>
-          False.  We could get a set of 99 linearly independent vectors
+          Sometimes.  We could get a set of 99 linearly independent vectors
               <m>\{v_1, v_2, \ldots, v_{99}\}</m> by putting <m>1</m> in the <m>k^{th}</m> entry of <m>v_k</m>
               for each <m>k</m> and making all other entries <m>0</m>.
           <md><mrow>v_1 = \begin{pmatrix}1 \\ 0 \\ 0 \\ \vdots \\ \ \\ 0 \\ 0\end{pmatrix}, \quad v_2 = \begin{pmatrix}0 \\ 1 \\ 0 \\ \vdots \\ \ \\ 0 \\ 0\end{pmatrix},
@@ -1458,7 +1395,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
           linearly dependent.</p>
       </statement>
       <solution>
-        <p>True.  If
+        <p>Always.  If
             we put the 100 vectors as columns of a matrix, we will get a <m>99 \times 100</m>
             matrix.  This means the matrix has <m>100</m> columns but a max of <m>99</m> pivots,
             so it cannot have a pivot in each column, therefore the set of vectors is
@@ -1469,10 +1406,27 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
   <exercise>
     <statement>
       <p>
-        Find all values of <m>h</m> so that the following set vectors is linearly independent.
+        Find all values of <m>h</m> so that the following set of vectors is linearly independent.
         <md><mrow>\left\{ \begin{pmatrix}5 \\ 7 \\ 1\end{pmatrix}, \begin{pmatrix}-5 \\ 7 \\ 0\end{pmatrix}, \begin{pmatrix}10 \\ 0 \\ h\end{pmatrix}\right\}</mrow></md>
       </p>
     </statement>
+    <solution>
+  <p>
+    The vectors are linearly independent exactly when the matrix with these vectors as its columns has a pivot in every column. Row reduce:
+    <md>
+      <mrow>\begin{pmatrix}5 \amp -5 \amp 10 \\ 7 \amp 7 \amp 0 \\ 1 \amp 0 \amp h\end{pmatrix} \amp \xrightarrow{R_1 \leftrightarrow R_3} \begin{pmatrix}1 \amp 0 \amp h \\ 7 \amp 7 \amp 0 \\ 5 \amp -5 \amp 10\end{pmatrix}</mrow>
+      <mrow>\amp \xrightarrow[R_3 = R_3 - 5R_1]{R_2 = R_2 - 7R_1} \begin{pmatrix}1 \amp 0 \amp h \\ 0 \amp 7 \amp -7h \\ 0 \amp -5 \amp 10 - 5h\end{pmatrix}</mrow>
+      <mrow>\amp \xrightarrow{R_2 = R_2 / 7} \begin{pmatrix}1 \amp 0 \amp h \\ 0 \amp 1 \amp -h \\ 0 \amp -5 \amp 10 - 5h\end{pmatrix}</mrow>
+      <mrow>\amp \xrightarrow{R_3 = R_3 + 5R_2} \begin{pmatrix}1 \amp 0 \amp h \\ 0 \amp 1 \amp -h \\ 0 \amp 0 \amp 10 - 10h\end{pmatrix}</mrow>
+    </md>
+  </p>
+  <p>
+    The first two columns always have pivots. The third column has a pivot exactly when <m>10 - 10h \neq 0</m>, which means <m>h \neq 1</m>. So the set is linearly independent for all <m>h \neq 1</m>.
+  </p>
+  <p>
+    When <m>h = 1</m>, the third column has no pivot, so the set is linearly dependent. For example, <m>-1\begin{pmatrix}5 \\ 7 \\ 1\end{pmatrix} - 1\begin{pmatrix}-5 \\ 7 \\ 0\end{pmatrix} + \begin{pmatrix}10 \\ 0 \\ 1\end{pmatrix} = \begin{pmatrix}0 \\ 0 \\ 0\end{pmatrix}</m>.
+  </p>
+</solution>
   </exercise>
   <exercise>
     <introduction>
@@ -1487,7 +1441,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
         <p>Forming a matrix <m>A</m> with the vectors as columns
                 gives 3 pivot columns (no row-reduction required), so the
                 vectors are linearly independent. Alternatively, use the
-                Increasing Span Criterion.</p>
+                <xref ref="linindep-increasing-span" text="title"/>.</p>
       </solution>
     </task>
     <task>
@@ -1572,711 +1526,6 @@ v_1 \amp v_2 \amp \cdots \amp v_k \\
     </task>
   </exercise>
 </exercises>
-  <!--
-  <exercises>
-    <title>Reading Questions</title>
 
-    <exercise>
-      <statement>
-        <p>
-          Let <m>S</m> be the set of three vectors below.<md>
-<mrow>S = \setof{ \begin{pmatrix}
-1 \\
-2 \\
--1
-\end{pmatrix},\, \begin{pmatrix}
-3 \\
--4 \\
-2
-\end{pmatrix},\, \begin{pmatrix}
-4 \\
--2 \\
-1
-\end{pmatrix} }</mrow>
-</md>
-          Is <m>S</m> linearly independent or linearly dependent?  Explain why.
-        </p>
-      </statement>
-    </exercise>
-
-    <exercise>
-      <statement>
-        <p>
-          Let <m>S</m> be the set of three vectors below.<md>
-<mrow>S = \setof{ \begin{pmatrix}
-1 \\
--1 \\
-0
-\end{pmatrix},\, \begin{pmatrix}
-3 \\
-2 \\
-2
-\end{pmatrix},\, \begin{pmatrix}
-4 \\
-3 \\
--4
-\end{pmatrix} }</mrow>
-</md>
-          Is <m>S</m> linearly independent or linearly dependent?  Explain why.
-        </p>
-      </statement>
-    </exercise>
-
-    <exercise>
-      <statement>
-        <p>
-          Is the matrix below singular or nonsingular?  Explain your answer using only the final conclusion you reached in the previous question, along with one new theorem.<md>
-<mrow>\begin{pmatrix}
-1 \amp 3 \amp 4 \\
--1 \amp 2 \amp 3 \\
-0 \amp 2 \amp -4
-\end{pmatrix}</mrow>
-</md>
-        </p>
-      </statement>
-    </exercise>
-  </exercises>
-
-  <exercises>
-    <title>Exercises</title>
-
-    <exercisegroup>
-      <introduction>
-        <p>Determine if the sets of vectors in the following exercises are linearly independent or linearly dependent.  When the set is linearly dependent, exhibit a nontrivial relation of linear dependence.</p>
-      </introduction>
-
-      <exercise xml:id="exercise-li-10">
-        <statement>
-          <p><m>
-            \setof{ \begin{pmatrix}
-1 \\
--2 \\
-1
-\end{pmatrix},\, \begin{pmatrix}
-2 \\
--1 \\
-3
-\end{pmatrix},\, \begin{pmatrix}
-1 \\
-5 \\
-0
-\end{pmatrix} }
-          </m></p>
-        </statement>
-        <solution xml:id="solution-li-10">
-          <p>With three vectors from <m>\R^3</m>, we can form a square matrix by making these three vectors the columns of a matrix.  We do so, and row-reduce to obtain<md>
-<mrow>\begin{pmatrix}
-\leading1 \amp 0 \amp 0 \\
-0 \amp \leading1 \amp 0 \\
-0 \amp 0 \amp \leading1
-\end{pmatrix}</mrow>
-</md>,the <m>3\times 3</m> identity matrix.  So by <xref provisional="theorem-?"/> the original matrix is nonsingular and its columns are therefore a linearly independent set.</p>
-        </solution>
-      </exercise>
-
-      <exercise xml:id="exercise-li-11">
-        <statement>
-          <p><m>
-            \setof{ \begin{pmatrix}
--1 \\
-2 \\
-4 \\
-2
-\end{pmatrix},\, \begin{pmatrix}
-3 \\
-3 \\
--1 \\
-3
-\end{pmatrix},\, \begin{pmatrix}
-7 \\
-3 \\
--6 \\
-4
-\end{pmatrix} }
-          </m></p>
-        </statement>
-        <solution xml:id="solution-li-11">
-          <p><xref provisional="theorem-?"/> says we can answer this question by putting these vectors into a matrix as columns and row-reducing.  Doing this we obtain<md>
-<mrow>\begin{pmatrix}
-\leading1 \amp 0 \amp 0 \\
-0 \amp \leading1 \amp 0 \\
-0 \amp 0 \amp \leading1 \\
-0 \amp 0 \amp 0
-\end{pmatrix}</mrow>
-</md>.  Since every column has a pivot, the theorem says the vectors are linearly independent.</p>
-        </solution>
-      </exercise>
-
-      <exercise xml:id="exercise-li-12">
-        <statement>
-          <p><m>
-            \setof{ \begin{pmatrix}
--2 \\
--1 \\
--1
-\end{pmatrix},\, \begin{pmatrix}
-1 \\
-0 \\
--1
-\end{pmatrix},\, \begin{pmatrix}
-3 \\
-3 \\
-6
-\end{pmatrix},\,
-            \begin{pmatrix}
--5 \\
--4 \\
--6
-\end{pmatrix},\, \begin{pmatrix}
-4 \\
-4 \\
-7
-\end{pmatrix}}
-          </m></p>
-        </statement>
-        <solution xml:id="solution-li-12">
-          <p>This is a set of five vectors in <m>\R^3</m>.  <xref provisional="theorem-?"/> says the set is linearly dependent.  Boom.</p>
-        </solution>
-      </exercise>
-
-      <exercise xml:id="exercise-li-13">
-        <statement>
-          <p><m>
-            \setof{
-              \begin{pmatrix}
-1 \\
--2 \\
-2 \\
-5 \\
-3
-\end{pmatrix},\,
-              \begin{pmatrix}
-3 \\
-3 \\
-1 \\
-2 \\
--4
-\end{pmatrix},\,
-              \begin{pmatrix}
-2 \\
-1 \\
-2 \\
--1 \\
-1
-\end{pmatrix},\,
-              \begin{pmatrix}
-1 \\
-0 \\
-1 \\
-2 \\
-2
-\end{pmatrix}}
-          </m></p>
-        </statement>
-        <solution xml:id="solution-li-13">
-          <p><xref provisional="theorem-?"/> says we can answer this question by putting these vectors into a matrix as columns and row-reducing.  Doing this we obtain<md>
-<mrow>\begin{pmatrix}
-\leading1 \amp 0 \amp 0 \amp 0 \\
-0 \amp \leading1 \amp 0 \amp 0 \\
-0 \amp 0 \amp \leading1 \amp 0 \\
-0 \amp 0 \amp 0 \amp \leading1 \\
-0 \amp 0 \amp 0 \amp 0
-\end{pmatrix}</mrow>
-</md>.Since every column has a pivot, the theorem says the vectors are linearly independent.</p>
-        </solution>
-      </exercise>
-
-      <exercise xml:id="exercise-li-14">
-        <statement>
-          <p><m>
-            \setof{
-              \begin{pmatrix}
-1 \\
-2 \\
--1 \\
-0 \\
-1
-\end{pmatrix},\,
-              \begin{pmatrix}
-3 \\
-2 \\
--1 \\
-2 \\
-2
-\end{pmatrix},\,
-              \begin{pmatrix}
-4 \\
-4 \\
--2 \\
-2 \\
-3
-\end{pmatrix},\,
-              \begin{pmatrix}
--1 \\
-2 \\
--1 \\
--2 \\
-0
-\end{pmatrix}
-            }
-          </m></p>
-        </statement>
-        <solution xml:id="solution-li-14">
-          <p><xref provisional="theorem-?"/> says we can answer this question by putting these vectors into a matrix as columns and row-reducing.  Doing this we obtain<md>
-<mrow>\begin{pmatrix}
-\leading1 \amp 0 \amp 1 \amp 2 \\
-0 \amp \leading1 \amp 1 \amp -1 \\
-0 \amp 0 \amp 0 \amp 0 \\
-0 \amp 0 \amp 0 \amp 0 \\
-0 \amp 0 \amp 0 \amp 0
-\end{pmatrix}</mrow>
-</md>.Since the last two columns do not have a pivot, the theorem says the vectors are linearly dependent.</p>
-        </solution>
-      </exercise>
-
-      <exercise xml:id="exercise-li-15">
-        <statement>
-          <p><m>
-            \setof{\begin{pmatrix}
-2 \\
-1 \\
-3 \\
--1 \\
-2
-\end{pmatrix},\, \begin{pmatrix}
-4 \\
--2 \\
-1 \\
-3 \\
-2
-\end{pmatrix},\, \begin{pmatrix}
-10 \\
--7 \\
-0 \\
-10 \\
-4
-\end{pmatrix}}
-          </m></p>
-        </statement>
-        <solution xml:id="solution-li-15">
-          <p><xref provisional="theorem-?"/> says we can answer this question by putting these vectors into a matrix as columns and row-reducing.  Doing this we obtain<md>
-<mrow>\begin{pmatrix}
-\leading1 \amp 0 \amp -1 \\
-0 \amp \leading1 \amp 3 \\
-0 \amp 0 \amp 0 \\
-0 \amp 0 \amp 0 \\
-0 \amp 0 \amp 0
-\end{pmatrix}</mrow>
-</md>.Since the last two columns do not have a pivot, the theorem says the vectors are linearly dependent.</p>
-        </solution>
-      </exercise>
-
-    </exercisegroup>
-
-    <exercise xml:id="exercise-li-20">
-      <statement>
-        <p>
-          For the matrix <m>B</m> below, find a set <m>S</m> of linearly independent vectors that spans the null space of <m>B</m>.<md>
-<mrow>B = \begin{pmatrix}
--3 \amp 1 \amp -2 \amp 7 \\
--1 \amp 2 \amp 1 \amp 4 \\
-1 \amp 1 \amp 2 \amp -1
-\end{pmatrix}</mrow>
-</md>
-        </p>
-      </statement>
-      <solution xml:id="solution-li-20">
-        <p>The requested set is described by <xref provisional="theorem-?"/>.  It is easiest to find by using the procedure of example <xref provisional="example-?"/>.  Begin by row-reducing the matrix, viewing it as the coefficient matrix of a homogeneous system of equations.  We obtain
-        <md>
-<mrow>\begin{pmatrix}
-\leading1 \amp 0 \amp 1 \amp -2 \\
-0 \amp \leading1 \amp 1 \amp 1 \\
-0 \amp 0 \amp 0 \amp 0
-\end{pmatrix}</mrow>
-</md>.
-        The free variables are <m>x_3</m> and <m>x_4</m>, due to the locations of the non-pivot columns.  It follows from <xref provisional="theorem-?" /> that the parametric vector form of the solution set of the matrix equation <m>Bx=0</m> is
-        <md>
-<mrow>\begin{pmatrix}
-x_1 \\
-x_2 \\
-x_3 \\
-x_4
-\end{pmatrix} = x_3\begin{pmatrix}
--1 \\
--1 \\
-1 \\
-0
-\end{pmatrix} + x_4\begin{pmatrix}
-2 \\
--1 \\
-0 \\
-1
-\end{pmatrix}</mrow>
-</md>.
-        The null space is exactly the solution set of <m>Bx=0</m>;
-        the constant vectors in the above expression span the null space, and they are linearly independent.  Thus we can take our answer to be
-        <md>
-<mrow>S = \setof{\begin{pmatrix}
--1 \\
--1 \\
-1 \\
-0
-\end{pmatrix},\, \begin{pmatrix}
-2 \\
--1 \\
-0 \\
-1
-\end{pmatrix}}</mrow>
-</md>.
-        </p>
-      </solution>
-    </exercise>
-
-    <exercise xml:id="exercise-li-21">
-      <statement>
-        <p>
-          For the matrix <m>A</m> below, find a set <m>S</m> of linearly independent vectors that spans the null space of <m>A</m>.
-          <md>
-<mrow>B = \begin{pmatrix}
--1 \amp -2 \amp 2 \amp 1 \amp 5 \\
-1 \amp 2 \amp 1 \amp 1 \amp 5 \\
-3 \amp 6 \amp 1 \amp 2 \amp 7 \\
-2 \amp 4 \amp 0 \amp 1 \amp 2
-\end{pmatrix}</mrow>
-</md>
-        </p>
-      </statement>
-      <solution xml:id="solution-li-21">
-        <p>
-          We want to find a linearly independent set <m>S</m> that spans the solution set of the homogeneous system <m>Ax=0</m>.    We begin by row-reducing the matrix, to obtain
-          <md>
-<mrow>\begin{pmatrix}
-\leading1 \amp 2 \amp 0 \amp 0 \amp 3 \\
-0 \amp 0 \amp \leading1 \amp 0 \amp 6 \\
-0 \amp 0 \amp 0 \amp \leading1 \amp -4 \\
-0 \amp 0 \amp 0 \amp 0 \amp 0
-\end{pmatrix}</mrow>
-</md>.
-          The free variables correspond to the second and fifth columns.  Using <xref provisional="theorem-?" />, the parametric vector form of the solution set of <m>Ax=0</m> is
-          <md>
-<mrow>\begin{pmatrix}
-x_1 \\
-x_2 \\
-x_3 \\
-x_4 \\
-x_5
-\end{pmatrix} = x_2\begin{pmatrix}
--2 \\
-1 \\
-0 \\
-0 \\
-0
-\end{pmatrix} + x_5\begin{pmatrix}
--3 \\
-0 \\
--6 \\
-4 \\
-1
-\end{pmatrix}</mrow>
-</md>.
-          The constant vectors in the above expression span the null space, and they are linearly independent.  Thus we can take our answer to be
-        <md>
-<mrow>S = \setof{\begin{pmatrix}
--2 \\
-1 \\
-0 \\
-0 \\
-0
-\end{pmatrix},\, \begin{pmatrix}
--3 \\
-0 \\
--6 \\
-4 \\
-1
-\end{pmatrix}}</mrow>
-</md>.
-        </p>
-      </solution>
-    </exercise>
-
-    <exercise xml:id="exercise-li-22">
-      <statement>
-        <p>
-          Find a set <m>T</m> of column vectors such that (1) the span of <m>T</m> is the null space of <m>B</m>, and (2) <m>T</m> is a linearly independent set.
-          <md>
-<mrow>B = \begin{pmatrix}
-2 \amp 1 \amp 1 \amp 1 \\
--4 \amp -3 \amp 1 \amp -7 \\
-1 \amp 1 \amp -1 \amp 3
-\end{pmatrix}</mrow>
-</md>
-        </p>
-      </statement>
-      <solution xml:id="solution-li-22">
-        <p>The conclusion of <xref provisional="theorem-?"/> gives us everything this question asks for.  We need the reduced row-echelon form of the matrix in order to determine the number of vectors in <m>T</m>, and their entries.
-        <md>
-<mrow>\begin{pmatrix}
-2 \amp 1 \amp 1 \amp 1 \\
--4 \amp -3 \amp 1 \amp -7 \\
-1 \amp 1 \amp -1 \amp 3
-\end{pmatrix} \rref
-          \begin{pmatrix}
-\leading1 \amp 0 \amp 2 \amp -2 \\
-0 \amp \leading1 \amp -3 \amp 5 \\
-0 \amp 0 \amp 0 \amp 0
-\end{pmatrix}</mrow>
-</md>
-        The third and fourth columns are free, so we can apply <xref provisional="theorem-?"/> and take the set <m>T</m> to have the two vectors
-        <md>
-<mrow>T = \setof{\begin{pmatrix}
--2 \\
-3 \\
-1 \\
-0
-\end{pmatrix},\,\begin{pmatrix}
-2 \\
--5 \\
-0 \\
-1
-\end{pmatrix}}</mrow>
-</md>.
-        </p>
-      </solution>
-    </exercise>
-
-    <exercise xml:id="exercise-li-23">
-      <statement>
-        <p>
-          Find a set <m>S</m> that is linearly independent and spans the null space of the matrix <m>A</m> below.
-          <md>
-<mrow>A = \begin{pmatrix}
-2 \amp 3 \amp 3 \amp 1 \amp 4 \\
-1 \amp 1 \amp -1 \amp -1 \amp -3 \\
-3 \amp 2 \amp -8 \amp -1 \amp 1
-\end{pmatrix}</mrow>
-</md>
-        </p>
-      </statement>
-      <solution xml:id="solution-li-23">
-        <p>
-          A direct application of <xref provisional="theorem-?"/> will provide the desired set.  We require the reduced row-echelon form of <m>A</m>:
-          <md>
-<mrow>\begin{pmatrix}
-2 \amp 3 \amp 3 \amp 1 \amp 4 \\
-1 \amp 1 \amp -1 \amp -1 \amp -3 \\
-3 \amp 2 \amp -8 \amp -1 \amp 1
-\end{pmatrix} \rref
-            \begin{pmatrix}
-\leading1 \amp 0 \amp -6 \amp 0 \amp 3 \\
-0 \amp \leading1 \amp 5 \amp 0 \amp -2 \\
-0 \amp 0 \amp 0 \amp \leading1 \amp 4
-\end{pmatrix}</mrow>
-</md>
-          The third and fifth columns are free, so we can apply <xref provisional="theorem-?"/> and take the set <m>T</m> to have the two vectors
-          <md>
-<mrow>T = \setof{\begin{pmatrix}
-6 \\
--5 \\
-1 \\
-0 \\
-0
-\end{pmatrix},\,\begin{pmatrix}
--3 \\
-2 \\
-0 \\
--4 \\
-1
-\end{pmatrix}}</mrow>
-</md>.
-        </p>
-      </solution>
-    </exercise>
-
-    <exercise xml:id="exercise-li-24">
-      <statement>
-        <p>
-          For the matrix <m>A</m> below, find a set of vectors <m>S</m> such that (1) <m>S</m> is linearly independent, and (2) the span of <m>S</m> equals the null space of <m>A</m>.
-          <md>
-<mrow>A = \begin{pmatrix}
-1 \amp 1 \amp 6 \amp -8 \\
-1 \amp -2 \amp 0 \amp 1 \\
--2 \amp 1 \amp -6 \amp 7
-\end{pmatrix}</mrow>
-</md>
-        </p>
-      </statement>
-      <solution xml:id="solution-li-24">
-        <p>
-          <xref provisional="theorem-?" /> says that if we find the vector form of the solutions to the homogeneous system <m>Ax=0</m>, then the spanning vectors will have the desired properties.  We row-reduce <m>A</m>, viewing it as the augmented matrix of a homogeneous system with an invisible columns of zeros as the last column:
-          <md>
-<mrow>\begin{pmatrix}
-1 \amp 1 \amp 6 \amp -8 \\
-1 \amp -2 \amp 0 \amp 1 \\
--2 \amp 1 \amp -6 \amp 7
-\end{pmatrix} \rref
-            \begin{pmatrix}
-\leading1 \amp 0 \amp 4 \amp -5 \\
-0 \amp 1 \amp 2 \amp -3 \\
-0 \amp 0 \amp 0 \amp 0
-\end{pmatrix}</mrow>
-</md>
-          Moving to the parametric vector form of the solutions (<xref provisional="theorem-?"/>), with free variables <m>x_3</m> and <m>x_4</m>, the solutions to the consistent system <m>Ax=0</m> (it is consistent: see <xref provisional="theorem-?"/>) can be expressed as
-          <md>
-<mrow>\begin{pmatrix}
-x_1 \\
-x_2 \\
-x_3 \\
-x_4
-\end{pmatrix} = x_3\begin{pmatrix}
--4 \\
--2 \\
-1 \\
-0
-\end{pmatrix} + x_4\begin{pmatrix}
-5 \\
-3 \\
-0 \\
-1
-\end{pmatrix}</mrow>
-</md>.
-          Thus we can take <m>S</m> to be
-          <md>
-<mrow>S = \setof{\begin{pmatrix}
--4 \\
--2 \\
-1 \\
-0
-\end{pmatrix},\, \begin{pmatrix}
-5 \\
-3 \\
-0 \\
-1
-\end{pmatrix}}</mrow>
-</md>.
-        </p>
-      </solution>
-    </exercise>
-
-    <exercise xml:id="exercise-li-30">
-      <statement>
-        <p>
-          Suppose that <m>S = \{v_1,v_2,v_3\}</m> is a set of three vectors in <m>\R^{873}</m>.  Prove that the set
-          <md>
-<mrow>T = \bigl\{2v_1+3v_2+v_3,\, v_1-v_2-2v_3,\, 2v_1+v_2-v_3\bigr\}</mrow>
-</md>
-          is linearly dependent.
-        </p>
-      </statement>
-      <solution xml:id="solution-li-30">
-        <p>
-          According to Definition <xref provisional="defn-?" />, we need to find scalars <m>a_1,a_2,a_3</m>, not all equal to zero, such that
-          <md>
-<mrow>a_1\bigl(2{v}_1+3{v}_2+{v}_3\bigr) +
-            a_2\bigl({v}_1-{v}_2-2{v}_3\bigr) +
-            a_3\bigl(2{v}_1+{v}_2-{v}_3\bigr) = 0</mrow>
-</md>.
-          We can rearrange this vector equation to
-          <md>
-<mrow>\bigl(2a_1+a_2+2a_3\bigr){v}_1+
-                    \bigl(3a_1-a_2+a_3\bigr){v}_2+
-                    \bigl(a_1-2a_2-a_3\bigr){v}_3
-                    = 0</mrow>
-</md>
-          We can certainly make this vector equation true if we can determine values for the <m>a</m><rsq/>s such that
-          <md>
-<mrow>\left\{\begin{alignedat}{4}
-2a_1 \amp {}+{} \amp a_2 \amp {}+{} \amp a_3 \amp {}={} \amp 0 \amp {} \\
-3a_1 \amp {}-{} \amp a_2 \amp {}+{} \amp a_3 \amp {}={} \amp 0 \amp {} \\
-a_1 \amp {}-{} \amp 2a_2 \amp {}-{} \amp a_3 \amp {}={} \amp 0 \amp .
-\end{alignedat}\right</mrow>
-</md>.
-          This is a homogeneous system of equations, and it has infinitely many solutions.  By the now familiar techniques, you can find one such solution to be <m>a_1=3</m>, <m>a_2=4</m>, <m>a_3=-5</m>, which you can (and should!) check in the original relation of linear dependence on <m>T</m> above.
-        </p>
-
-        <p>Note that simply writing down the three scalars, and demonstrating that they provide a nontrivial relation of linear dependence on <m>T</m>, could be considered an ironclad solution.  But it would not have been very informative for you if we had only done just that here.  Compare this solution very carefully with the solution to <xref ref="exercise-li-31" text="type-global"/>.</p>
-      </solution>
-    </exercise>
-
-    <exercise xml:id="exercise-li-31">
-      <statement>
-        <p>
-          Suppose that <m>S = \{v_1,v_2,v_3\}</m> is a linearly independent set of three vectors in <m>\R^{873}</m>.  Prove that the set
-          <md>
-<mrow>T = \bigl\{2v_1+3v_2+v_3,\, v_1-v_2+2v_3,\, 2v_1+v_2-v_3\bigr\}</mrow>
-</md>
-          is linearly independent.
-        </p>
-      </statement>
-      <solution xml:id="solution-li-31">
-        <p>
-          According to Definition <xref provisional="defn-?" />, we need show that if <m>a_1,a_2,a_3</m> are any scalars satisfying
-          <md>
-<mrow>a_1\bigl(2{v}_1+3{v}_2+{v}_3\bigr) +
-            a_2\bigl({v}_1-{v}_2+2{v}_3\bigr) +
-            a_3\bigl(2{v}_1+{v}_2-{v}_3\bigr) = 0</mrow>
-</md>,
-          then necessarily <m>a_1=a_2=a_3=0</m>.
-          We can rearrange this vector equation to
-          <md>
-<mrow>\bigl(2a_1+a_2+2a_3\bigr){v}_1+
-                    \bigl(3a_1-a_2+a_3\bigr){v}_2+
-                    \bigl(a_1+2a_2-a_3\bigr){v}_3
-                    = 0</mrow>
-</md>.
-          Because the set <m>S=\setof{v,v_2,v_3}</m> was assumed to be linearly independent, by <xref provisional="definition-?"/> we <em>must</em> conclude that
-          <md>
-<mrow>\left\{\begin{alignedat}{4}
-2a_1 \amp {}+{} \amp a_2 \amp {}+{} \amp a_3 \amp {}={} \amp 0 \amp {} \\
-3a_1 \amp {}-{} \amp a_2 \amp {}+{} \amp a_3 \amp {}={} \amp 0 \amp {} \\
-a_1 \amp {}+{} \amp 2a_2 \amp {}-{} \amp a_3 \amp {}={} \amp 0 \amp .
-\end{alignedat}\right</mrow>
-</md>.
-          By the familiar methods, you can check that this homogeneous system of linear equations admits only the trivial solution <m>a_1=a_2=a_3=0</m>, as desired.
-        </p>
-
-        <p>Compare this solution very carefully with <xref ref="exercise-li-30" text="type-global"/>, noting especially how this problem required (and used) the hypothesis that the original set be linearly independent, and how this solution feels more like a proof, while the previous problem could be solved with a fairly simple demonstration of any nontrivial relation of linear dependence.</p>
-      </solution>
-    </exercise>
-
-    <exercise xml:id="exercise-li-32">
-      <statement>
-        <p>
-          Let <m>W</m> be the span of the set of five vectors in <m>\R^3</m> given below.  Find a set <m>T</m> of three vectors in <m>W</m> such that <m>W=\Span T</m>.
-          <md>
-<mrow>W = \Span\setof{\begin{pmatrix}
-2 \\
-1 \\
-1
-\end{pmatrix},\,\begin{pmatrix}
--1 \\
--1 \\
-1
-\end{pmatrix},\,\begin{pmatrix}
-1 \\
-2 \\
-3
-\end{pmatrix},\,
-            \begin{pmatrix}
-3 \\
-1 \\
-3
-\end{pmatrix},\,\begin{pmatrix}
-0 \\
-1 \\
--3
-\end{pmatrix}}</mrow>
-</md>.
-        </p>
-      </statement>
-      <solution xml:id="solution-li-32">
-        <p>
-          not copied/written yet.
-        </p>
-      </solution>
-    </exercise>
-
-
-  </exercises>
-  -->
 
 </section>

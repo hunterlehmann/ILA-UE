@@ -399,7 +399,7 @@ the license is included in gfdl.xml.
                 </md>
                 There is no actual solution to this system due to measurement
                 error, but here is the best-fitting ellipse:
-                <image xml:id="asteroid-best-fit-ellipse" width="80%">
+            </p><image xml:id="asteroid-best-fit-ellipse" width="80%">
                     <shortdescription>
                         Six measured asteroid positions and a red best-fit
                         ellipse on a coordinate grid.
@@ -442,7 +442,6 @@ the license is included in gfdl.xml.
                       \end{tikzpicture}
                     </latex-image>
                 </image>
-            </p>
         </convention>
         <convention>
             <title>Computer Science</title>

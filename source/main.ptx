@@ -49,7 +49,6 @@
       <xi:include href="./systems-eqns.ptx" />
       <xi:include href="./row-reduction.ptx" />
       <xi:include href="./parametric-form.ptx" />
-	<!--  <xi:include href="./ch2exercises.ptx" /> -->
     </chapter>
 
     <chapter xml:id="chap-geometry">

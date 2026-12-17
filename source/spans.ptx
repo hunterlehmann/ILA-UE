@@ -627,7 +627,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
       </figure>
       
             <question>
-        <title>Span of two vectors in <m>\R^2</m></title>
+        <title>Span of Two Vectors in <m>\R^2</m></title>
         <figure>
           <caption>Interactive picture of a span of two vectors in <m>\R^2</m>.  </caption>
           <interactive
@@ -649,7 +649,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
 
 
       <question>
-        <title>Span of two vectors in <m>\R^3</m></title>
+        <title>Span of Two Vectors in <m>\R^3</m></title>
         <figure>
           <caption>Interactive picture of a span of two vectors in <m>\R^3</m>.  </caption>
           <interactive
@@ -669,7 +669,7 @@ v_1 \amp v_2 \amp \cdots \amp v_k \amp b \\
       </question>
 
       <question>
-        <title>Span of three vectors in <m>\R^3</m></title>
+        <title>Span of Three Vectors in <m>\R^3</m></title>
         <figure>
           <caption>Interactive picture of a span of three vectors in <m>\R^3</m>.  </caption>
           <interactive

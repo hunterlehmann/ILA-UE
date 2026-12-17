@@ -595,7 +595,7 @@ z \amp {}={} \amp 3. \amp {}
     <p>If an augmented matrix is in reduced row echelon form, the corresponding linear system is viewed as <em>solved</em>.  We will see below why this is the case, and we will show that any matrix can be put into reduced row echelon form using only row operations.</p>
 
     <problem>
-	<title>Why the word <q>pivot</q>?</title>
+	<title>Why the Word <q>Pivot</q>?</title>
       <p>Consider the following system of equations:
         <md>
 <mrow>\left\{\begin{alignedat}{3}
