@@ -169,8 +169,7 @@ eBookConfig.runestone_version = '8.4.6';
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
 \newcommand{\amp}{&amp;}
-\definecolor{fillinmathshade}{gray}{0.9}
-\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\newcommand{\fillinmath}[1]{\mathchoice{\underline{\displaystyle     \phantom{\ \,#1\ \,}}}{\underline{\textstyle        \phantom{\ \,#1\ \,}}}{\underline{\scriptstyle      \phantom{\ \,#1\ \,}}}{\underline{\scriptscriptstyle\phantom{\ \,#1\ \,}}}}
 \)</span></div>
 <div class="ptx-page">
 <div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
@@ -528,40 +527,43 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="para" id="sec-rank-thm-4">The reader may have observed a relationship between the column space and the null space of a matrix.  In <a href="sec-subspaces.html#subspaces-col-nul-1" class="xref" data-knowl="./knowl/xref/subspaces-col-nul-1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.6.16">Example 16 of Section 2.6</a>, the column space and the null space of a <span class="process-math">\(3\times 2\)</span> matrix are both lines, in <span class="process-math">\(\R^2\)</span> and <span class="process-math">\(\R^3\text{,}\)</span> respectively:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;">
-<img src="generated/latex-image/sec-rank-thm-5.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-5-description" style="width: 133.33%; margin-left: -16.67%;">
-<div class="para" id="sec-rank-thm-5-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;">
+<img src="generated/latex-image/sec-rank-thm-5.svg" role="img" class="contained" alt="A matrix A, its null space, and its column space"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-5-description" style="width: 88.89%; margin-left: 5.56%;">
+<div class="para" id="sec-rank-thm-5-2-1">The matrix <span class="process-math">\(A=\begin{pmatrix} 1 \amp 1 \\ 1 \amp 1 \\ 1 \amp 1\end{pmatrix}\text{,}\)</span> its null space (a line in <span class="process-math">\(R^2\)</span>), and its column space (a line in <span class="process-math">\(R^3\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
-<div class="para" id="sec-rank-thm-6">In <a href="sec-solution-sets.html#solnsets-eg-plane2" class="xref" data-knowl="./knowl/xref/solnsets-eg-plane2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.4.13: The solution set is a plane">Example 13 of Section 2.4</a>, the null space of the <span class="process-math">\(2\times 3\)</span> matrix <span class="process-math">\(\bigl(\begin{smallmatrix}1&amp;-1&amp;2\\-2&amp;2&amp;-4\end{smallmatrix}\bigr)\)</span> is a plane in <span class="process-math">\(\R^3\text{,}\)</span> and the column space the line in <span class="process-math">\(\R^2\)</span> spanned by <span class="process-math">\({1\choose-2}\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-rank-thm-6">In <a href="sec-solution-sets.html#solnsets-eg-plane2" class="xref" data-knowl="./knowl/xref/solnsets-eg-plane2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.4.13: The Solution Set is a Plane">Example 13 of Section 2.4</a>, the null space of the <span class="process-math">\(2\times 3\)</span> matrix <span class="process-math">\(\bigl(\begin{smallmatrix}1&amp;-1&amp;2\\-2&amp;2&amp;-4\end{smallmatrix}\bigr)\)</span> is a plane in <span class="process-math">\(\R^3\text{,}\)</span> and the column space the line in <span class="process-math">\(\R^2\)</span> spanned by <span class="process-math">\({1\choose-2}\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;">
-<img src="generated/latex-image/sec-rank-thm-7.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-7-description" style="width: 133.33%; margin-left: -16.67%;">
-<div class="para" id="sec-rank-thm-7-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;">
+<img src="generated/latex-image/sec-rank-thm-7.svg" role="img" class="contained" alt="A matrix A, its null space, and its column space."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-7-description" style="width: 88.89%; margin-left: 5.56%;">
+<div class="para" id="sec-rank-thm-7-2-1">The matrix <span class="process-math">\(A=\begin{pmatrix} 1 \amp -1 \amp 2 \\ -2 \amp 2 \amp -4 \end{pmatrix}\text{,}\)</span> its null space (a plane in <span class="process-math">\(\R^3\)</span>), and its column space (a line in <span class="process-math">\(\R^2\)</span>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
 <div class="para" id="sec-rank-thm-8">In <a href="sec-solution-sets.html#solnsets-line-plane" class="xref" data-knowl="./knowl/xref/solnsets-line-plane.html" data-reveal-label="Reveal" data-close-label="Close" title="Interactive 2.4.21: Solution Set and Span of the Columns (3)">Interactive 21 of Section 2.4</a>, the null space of a <span class="process-math">\(3\times 3\)</span> matrix is a line in <span class="process-math">\(\R^3\text{,}\)</span> and the column space is a plane in <span class="process-math">\(\R^3\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;">
-<img src="generated/latex-image/sec-rank-thm-9.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-9-description" style="width: 133.33%; margin-left: -16.67%;">
-<div class="para" id="sec-rank-thm-9-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;">
+<img src="generated/latex-image/sec-rank-thm-9.svg" role="img" class="contained" alt="A matrix A, its null space, and its column space."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-9-description" style="width: 88.89%; margin-left: 5.56%;">
+<div class="para" id="sec-rank-thm-9-2-1">The matrix <span class="process-math">\(A=\begin{pmatrix} 1 \amp 0 \amp -1 \\ 0 \amp 1 \amp 1 \\ 1 \amp 1 \amp 0\end{pmatrix}\text{,}\)</span> its null space (a line in <span class="process-math">\(\R^3\)</span>), and its column space (a plane in <span class="process-math">\(\R^3\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div></details>
 </div>
 <div class="para" id="sec-rank-thm-10">In all examples, the dimension of the column space plus the dimension of the null space is equal to the number of <em class="emphasis">columns</em> of the matrix.  This is the content of the rank theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="definition definition-like" id="sec-rank-thm-11"><h2 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rank &amp; Nullity.</span>
 </h2>
-<div class="para" id="sec-rank-thm-11-10-1">The <dfn class="terminology">rank</dfn> of a matrix <span class="process-math">\(A\text{,}\)</span> written <span class="process-math">\(\rank(A)\text{,}\)</span> is the dimension of the column space <span class="process-math">\(\Col(A)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-11-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-rank-thm-11-11-1">The <dfn class="terminology">rank</dfn> of a matrix <span class="process-math">\(A\text{,}\)</span> written <span class="process-math">\(\rank(A)\text{,}\)</span> is the dimension of the column space <span class="process-math">\(\Col(A)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-11-11-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
-<div class="para" id="sec-rank-thm-11-10-2">The <dfn class="terminology">nullity</dfn> of a matrix <span class="process-math">\(A\text{,}\)</span> written <span class="process-math">\(\nullity(A)\text{,}\)</span> is the dimension of the null space <span class="process-math">\(\Nul(A)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-11-10-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-rank-thm-11-11-2">The <dfn class="terminology">nullity</dfn> of a matrix <span class="process-math">\(A\text{,}\)</span> written <span class="process-math">\(\nullity(A)\text{,}\)</span> is the dimension of the null space <span class="process-math">\(\Nul(A)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-11-11-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 2.9.1"><a tabindex="-1" href="#sec-rank-thm-11" title="Copy heading and permalink for Definition 2.9.1" aria-label="Copy heading and permalink for Definition 2.9.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.9.1: Rank &amp; Nullity"><a tabindex="-1" href="#sec-rank-thm-11" title="Copy heading and permalink for Definition 2.9.1: Rank &amp; Nullity" aria-label="Copy heading and permalink for Definition 2.9.1: Rank &amp; Nullity">🔗</a></div>
 </article>
 <div class="para" id="sec-rank-thm-12">The rank of a matrix <span class="process-math">\(A\)</span> gives us important information about the solutions to <span class="process-math">\(Ax=b\text{.}\)</span>  Recall from <a href="sec-matrix-equations.html#matrixeq-spans-consistency" class="xref" data-knowl="./knowl/xref/matrixeq-spans-consistency.html" data-reveal-label="Reveal" data-close-label="Close" title="Note: Spans and Consistency">Spans and Consistency</a> that <span class="process-math">\(Ax=b\)</span> is consistent exactly when <span class="process-math">\(b\)</span> is in the span of the columns of <span class="process-math">\(A\text{,}\)</span> in other words when <span class="process-math">\(b\)</span> is in the column space of <span class="process-math">\(A\text{.}\)</span>  Thus, <span class="process-math">\(\rank(A)\)</span> is the dimension of the set of <span class="process-math">\(b\)</span> with the property that <span class="process-math">\(Ax=b\)</span> is consistent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec-rank-thm-13">
-<div class="para">We know that the rank of <span class="process-math">\(A\)</span> is equal to the number of <a href="sec-row-reduction.html#defn-pivot-pos" class="xref" data-knowl="./knowl/xref/defn-pivot-pos.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.14: Pivots">pivot columns</a> (see <a href="sec-dimension.html#dimension-basis-colspace" class="xref" data-knowl="./knowl/xref/dimension-basis-colspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.10">Theorem 10 of Section 2.7</a>), and the nullity of <span class="process-math">\(A\)</span> is equal to the number of free variables (see <a href="sec-dimension.html#dimension-basis-nulspace" class="xref" data-knowl="./knowl/xref/dimension-basis-nulspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.17">Theorem 17 of Section 2.7</a>), which is the number of columns without pivots.  To summarize:</div>
+<div class="para">We know that the rank of <span class="process-math">\(A\)</span> is equal to the number of <a href="sec-row-reduction.html#defn-pivot-pos" class="xref" data-knowl="./knowl/xref/defn-pivot-pos.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.14: Pivots">pivot columns</a> (see <a href="sec-dimension.html#dimension-basis-colspace" class="xref" data-knowl="./knowl/xref/dimension-basis-colspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.9">Theorem 9 of Section 2.7</a>), and the nullity of <span class="process-math">\(A\)</span> is equal to the number of free variables (see <a href="sec-dimension.html#dimension-basis-nulspace" class="xref" data-knowl="./knowl/xref/dimension-basis-nulspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.15">Theorem 15 of Section 2.7</a>), which is the number of columns without pivots.  To summarize:</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/defn-pivot-pos.html ./knowl/xref/dimension-basis-colspace.html ./knowl/xref/dimension-basis-nulspace.html" id="sec-rank-thm-13-6">
 \begin{align*}
 \rank(A) = \dim\Col(A) \amp= \text{the number of columns with pivots}\\
@@ -606,7 +608,7 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para" id="sec-rank-thm-16">The rank theorem theorem is really the culmination of this chapter, as it gives a strong relationship between the null space of a matrix (the solution set of <span class="process-math">\(Ax=0\)</span>) with the column space (the set of vectors <span class="process-math">\(b\)</span> making <span class="process-math">\(Ax=b\)</span> consistent), our two primary objects of interest.  The more freedom we have in choosing <span class="process-math">\(x\)</span> the less freedom we have in choosing <span class="process-math">\(b\)</span> and vice versa.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <details id="sec-rank-thm-17" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rank and nullity.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rank and Nullity.</span>
 </h2></summary>
 <article class="example example-like knowl__content">
 <div class="para" id="sec-rank-thm-17-2">Here is a concrete example of the rank theorem and the interplay between the degrees of freedom we have in choosing <span class="process-math">\(x\)</span> and <span class="process-math">\(b\)</span> in a matrix equation <span class="process-math">\(Ax=b\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-17-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -631,24 +633,51 @@ A = \begin{pmatrix}
 </div>
 <div class="para" id="sec-rank-thm-17-4">These facts have natural interpretations.  For the matrix <span class="process-math">\(A\text{:}\)</span> the set of all latitudes and longitudes in <span class="process-math">\(\R^3\)</span> is a plane, and the set of points with the same latitude and longitude in <span class="process-math">\(\R^3\)</span> is a line; and for the matrix <span class="process-math">\(B\text{:}\)</span> the set of all heights in <span class="process-math">\(\R^3\)</span> is a line, and the set of points at a given height in <span class="process-math">\(\R^3\)</span> is a plane.  As the rank theorem tells us, we “trade off” having more choices for <span class="process-math">\(x\)</span> for having more choices for <span class="process-math">\(b\text{,}\)</span> and vice versa.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-17-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 2.9.3: Rank and nullity"><a tabindex="-1" href="#sec-rank-thm-17" title="Copy heading and permalink for Example 2.9.3: Rank and nullity" aria-label="Copy heading and permalink for Example 2.9.3: Rank and nullity">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.9.3: Rank and Nullity"><a tabindex="-1" href="#sec-rank-thm-17" title="Copy heading and permalink for Example 2.9.3: Rank and Nullity" aria-label="Copy heading and permalink for Example 2.9.3: Rank and Nullity">🔗</a></div>
 </article></details>
 <div class="para" id="sec-rank-thm-18">The rank theorem is a prime example of how we use the theory of linear algebra to say something qualitative about a system of equations without ever solving it.  This is, in essence, the power of the subject.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <details id="sec-rank-thm-19" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The rank is 2 and the nullity is 2.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Rank is 2 and the Nullity is 2.</span>
 </h2></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="sec-rank-thm-19-2">Consider the following matrix and its reduced row echelon form:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical" id="sec-rank-thm-19-2">
+<div class="para">Consider the following matrix and its reduced row echelon form:</div>
+<div class="displaymath process-math" id="sec-rank-thm-19-2-1">
+\begin{align*}
+A =
+\underset{
+\substack{
+\underbrace{\hphantom{\boxed{-2}\quad\boxed{-3}}}_{\mhb{\text{basis of }\Col(A)}}
+\qquad\qquad
+}
+}{
+\left(\begin{array}{rrrr}
+\mhb{\boxed{1}} \amp \mhb{\boxed{2}} \amp 0 \amp -1 \\
+\mhb{\boxed{-2}} \amp \mhb{\boxed{-3}} \amp 4 \amp 5 \\
+\mhb{\boxed{2}} \amp \mhb{\boxed{-4}} \amp 0 \amp -2
+\end{array}\right)
+}
+\amp \xrightarrow{\mathrm{RREF}}
+\underset{
+\substack{
+\qquad\qquad
+\underbrace{\hphantom{\boxed{-8}\quad\boxed{7}}}_{\mhg{\text{free variables}}}
+}
+}{
+\left(\begin{array}{rrrr}
+1 \amp 0 \amp \mhg{\boxed{-8}} \amp \mhg{\boxed{7}} \\
+0 \amp 1 \amp \mhg{\boxed{4}} \amp \mhg{\boxed{3}} \\
+0 \amp 0 \amp \mhg{\boxed{0}} \amp \mhg{\boxed{0}}
+\end{array}\right)
+}
+\end{align*}
 </div>
-<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;">
-<img src="generated/latex-image/sec-rank-thm-19-3.svg" role="img" class="contained" alt=""><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-19-3-description" style="width: 133.33%; margin-left: -16.67%;">
-<div class="para" id="sec-rank-thm-19-3-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="sec-rank-thm-19-4">
+<div class="para logical" id="sec-rank-thm-19-3">
 <div class="para">A basis for <span class="process-math">\(\Col(A)\)</span> is given by the pivot columns:</div>
-<div class="displaymath process-math" id="sec-rank-thm-19-4-2">
+<div class="displaymath process-math" id="sec-rank-thm-19-3-2">
 \begin{gather*}
 \left\{\begin{pmatrix}
 1 \\
@@ -663,11 +692,11 @@ A = \begin{pmatrix}
 </div>
 <div class="para">so <span class="process-math">\(\rank(A) = \dim\Col(A) = 2\text{.}\)</span>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="sec-rank-thm-19-5">
-<div class="para">Since there are two free variables <span class="process-math">\(x_3,x_4\text{,}\)</span> the null space of <span class="process-math">\(A\)</span> has two vectors (see <a href="sec-dimension.html#dimension-basis-nulspace" class="xref" data-knowl="./knowl/xref/dimension-basis-nulspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.17">Theorem 17 of Section 2.7</a>):</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/dimension-basis-nulspace.html" id="sec-rank-thm-19-5-4">
+<div class="para logical" id="sec-rank-thm-19-4">
+<div class="para">Since there are two free variables <span class="process-math">\(x_3,x_4\text{,}\)</span> the null space of <span class="process-math">\(A\)</span> has two vectors (see <a href="sec-dimension.html#dimension-basis-nulspace" class="xref" data-knowl="./knowl/xref/dimension-basis-nulspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.15">Theorem 15 of Section 2.7</a>):</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/dimension-basis-nulspace.html" id="sec-rank-thm-19-4-4">
 \begin{gather*}
 \left\{\begin{pmatrix}
 8 \\
@@ -684,51 +713,45 @@ A = \begin{pmatrix}
 </div>
 <div class="para">so <span class="process-math">\(\nullity(A) = 2\text{.}\)</span>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="sec-rank-thm-19-6">In this case, the rank theorem says that <span class="process-math">\(2 + 2 = 4\text{,}\)</span> where 4 is the number of columns.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-rank-thm-19-5">In this case, the rank theorem says that <span class="process-math">\(2 + 2 = 4\text{,}\)</span> where 4 is the number of columns.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-19-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 2.9.4: The rank is 2 and the nullity is 2"><a tabindex="-1" href="#sec-rank-thm-19" title="Copy heading and permalink for Example 2.9.4: The rank is 2 and the nullity is 2" aria-label="Copy heading and permalink for Example 2.9.4: The rank is 2 and the nullity is 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.9.4: The Rank is 2 and the Nullity is 2"><a tabindex="-1" href="#sec-rank-thm-19" title="Copy heading and permalink for Example 2.9.4: The Rank is 2 and the Nullity is 2" aria-label="Copy heading and permalink for Example 2.9.4: The Rank is 2 and the Nullity is 2">🔗</a></div>
 </article></details>
 <details id="sec-rank-thm-20" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
-<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rank is 1, nullity is 2.</span>
+<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rank is 1, Nullity is 2.</span>
 </h2></summary>
 <article class="question example-like knowl__content">
-<figure class="figure figure-like" id="sec-rank-thm-20-2"><div class="interactive-iframe-container">
-<iframe src="external/iframes/Axequalsb-if.html?captions=rankthm" id="sec-rank-thm-20-2-2" style="width:540px; height:405px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-20-2-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="sec-rank-thm-20-2-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-20-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="sec-rank-thm-20-2"><div class="interactive-iframe-container"><iframe src="external/iframes/Axequalsb-if.html?captions=rankthm" id="sec-rank-thm-20-2-2" style="width:540px; height:540px; display: block; " title="Interactive demo to explore the solutions of a matrix equation for a matrix with rank 1 and nullity 2."></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="sec-rank-thm-20-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="sec-rank-thm-20-2-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<details id="sec-rank-thm-20-2-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="sec-rank-thm-20-2-2-3-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-20-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#sec-rank-thm-20-2-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="para" id="sec-rank-thm-20-2-2-2-1">Drag the vectors <span class="process-math">\(x\)</span> and <span class="process-math">\(b\)</span> in either panel to see the solution set.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-20-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#sec-rank-thm-20-2-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>This <span class="process-math">\(3\times 3\)</span> matrix has rank 1 and nullity 2.  The violet plane on the left is the null space, and the violet line on the right is the column space.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.9.6"><a tabindex="-1" href="#sec-rank-thm-20-2" title="Copy heading and permalink for Figure 2.9.6" aria-label="Copy heading and permalink for Figure 2.9.6">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.9.5: Rank is 1, nullity is 2"><a tabindex="-1" href="#sec-rank-thm-20" title="Copy heading and permalink for Interactive 2.9.5: Rank is 1, nullity is 2" aria-label="Copy heading and permalink for Interactive 2.9.5: Rank is 1, nullity is 2">🔗</a></div>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.9.5: Rank is 1, Nullity is 2"><a tabindex="-1" href="#sec-rank-thm-20" title="Copy heading and permalink for Interactive 2.9.5: Rank is 1, Nullity is 2" aria-label="Copy heading and permalink for Interactive 2.9.5: Rank is 1, Nullity is 2">🔗</a></div>
 </article></details>
 <details id="sec-rank-thm-21" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
-<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rank is 2, nullity is 1.</span>
+<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rank is 2, Nullity is 1.</span>
 </h2></summary>
 <article class="question example-like knowl__content">
-<figure class="figure figure-like" id="sec-rank-thm-21-2"><div class="interactive-iframe-container">
-<iframe src="external/iframes/Axequalsb-if.html?mat=1,-1,2:-1,2,4&amp;captions=rankthm" id="sec-rank-thm-21-2-2" style="width:540px; height:405px; display: block; " title=""></iframe><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="sec-rank-thm-21-2-2-description" style="width: 80%; margin-left: 10%;"> 
-<div class="para" id="sec-rank-thm-21-2-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-21-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-</div></details>
-</div>
+<figure class="figure figure-like" id="sec-rank-thm-21-2"><div class="interactive-iframe-container"><iframe src="external/iframes/Axequalsb-if.html?mat=1,-1,2:-1,2,4&amp;captions=rankthm" id="sec-rank-thm-21-2-2" style="width:540px; height:540px; display: block; " title="Interactive demo to explore solutions of a matrix equation for a matrix with rank 2 and nullity 1."></iframe></div>
 <div class="interactive-iframe-container__opener"><a href="sec-rank-thm-21-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="instructions interactive__instructions">
-<details id="sec-rank-thm-21-2-2-3" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<details id="sec-rank-thm-21-2-2-2" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
 <div class="solution-like knowl__content">
-<div class="para" id="sec-rank-thm-21-2-2-3-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-21-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#sec-rank-thm-21-2-2-3" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
+<div class="para" id="sec-rank-thm-21-2-2-2-1">Drag the vectors <span class="process-math">\(x\)</span> and <span class="process-math">\(b\)</span> in either panel to see the solution set.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-21-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#sec-rank-thm-21-2-2-2" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.9.8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>This <span class="process-math">\(3\times 3\)</span> matrix has rank 2 and nullity 1.  The violet line on the left is the null space, and the violet plane on the right is the column space.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.9.8"><a tabindex="-1" href="#sec-rank-thm-21-2" title="Copy heading and permalink for Figure 2.9.8" aria-label="Copy heading and permalink for Figure 2.9.8">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.9.7: Rank is 2, nullity is 1"><a tabindex="-1" href="#sec-rank-thm-21" title="Copy heading and permalink for Interactive 2.9.7: Rank is 2, nullity is 1" aria-label="Copy heading and permalink for Interactive 2.9.7: Rank is 2, nullity is 1">🔗</a></div>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.9.7: Rank is 2, Nullity is 1"><a tabindex="-1" href="#sec-rank-thm-21" title="Copy heading and permalink for Interactive 2.9.7: Rank is 2, Nullity is 1" aria-label="Copy heading and permalink for Interactive 2.9.7: Rank is 2, Nullity is 1">🔗</a></div>
 </article></details>
 <section class="exercises" id="sec-rank-thm-22">
 <h2 class="heading hide-type">
@@ -794,11 +817,11 @@ A = \begin{pmatrix}
 <div class="para logical" id="sec-rank-thm-22-3-2-1">
 <div class="para">True.  First we recall that since <span class="process-math">\(A\)</span> has <span class="process-math">\(10\)</span> rows, the column space of <span class="process-math">\(A\)</span> is a subspace of <span class="process-math">\({\bf R}^{10}\text{.}\)</span> By the Rank Theorem and the fact that the null space is a line, we get</div>
 <div class="displaymath process-math" id="sec-rank-thm-22-3-2-1-5">
-\begin{gather*}
-\dim(\Col \ A) + \dim(\Nul \ A) = 11, \qquad
-\dim(\Col \ A) + 1 = 11, \qquad
-\dim(\Col \ A) = 10\text{.}
-\end{gather*}
+\begin{align*}
+\dim(\Col \ A) + \dim(\Nul \ A) \amp = 11\\
+\dim(\Col \ A) + 1 \amp = 11\\
+\dim(\Col \ A) \amp = 10\text{.}
+\end{align*}
 </div>
 <div class="para">Therefore, <span class="process-math">\(\Col(A)\)</span> is a <span class="process-math">\(10\)</span>-dimensional subspace of <span class="process-math">\({\bf R}^{10}\text{,}\)</span> which is just another way of saying <span class="process-math">\(\Col(A) = {\bf R}^{10}\text{.}\)</span>
 </div>
@@ -865,20 +888,20 @@ A = \begin{pmatrix}
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 2.9.4"><a tabindex="-1" href="#sec-rank-thm-22-4" title="Copy heading and permalink for Exercise 2.9.4" aria-label="Copy heading and permalink for Exercise 2.9.4">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="sec-rank-thm-22-5"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="para" id="sec-rank-thm-22-5-1-1">Is there a <span class="process-math">\(3 \times 3\)</span> matrix <span class="process-math">\(A\)</span> with the property that <span class="process-math">\(\textup{Nul}(A) = \textup{Col}(A)\text{?}\)</span>  If so, write one.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-rank-thm-22-5-1-1">Is there a <span class="process-math">\(3 \times 3\)</span> matrix <span class="process-math">\(A\)</span> with the property that <span class="process-math">\(\Nul(A) = \Col(A)\text{?}\)</span>  If so, write one.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="sec-rank-thm-22-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
 <div class="para logical" id="sec-rank-thm-22-5-2-1">
-<div class="para">No: if <span class="process-math">\(\textup{Nul}(A) = \textup{Col}(A)\text{,}\)</span> then by the Rank Theorem,</div>
+<div class="para">No: if <span class="process-math">\(\Nul(A) = \Col(A)\text{,}\)</span> then by the Rank Theorem,</div>
 <div class="displaymath process-math" id="sec-rank-thm-22-5-2-1-2">
 \begin{gather*}
-3 = \dim(\textup{Nul} \ A) + \dim(\textup{Col} \ A) = 2
-\dim(\textup{Nul} \ A)\text{.}
+3 = \dim(\Nul \ A) + \dim(\Col \ A) = 2
+\dim(\Nul \ A)\text{.}
 \end{gather*}
 </div>
-<div class="para">This would mean <span class="process-math">\(\dim(\textup{Nul} \ A) = 3/2\text{.}\)</span>
+<div class="para">This would mean <span class="process-math">\(\dim(\Nul \ A) = 3/2\text{.}\)</span>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -888,12 +911,12 @@ A = \begin{pmatrix}
 <div class="autopermalink" aria-hidden="true" data-description="Exercise 2.9.5"><a tabindex="-1" href="#sec-rank-thm-22-5" title="Copy heading and permalink for Exercise 2.9.5" aria-label="Copy heading and permalink for Exercise 2.9.5">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="sec-rank-thm-22-6"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="para" id="sec-rank-thm-22-6-1-1">Is there a <span class="process-math">\(2 \times 2\)</span> matrix <span class="process-math">\(A\)</span> with the property that <span class="process-math">\(\textup{Nul}(A) = \textup{Col}(A)\text{?}\)</span>  If so, write one.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-rank-thm-22-6-1-1">Is there a <span class="process-math">\(2 \times 2\)</span> matrix <span class="process-math">\(A\)</span> with the property that <span class="process-math">\(\Nul(A) = \Col(A)\text{?}\)</span>  If so, write one.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="sec-rank-thm-22-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para" id="sec-rank-thm-22-6-2-1">Yes: unlike in the <span class="process-math">\(3 \times 3\)</span> case, the Rank Theorem does not rule out the possibility that <span class="process-math">\(\textup{Nul}(A) = \textup{Col}(A)\text{.}\)</span>  However, it may take some time and trial and error to write such an <span class="process-math">\(A\text{.}\)</span>  One example is <span class="process-math">\(A = \begin{pmatrix}0 \amp 1 \\ 0 \amp 0\end{pmatrix}\text{.}\)</span>  Both its range and null space are the span of <span class="process-math">\(\begin{pmatrix}1 \\ 0\end{pmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-rank-thm-22-6-2-1">Yes: unlike in the <span class="process-math">\(3 \times 3\)</span> case, the Rank Theorem does not rule out the possibility that <span class="process-math">\(\Nul(A) = \Col(A)\text{.}\)</span>  However, it may take some time and trial and error to write such an <span class="process-math">\(A\text{.}\)</span>  One example is <span class="process-math">\(A = \begin{pmatrix}0 \amp 1 \\ 0 \amp 0\end{pmatrix}\text{.}\)</span>  Both its column space and null space are the span of <span class="process-math">\(\begin{pmatrix}1 \\ 0\end{pmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 2.9.6.1"><a tabindex="-1" href="#sec-rank-thm-22-6-2" title="Copy heading and permalink for Solution 2.9.6.1" aria-label="Copy heading and permalink for Solution 2.9.6.1">🔗</a></div>
 </div></details>
@@ -922,10 +945,11 @@ A = \begin{pmatrix}
 <div class="para logical" id="sec-rank-thm-22-8-2-1">
 <div class="para">We are told that <span class="process-math">\(\dim(\Col \ A) = 1\text{.}\)</span>  By the Rank Theorem:</div>
 <div class="displaymath process-math" id="sec-rank-thm-22-8-2-1-2">
-\begin{gather*}
-\dim(\Col \ A) + \dim(\Nul \ A) = 7, \qquad
-1 + \dim(\Nul \ A) = 7, \qquad \dim(\Nul \ A) = 6\text{.}
-\end{gather*}
+\begin{align*}
+\dim(\Col \ A) + \dim(\Nul \ A) \amp = 7\\
+1 + \dim(\Nul \ A) \amp = 7\\
+\dim(\Nul \ A) \amp = 6\text{.}
+\end{align*}
 </div>
 <div class="para">Also, the null space of <span class="process-math">\(A\)</span> lives in <span class="process-math">\({\bf R}^7\)</span> since <span class="process-math">\(A\)</span> has <span class="process-math">\(7\)</span> columns. Therefore, the set of solutions to <span class="process-math">\(Ax = 0\)</span> is <span class="process-math">\(6\)</span>-dimensional subspace of <span class="process-math">\({\bf R}^7\text{.}\)</span>
 </div>
@@ -945,10 +969,11 @@ A = \begin{pmatrix}
 <div class="para logical" id="sec-rank-thm-22-9-2-1">
 <div class="para">We are told that <span class="process-math">\(\dim(\Col \ A) = 5\text{.}\)</span>  By the Rank Theorem:</div>
 <div class="displaymath process-math" id="sec-rank-thm-22-9-2-1-2">
-\begin{gather*}
-\dim(\Col \ A) + \dim(\Nul \ A) = 7, \qquad
-5 + \dim(\Nul \ A) = 7, \qquad \dim(\Nul \ A) = 2\text{.}
-\end{gather*}
+\begin{align*}
+\dim(\Col \ A) + \dim(\Nul \ A) \amp = 7\\
+5 + \dim(\Nul \ A) \amp = 7\\
+\dim(\Nul \ A) \amp = 2\text{.}
+\end{align*}
 </div>
 <div class="para">Also, the null space of <span class="process-math">\(A\)</span> lives in <span class="process-math">\({\bf R}^7\)</span> since <span class="process-math">\(A\)</span> has <span class="process-math">\(7\)</span> columns. Therefore, the set of solutions to <span class="process-math">\(Ax = 0\)</span> is a plane in <span class="process-math">\({\bf R}^7\text{.}\)</span>
 </div>
@@ -968,10 +993,11 @@ A = \begin{pmatrix}
 <div class="para logical" id="sec-rank-thm-22-10-2-1">
 <div class="para">Yes.  The Rank Theorem gives us</div>
 <div class="displaymath process-math" id="sec-rank-thm-22-10-2-1-1">
-\begin{gather*}
-\dim(\Col \ A) + \dim(\Nul \ A) = 7, \qquad
-\dim(\Col \ A) + 2 = 7, \qquad \dim(\Col \ A) = 5\text{.}
-\end{gather*}
+\begin{align*}
+\dim(\Col \ A) + \dim(\Nul \ A) \amp = 7\\
+\dim(\Col \ A) + 2 \amp = 7\\
+\dim(\Col \ A) \amp = 5\text{.}
+\end{align*}
 </div>
 <div class="para">In other words, the column space of <span class="process-math">\(A\)</span> is all of <span class="process-math">\({\bf R}^5\text{,}\)</span> therefore <span class="process-math">\(Ax = b\)</span> is consistent for every <span class="process-math">\(b\)</span> in <span class="process-math">\({\bf R}^5\text{.}\)</span>
 </div>
@@ -983,7 +1009,7 @@ A = \begin{pmatrix}
 <div class="autopermalink" aria-hidden="true" data-description="Exercise 2.9.10"><a tabindex="-1" href="#sec-rank-thm-22-10" title="Copy heading and permalink for Exercise 2.9.10" aria-label="Copy heading and permalink for Exercise 2.9.10">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="sec-rank-thm-22-11"><h3 class="heading"><span class="codenumber">11<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="para" id="sec-rank-thm-22-11-1-1">Fill in the blanks: If <span class="process-math">\(A\)</span> is a <span class="process-math">\(5 \times 6\)</span> matrix and whose columns span a plane, then the null space of <span class="process-math">\(A\)</span> is a \underline{\qquad \qquad}-dimensional subspace of <span class="process-math">\(\R^{\fbox{\phantom{\tiny 2}}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-11-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-rank-thm-22-11-1-1">Fill in the blanks: If <span class="process-math">\(A\)</span> is a <span class="process-math">\(5 \times 6\)</span> matrix whose columns span a plane, then the null space of <span class="process-math">\(A\)</span> is a <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span>-dimensional    subspace of <span class="process-math">\(\R^{\fillinmath{X}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-rank-thm-22-11-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="sec-rank-thm-22-11-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>

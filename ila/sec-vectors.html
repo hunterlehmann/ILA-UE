@@ -169,8 +169,7 @@ eBookConfig.runestone_version = '8.4.6';
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
 \newcommand{\amp}{&amp;}
-\definecolor{fillinmathshade}{gray}{0.9}
-\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\newcommand{\fillinmath}[1]{\mathchoice{\underline{\displaystyle     \phantom{\ \,#1\ \,}}}{\underline{\textstyle        \phantom{\ \,#1\ \,}}}{\underline{\scriptstyle      \phantom{\ \,#1\ \,}}}{\underline{\scriptscriptstyle\phantom{\ \,#1\ \,}}}}
 \)</span></div>
 <div class="ptx-page">
 <div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
@@ -545,7 +544,7 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para" id="subsec-vectors-in-rn-4">The difference is purely psychological: <em class="emphasis">points and vectors are both just lists of numbers</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-vectors-in-rn-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <details id="subsec-vectors-in-rn-5" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A vector in <span class="process-math">\(\R^3\text{,}\)</span> by coordinates.</span>
+<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A Vector in <span class="process-math">\(\R^3\text{,}\)</span> by Coordinates.</span>
 </h3></summary>
 <article class="question example-like knowl__content">
 <figure class="figure figure-like" id="subsec-vectors-in-rn-5-2"><div class="interactive-iframe-container"><iframe src="external/iframes/vector-if.html?camera=2,-0.67,1" id="subsec-vectors-in-rn-5-2-2" style="width:540px; height:675px; display: block; " title="Vector drawn as an arrow in R3 and decomposed into its components"></iframe></div>
@@ -559,7 +558,7 @@ eBookConfig.runestone_version = '8.4.6';
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>A vector in <span class="process-math">\(\R^3\text{,}\)</span> and its coordinates.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.3"><a tabindex="-1" href="#subsec-vectors-in-rn-5-2" title="Copy heading and permalink for Figure 2.1.3" aria-label="Copy heading and permalink for Figure 2.1.3">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.2: A vector in \R^3 by coordinates"><a tabindex="-1" href="#subsec-vectors-in-rn-5" title="Copy heading and permalink for Interactive 2.1.2: A vector in \R^3 by coordinates" aria-label="Copy heading and permalink for Interactive 2.1.2: A vector in \R^3 by coordinates">🔗</a></div>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.2: A Vector in \R^3 by Coordinates"><a tabindex="-1" href="#subsec-vectors-in-rn-5" title="Copy heading and permalink for Interactive 2.1.2: A Vector in \R^3 by Coordinates" aria-label="Copy heading and permalink for Interactive 2.1.2: A Vector in \R^3 by Coordinates">🔗</a></div>
 </article></details>
 <div class="para logical" id="subsec-vectors-in-rn-6">
 <div class="para">When we think of a point in <span class="process-math">\(\R^n\)</span> as a vector, we will usually write it vertically, like a matrix with one column:</div>
@@ -739,7 +738,7 @@ z
 </div></details>
 </div>
 <details id="subsec-vector-algebra-and-geometry-5-5" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
-<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The parallelogram law for vector addition.</span>
+<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Parallelogram Law for Vector Addition.</span>
 </h4></summary>
 <article class="question example-like knowl__content">
 <figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-5-5-2"><div class="interactive-iframe-container"><iframe src="external/iframes/vector-add-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-5-5-2-2" style="width:540px; height:432px; display: block; " title="Interactive 3D visualization of the parallelogram law for vector addition, with draggable vectors and editable coordinates."></iframe></div>
@@ -753,7 +752,7 @@ z
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The parallelogram law for vector addition.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.9"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5-2" title="Copy heading and permalink for Figure 2.1.9" aria-label="Copy heading and permalink for Figure 2.1.9">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.8: The parallelogram law for vector addition"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5" title="Copy heading and permalink for Interactive 2.1.8: The parallelogram law for vector addition" aria-label="Copy heading and permalink for Interactive 2.1.8: The parallelogram law for vector addition">🔗</a></div>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.8: The Parallelogram Law for Vector Addition"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5-5" title="Copy heading and permalink for Interactive 2.1.8: The Parallelogram Law for Vector Addition" aria-label="Copy heading and permalink for Interactive 2.1.8: The Parallelogram Law for Vector Addition">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Paragraphs: The Parallelogram Law for Vector Addition"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-5" title="Copy heading and permalink for Paragraphs: The Parallelogram Law for Vector Addition" aria-label="Copy heading and permalink for Paragraphs: The Parallelogram Law for Vector Addition">🔗</a></div>
 </section>
 <section class="paragraphs" id="subsec-vector-algebra-and-geometry-6"><h3 class="heading"><span class="title">Vector Subtraction.</span></h3>
@@ -786,7 +785,7 @@ z
 </div></details>
 </div>
 <details id="subsec-vector-algebra-and-geometry-6-6" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
-<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Vector subtraction.</span>
+<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Vector Subtraction.</span>
 </h4></summary>
 <article class="question example-like knowl__content">
 <figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-6-6-2"><div class="interactive-iframe-container"><iframe src="external/iframes/vector-sub-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-6-6-2-2" style="width:540px; height:432px; display: block; " title="Interactive 3D visualization of vector subtraction, with draggable vectors and editable coordinates."></iframe></div>
@@ -800,7 +799,7 @@ z
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.11<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Vector subtraction.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.11"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6-2" title="Copy heading and permalink for Figure 2.1.11" aria-label="Copy heading and permalink for Figure 2.1.11">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.10: Vector subtraction"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6" title="Copy heading and permalink for Interactive 2.1.10: Vector subtraction" aria-label="Copy heading and permalink for Interactive 2.1.10: Vector subtraction">🔗</a></div>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.10: Vector Subtraction"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6-6" title="Copy heading and permalink for Interactive 2.1.10: Vector Subtraction" aria-label="Copy heading and permalink for Interactive 2.1.10: Vector Subtraction">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Vector Subtraction"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-6" title="Copy heading and permalink for Paragraphs: Vector Subtraction" aria-label="Copy heading and permalink for Paragraphs: Vector Subtraction">🔗</a></div>
 </section>
 <section class="paragraphs" id="subsec-vector-algebra-and-geometry-7"><h3 class="heading"><span class="title">Scalar Multiplication.</span></h3>
@@ -813,7 +812,7 @@ z
 </div></details>
 </div>
 <details id="subsec-vector-algebra-and-geometry-7-4" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
-<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Scalar multiplication.</span>
+<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Scalar Multiplication.</span>
 </h4></summary>
 <article class="question example-like knowl__content">
 <figure class="figure figure-like" id="subsec-vector-algebra-and-geometry-7-4-2"><div class="interactive-iframe-container"><iframe src="external/iframes/vector-mul-if.html?camera=2,-0.67,1" id="subsec-vector-algebra-and-geometry-7-4-2-2" style="width:540px; height:432px; display: block; " title="Interactive 3D visualization of scalar multiplication, with draggable vector and slide to change the scalar."></iframe></div>
@@ -827,7 +826,7 @@ z
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.13<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Scalar multiplication.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.13"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4-2" title="Copy heading and permalink for Figure 2.1.13" aria-label="Copy heading and permalink for Figure 2.1.13">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.12: Scalar multiplication"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4" title="Copy heading and permalink for Interactive 2.1.12: Scalar multiplication" aria-label="Copy heading and permalink for Interactive 2.1.12: Scalar multiplication">🔗</a></div>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.12: Scalar Multiplication"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7-4" title="Copy heading and permalink for Interactive 2.1.12: Scalar Multiplication" aria-label="Copy heading and permalink for Interactive 2.1.12: Scalar Multiplication">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Scalar Multiplication"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry-7" title="Copy heading and permalink for Paragraphs: Scalar Multiplication" aria-label="Copy heading and permalink for Paragraphs: Scalar Multiplication">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Subsection 2.1.2: Vector Algebra and Geometry"><a tabindex="-1" href="#subsec-vector-algebra-and-geometry" title="Copy heading and permalink for Subsection 2.1.2: Vector Algebra and Geometry" aria-label="Copy heading and permalink for Subsection 2.1.2: Vector Algebra and Geometry">🔗</a></div>
 </section>
@@ -885,7 +884,7 @@ c_1v_1 + c_2v_2 + \cdots + c_kv_k
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.16<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Linear combinations of two vectors in <span class="process-math">\(\R^2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.16"><a tabindex="-1" href="#subsec-linear-combinations-6" title="Copy heading and permalink for Figure 2.1.16" aria-label="Copy heading and permalink for Figure 2.1.16">🔗</a></div></figcaption>
 </figure>
 <details id="subsec-linear-combinations-7" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.17</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear combinations of three vectors.</span>
+<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.17</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear Combinations of Three Vectors.</span>
 </h3></summary>
 <article class="question example-like knowl__content">
 <figure class="figure figure-like" id="subsec-linear-combinations-7-2"><div class="interactive-iframe-container"><iframe src="external/iframes/spans-if.html?v1=2,-1,1&amp;v2=1,1,-1&amp;v3=-1,1,4&amp;range=5&amp;captions=combo" id="subsec-linear-combinations-7-2-2" style="width:540px; height:675px; display: block; " title="Interactive visualization of linear combinations of three vectors in R3, with draggable vectors and sliders to change the coefficients."></iframe></div>
@@ -899,9 +898,9 @@ c_1v_1 + c_2v_2 + \cdots + c_kv_k
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.18<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Linear combinations of three vectors.<div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.18"><a tabindex="-1" href="#subsec-linear-combinations-7-2" title="Copy heading and permalink for Figure 2.1.18" aria-label="Copy heading and permalink for Figure 2.1.18">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.17: Linear combinations of three vectors"><a tabindex="-1" href="#subsec-linear-combinations-7" title="Copy heading and permalink for Interactive 2.1.17: Linear combinations of three vectors" aria-label="Copy heading and permalink for Interactive 2.1.17: Linear combinations of three vectors">🔗</a></div>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.17: Linear Combinations of Three Vectors"><a tabindex="-1" href="#subsec-linear-combinations-7" title="Copy heading and permalink for Interactive 2.1.17: Linear Combinations of Three Vectors" aria-label="Copy heading and permalink for Interactive 2.1.17: Linear Combinations of Three Vectors">🔗</a></div>
 </article></details>
-<article class="warning remark-like" id="subsec-linear-combinations-8"><h3 class="heading">
+<article class="convention remark-like" id="subsec-linear-combinations-8"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.19</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear Combinations of a Single Vector.</span>
 </h3>
 <div class="para logical" id="subsec-linear-combinations-8-3">
@@ -931,7 +930,7 @@ v=\begin{pmatrix}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 2.1.19: Linear Combinations of a Single Vector"><a tabindex="-1" href="#subsec-linear-combinations-8" title="Copy heading and permalink for Example 2.1.19: Linear Combinations of a Single Vector" aria-label="Copy heading and permalink for Example 2.1.19: Linear Combinations of a Single Vector">🔗</a></div>
 </article>
-<article class="warning remark-like" id="subsec-linear-combinations-9"><h3 class="heading">
+<article class="convention remark-like" id="subsec-linear-combinations-9"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.20</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear Combinations of Collinear Vectors.</span>
 </h3>
 <div class="para logical" id="subsec-linear-combinations-9-3">
@@ -961,7 +960,7 @@ v_1 = \begin{pmatrix}
 <div class="autopermalink" aria-hidden="true" data-description="Example 2.1.20: Linear Combinations of Collinear Vectors"><a tabindex="-1" href="#subsec-linear-combinations-9" title="Copy heading and permalink for Example 2.1.20: Linear Combinations of Collinear Vectors" aria-label="Copy heading and permalink for Example 2.1.20: Linear Combinations of Collinear Vectors">🔗</a></div>
 </article>
 <details id="subsec-linear-combinations-10" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.21</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear combinations of two collinear vectors.</span>
+<span class="type">Interactive</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.21</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear Combinations of Two Collinear Vectors.</span>
 </h3></summary>
 <article class="question example-like knowl__content">
 <figure class="figure figure-like" id="subsec-linear-combinations-10-2"><div class="interactive-iframe-container"><iframe src="external/iframes/spans-if.html?v1=2,2&amp;v2=-1,-1&amp;range=5&amp;captions=combo&amp;grid=disabled" id="subsec-linear-combinations-10-2-2" style="width:540px; height:675px; display: block; " title="Interactive visualization of linear combinations of two collinear vectors in R2, with draggable vectors and sliders to change the coefficients."></iframe></div>
@@ -975,7 +974,7 @@ v_1 = \begin{pmatrix}
 </div></details>
 </div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.22<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Linear combinations of two collinear vectors in <span class="process-math">\(\R^2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 2.1.22"><a tabindex="-1" href="#subsec-linear-combinations-10-2" title="Copy heading and permalink for Figure 2.1.22" aria-label="Copy heading and permalink for Figure 2.1.22">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.21: Linear combinations of two collinear vectors"><a tabindex="-1" href="#subsec-linear-combinations-10" title="Copy heading and permalink for Interactive 2.1.21: Linear combinations of two collinear vectors" aria-label="Copy heading and permalink for Interactive 2.1.21: Linear combinations of two collinear vectors">🔗</a></div>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Interactive 2.1.21: Linear Combinations of Two Collinear Vectors"><a tabindex="-1" href="#subsec-linear-combinations-10" title="Copy heading and permalink for Interactive 2.1.21: Linear Combinations of Two Collinear Vectors" aria-label="Copy heading and permalink for Interactive 2.1.21: Linear Combinations of Two Collinear Vectors">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 2.1.3: Linear Combinations"><a tabindex="-1" href="#subsec-linear-combinations" title="Copy heading and permalink for Subsection 2.1.3: Linear Combinations" aria-label="Copy heading and permalink for Subsection 2.1.3: Linear Combinations">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section 2.1: Vectors"><a tabindex="-1" href="#sec-vectors" title="Copy heading and permalink for Section 2.1: Vectors" aria-label="Copy heading and permalink for Section 2.1: Vectors">🔗</a></div>
 </section>

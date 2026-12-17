@@ -169,8 +169,7 @@ eBookConfig.runestone_version = '8.4.6';
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
 \newcommand{\amp}{&amp;}
-\definecolor{fillinmathshade}{gray}{0.9}
-\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\newcommand{\fillinmath}[1]{\mathchoice{\underline{\displaystyle     \phantom{\ \,#1\ \,}}}{\underline{\textstyle        \phantom{\ \,#1\ \,}}}{\underline{\scriptstyle      \phantom{\ \,#1\ \,}}}{\underline{\scriptscriptstyle\phantom{\ \,#1\ \,}}}}
 \)</span></div>
 <div class="ptx-page">
 <div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
@@ -515,12 +514,10 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para">We have now come to the third part.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<article class="convention remark-like" id="chap-orthogonality-2-2"><h2 class="heading">
-<span class="type">Primary Goal</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.0.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h2>
-<div class="para" id="chap-orthogonality-2-2-1">Approximately solve the matrix equation <span class="process-math">\(Ax=b.\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<article class="assemblage assemblage-like" id="chap-orthogonality-2-2"><h2 class="heading"><span class="title">Primary Goal.</span></h2>
+<div class="para" id="chap-orthogonality-2-2-2">Approximately solve the matrix equation <span class="process-math">\(Ax=b.\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Primary Goal 6.0.1"><a tabindex="-1" href="#chap-orthogonality-2-2" title="Copy heading and permalink for Primary Goal 6.0.1" aria-label="Copy heading and permalink for Primary Goal 6.0.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Note: Primary Goal"><a tabindex="-1" href="#chap-orthogonality-2-2" title="Copy heading and permalink for Note: Primary Goal" aria-label="Copy heading and permalink for Note: Primary Goal">🔗</a></div>
 </article>
 <div class="para" id="chap-orthogonality-2-3">Finding approximate solutions of equations generally requires computing the closest vector on a subspace to a given vector.  This becomes an <em class="emphasis">orthogonality</em> problem: one needs to know which vectors are perpendicular to the subspace.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -532,7 +529,7 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para" id="chap-orthogonality-2-5">First we will define orthogonality and learn to find orthogonal complements of subspaces in <a href="sec-dot-product.html" class="internal" title="Section 6.1: Dot Products and Orthogonality">Section 1</a> and <a href="sec-orthogonal-complements.html" class="internal" title="Section 6.2: Orthogonal Complements">Section 2</a>.  The core of this chapter is <a href="sec-projections.html" class="internal" title="Section 6.3: Orthogonal Projection">Section 3</a>, in which we discuss <em class="emphasis">the orthogonal projection</em> of a vector onto a subspace; this is a method of calculating the closest vector on a subspace to a given vector. These calculations become easier in the presence of an orthogonal set, as we will see in <a href="sec-orthogonal-sets.html" class="internal" title="Section 6.4: Orthogonal Sets">Section 4</a>. In <a href="sec-least-squares.html" class="internal" title="Section 6.5: The Method of Least Squares">Section 5</a> we will present the least-squares method of approximately solving systems of equations, and we will give applications to data modeling.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="observation remark-like" id="chap-orthogonality-2-6"><h2 class="heading">
-<span class="type">Observation</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.0.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Observation</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.0.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h2>
 <div class="para" id="chap-orthogonality-2-6-1">In data modeling, one often asks: “what line is my data supposed to lie on?”  This can be solved using a simple application of the least-squares method.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -541,10 +538,10 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para" id="chap-orthogonality-2-6-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Observation 6.0.2"><a tabindex="-1" href="#chap-orthogonality-2-6" title="Copy heading and permalink for Observation 6.0.2" aria-label="Copy heading and permalink for Observation 6.0.2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Observation 6.0.1"><a tabindex="-1" href="#chap-orthogonality-2-6" title="Copy heading and permalink for Observation 6.0.1" aria-label="Copy heading and permalink for Observation 6.0.1">🔗</a></div>
 </article>
 <article class="observation remark-like" id="chap-orthogonality-2-7"><h2 class="heading">
-<span class="type">Observation</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.0.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Observation</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.0.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h2>
 <div class="para" id="chap-orthogonality-2-7-1">Gauss invented the method of least squares to find a best-fit ellipse: he correctly predicted the (elliptical) orbit of the asteroid Ceres as it passed behind the sun in 1801.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -553,7 +550,7 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para" id="chap-orthogonality-2-7-2-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#chap-orthogonality-2-7-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Observation 6.0.3"><a tabindex="-1" href="#chap-orthogonality-2-7" title="Copy heading and permalink for Observation 6.0.3" aria-label="Copy heading and permalink for Observation 6.0.3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Observation 6.0.2"><a tabindex="-1" href="#chap-orthogonality-2-7" title="Copy heading and permalink for Observation 6.0.2" aria-label="Copy heading and permalink for Observation 6.0.2">🔗</a></div>
 </article></section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">

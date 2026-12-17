@@ -172,8 +172,7 @@ eBookConfig.runestone_version = '8.4.6';
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
 \newcommand{\amp}{&amp;}
-\definecolor{fillinmathshade}{gray}{0.9}
-\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\newcommand{\fillinmath}[1]{\mathchoice{\underline{\displaystyle     \phantom{\ \,#1\ \,}}}{\underline{\textstyle        \phantom{\ \,#1\ \,}}}{\underline{\scriptstyle      \phantom{\ \,#1\ \,}}}{\underline{\scriptscriptstyle\phantom{\ \,#1\ \,}}}}
 \)</span></div>
 <div class="ptx-page">
 <div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
@@ -505,17 +504,17 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="subindexitem">change of basis matrix<span class="indexknowl"> <a href="sec-similarity.html#subsec-geometry-of-similar-matrices-5" class="xref" data-knowl="./knowl/index/subsec-geometry-of-similar-matrices-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Note">Note</a></span>
 </div>
 <div class="subindexitem">computing</div>
-<div class="subsubindexitem">row reduction<span class="indexknowl"> <a href="sec-bases-as-coord-systems.html#sec-bases-as-coord-systems-14" class="xref" data-knowl="./knowl/index/sec-bases-as-coord-systems-14.html" data-reveal-label="Reveal" data-close-label="Close" title="Note: Recipes: \cB-coordinates">Note</a></span>
+<div class="subsubindexitem">row reduction<span class="indexknowl"> <a href="sec-bases-as-coord-systems.html#sec-bases-as-coord-systems-14" class="xref" data-knowl="./knowl/index/sec-bases-as-coord-systems-14.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 2.8.12: \cB-coordinates">Recipe</a></span>
 </div>
 <div class="subsubindexitem">with respect to an orthogonal basis<span class="indexknowl"> <a href="sec-orthogonal-sets.html#subsec-orthogonal-sets-and-the-projection-formula-22" class="xref" data-knowl="./knowl/index/subsec-orthogonal-sets-and-the-projection-formula-22.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 6.4.15: \cB-coordinates when \cB is an orthogonal set">Recipe</a></span>
 </div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-bases-as-coord-systems.html#dimension-defn-Bcoords" class="xref" data-knowl="./knowl/index/dimension-defn-Bcoords.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.8.3">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-bases-as-coord-systems.html#dimension-defn-Bcoords" class="xref" data-knowl="./knowl/index/dimension-defn-Bcoords.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.8.3: \cB-Coordinates">Definition</a></span>
 </div>
 <div class="subindexitem">informally<span class="indexknowl"> <a href="sec-bases-as-coord-systems.html#sec-bases-as-coord-systems-8" class="xref" data-knowl="./knowl/index/sec-bases-as-coord-systems-8.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraph">Paragraph</a></span>
 </div>
 <div class="subindexitem">labeling points<span class="indexknowl"> <a href="sec-bases-as-coord-systems.html#sec-bases-as-coord-systems-9" class="xref" data-knowl="./knowl/index/sec-bases-as-coord-systems-9.html" data-reveal-label="Reveal" data-close-label="Close" title="Note">Note</a></span>
 </div>
-<div class="subindexitem">nonstandard grid<span class="indexknowl"> <a href="sec-bases-as-coord-systems.html#sec-bases-as-coord-systems-11" class="xref" data-knowl="./knowl/index/sec-bases-as-coord-systems-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation 2.8.6">Observation</a></span>
+<div class="subindexitem">nonstandard grid<span class="indexknowl"> <a href="sec-bases-as-coord-systems.html#sec-bases-as-coord-systems-11" class="xref" data-knowl="./knowl/index/sec-bases-as-coord-systems-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.8.6">Example</a></span>
 </div>
 </div>
 <div class="indexletter" id="indexletter-a">
@@ -539,23 +538,23 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="indexitem">Basis</div>
 <div class="subindexitem">and orthogonal projection<span class="indexknowl"> <a href="sec-projections.html#projections-ATA-formula2" class="xref" data-knowl="./knowl/index/projections-ATA-formula2.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 6.3.29">Corollary</a></span>
 </div>
-<div class="subindexitem">basis theorem<span class="indexknowl"> <a href="sec-dimension.html#basis-theorem" class="xref" data-knowl="./knowl/index/basis-theorem.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.19">Theorem</a></span>
+<div class="subindexitem">basis theorem<span class="indexknowl"> <a href="sec-dimension.html#basis-theorem" class="xref" data-knowl="./knowl/index/basis-theorem.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.17: Basis Theorem">Theorem</a></span>
 </div>
 <div class="subindexitem">coordinates with respect to<span class="indexknowl"> <span class="see">(<em>see</em> <span class="process-math">\(\cB\)</span>-coordinates)</span></span>
 </div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-dimension.html#dimension-defn-basis" class="xref" data-knowl="./knowl/index/dimension-defn-basis.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.7.1">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-dimension.html#dimension-defn-basis" class="xref" data-knowl="./knowl/index/dimension-defn-basis.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.7.1: Basis">Definition</a></span>
 </div>
-<div class="subindexitem">infinitely many<span class="indexknowl"> <a href="sec-dimension.html#subsec-basis-of-a-subspace-5" class="xref" data-knowl="./knowl/index/subsec-basis-of-a-subspace-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Insight 2.7.2">Insight</a></span>
+<div class="subindexitem">infinitely many<span class="indexknowl"> <a href="sec-dimension.html#subsec-basis-of-a-subspace-5" class="xref" data-knowl="./knowl/index/subsec-basis-of-a-subspace-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Note">Note</a></span>
 </div>
 <div class="subindexitem">making orthogonal<span class="indexknowl"> <a href="sec-orthogonal-sets.html#subsec-orthosets-gram-schmidt-3" class="xref" data-knowl="./knowl/index/subsec-orthosets-gram-schmidt-3.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 6.4.21: The Gram–Schmidt Process">Theorem</a></span>
 </div>
-<div class="subindexitem">of <span class="process-math">\(\R^n\)</span><span class="indexknowl"> <a href="sec-dimension.html#dimension-eg-Rn" class="xref" data-knowl="./knowl/index/dimension-eg-Rn.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.7.6: The standard basis of \R^n">Example</a> <a href="sec-dimension.html#dimension-eg-Rn-any" class="xref" data-knowl="./knowl/index/dimension-eg-Rn-any.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation 2.7.7">Observation</a></span>
+<div class="subindexitem">of <span class="process-math">\(\R^n\)</span><span class="indexknowl"> <a href="sec-dimension.html#dimension-eg-Rn" class="xref" data-knowl="./knowl/index/dimension-eg-Rn.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.7.5: The Standard Basis of \R^n">Example</a> <a href="sec-dimension.html#dimension-eg-Rn-any" class="xref" data-knowl="./knowl/index/dimension-eg-Rn-any.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.7.6">Example</a></span>
 </div>
-<div class="subindexitem">of a column space<span class="indexknowl"> <a href="sec-dimension.html#dimension-basis-colspace" class="xref" data-knowl="./knowl/index/dimension-basis-colspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.10">Theorem</a></span>
+<div class="subindexitem">of a column space<span class="indexknowl"> <a href="sec-dimension.html#dimension-basis-colspace" class="xref" data-knowl="./knowl/index/dimension-basis-colspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.9">Theorem</a></span>
 </div>
-<div class="subindexitem">of a null space<span class="indexknowl"> <a href="sec-dimension.html#dimension-basis-nulspace" class="xref" data-knowl="./knowl/index/dimension-basis-nulspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.17">Theorem</a></span>
+<div class="subindexitem">of a null space<span class="indexknowl"> <a href="sec-dimension.html#dimension-basis-nulspace" class="xref" data-knowl="./knowl/index/dimension-basis-nulspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.15">Theorem</a></span>
 </div>
-<div class="subindexitem">of a span<span class="indexknowl"> <a href="sec-dimension.html#subsec-computing-a-basis-for-a-subspace-4" class="xref" data-knowl="./knowl/index/subsec-computing-a-basis-for-a-subspace-4.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraphs: A basis of a span">Paragraphs</a></span>
+<div class="subindexitem">of a span<span class="indexknowl"> <a href="sec-dimension.html#subsec-computing-a-basis-for-a-subspace-4" class="xref" data-knowl="./knowl/index/subsec-computing-a-basis-for-a-subspace-4.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraphs: A Basis of a Span">Paragraphs</a></span>
 </div>
 <div class="subindexitem">span of an orthogonal set<span class="indexknowl"> <a href="sec-orthogonal-sets.html#orthosets-is-li" class="xref" data-knowl="./knowl/index/orthosets-is-li.html" data-reveal-label="Reveal" data-close-label="Close" title="Fact 6.4.7">Fact</a></span>
 </div>
@@ -610,7 +609,7 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="subindexitem">basis of<span class="indexknowl"> <span class="see">(<em>see</em> Basis)</span></span>
 </div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-subspaces.html#subsec-common-types-of-subspaces-5" class="xref" data-knowl="./knowl/index/subsec-common-types-of-subspaces-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.15">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-subspaces.html#subsec-common-types-of-subspaces-5" class="xref" data-knowl="./knowl/index/subsec-common-types-of-subspaces-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.15: Column Space &amp; Null Space">Definition</a></span>
 </div>
 <div class="subindexitem">is a subspace<span class="indexknowl"> <a href="sec-subspaces.html#subsec-common-types-of-subspaces-6" class="xref" data-knowl="./knowl/index/subsec-common-types-of-subspaces-6.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraph">Paragraph</a></span>
 </div>
@@ -763,11 +762,11 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="subindexitem">inverse of<span class="indexknowl"> <a href="sec-matrix-inverses.html#subsec-matrix-inv-linear-transforms-6" class="xref" data-knowl="./knowl/index/subsec-matrix-inv-linear-transforms-6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 3.5.16: Dilation">Example</a> <a href="sec-matrix-inverses.html#subsec-matrix-inv-linear-transforms-15" class="xref" data-knowl="./knowl/index/subsec-matrix-inv-linear-transforms-15.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 3.5.30: Dilation">Example</a></span>
 </div>
 <div class="indexitem">Dimension</div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-dimension.html#dimension-defn-dimension" class="xref" data-knowl="./knowl/index/dimension-defn-dimension.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.7.3">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-dimension.html#dimension-defn-dimension" class="xref" data-knowl="./knowl/index/dimension-defn-dimension.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.7.2: Dimension">Definition</a></span>
 </div>
-<div class="subindexitem">of a column space<span class="indexknowl"> <a href="sec-rank-thm.html#sec-rank-thm-11" class="xref" data-knowl="./knowl/index/sec-rank-thm-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.9.1">Definition</a></span>
+<div class="subindexitem">of a column space<span class="indexknowl"> <a href="sec-rank-thm.html#sec-rank-thm-11" class="xref" data-knowl="./knowl/index/sec-rank-thm-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.9.1: Rank &amp; Nullity">Definition</a></span>
 </div>
-<div class="subindexitem">of a null space<span class="indexknowl"> <a href="sec-rank-thm.html#sec-rank-thm-11" class="xref" data-knowl="./knowl/index/sec-rank-thm-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.9.1">Definition</a></span>
+<div class="subindexitem">of a null space<span class="indexknowl"> <a href="sec-rank-thm.html#sec-rank-thm-11" class="xref" data-knowl="./knowl/index/sec-rank-thm-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.9.1: Rank &amp; Nullity">Definition</a></span>
 </div>
 <div class="subindexitem">of a solution set<span class="indexknowl"> <a href="sec-solution-sets.html#soln-sets-dim-hom" class="xref" data-knowl="./knowl/index/soln-sets-dim-hom.html" data-reveal-label="Reveal" data-close-label="Close" title="Note: Dimension of the Solution Set">Note</a> <a href="sec-solution-sets.html#soln-sets-dim-inhom" class="xref" data-knowl="./knowl/index/soln-sets-dim-inhom.html" data-reveal-label="Reveal" data-close-label="Close" title="Note: Dimension of the Solution Set (Inhomogeneous)">Note</a></span>
 </div>
@@ -1003,7 +1002,7 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="subindexitem">geometric definition of<span class="indexknowl"> <a href="sec-systems-of-eqns.html#defn-lines" class="xref" data-knowl="./knowl/index/defn-lines.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.15: Lines">Definition</a></span>
 </div>
-<div class="subindexitem">number line<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-5" class="xref" data-knowl="./knowl/index/subsec-Rn-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.1.5: The number line">Example</a></span>
+<div class="subindexitem">number line<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-5" class="xref" data-knowl="./knowl/index/subsec-Rn-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.1.5: The Number Line">Example</a></span>
 </div>
 <div class="subindexitem">orthogonal projection onto<span class="indexknowl"> <a href="sec-projections.html#subsec-orthogonal-decomposition-21" class="xref" data-knowl="./knowl/index/subsec-orthogonal-decomposition-21.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 6.3.16: Orthogonal projection onto a line">Recipe</a> <a href="sec-orthogonal-sets.html#subsec-orthogonal-sets-and-the-projection-formula-16" class="xref" data-knowl="./knowl/index/subsec-orthogonal-sets-and-the-projection-formula-16.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation 6.4.9">Observation</a></span>
 </div>
@@ -1028,26 +1027,26 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="subindexitem">system of<span class="indexknowl"> <span class="see">(<em>see</em> System of linear equations)</span></span>
 </div>
 <div class="indexitem">Linear Independence</div>
-<div class="subindexitem">basic facts<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-facts" class="xref" data-knowl="./knowl/index/linindep-facts.html" data-reveal-label="Reveal" data-close-label="Close" title="Fact 2.5.11: Facts about linear independence">Fact</a></span>
+<div class="subindexitem">basic facts<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-facts" class="xref" data-knowl="./knowl/index/linindep-facts.html" data-reveal-label="Reveal" data-close-label="Close" title="Fact 2.5.10: Facts about Linear Independence">Fact</a></span>
 </div>
 <div class="subindexitem">equation of linear dependence<span class="indexknowl"> <a href="sec-linear-independence.html#subsec-the-definition-of-linear-independence-3" class="xref" data-knowl="./knowl/index/subsec-the-definition-of-linear-independence-3.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraph">Paragraph</a></span>
 </div>
-<div class="subindexitem">increasing span criterion<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-increasing-span" class="xref" data-knowl="./knowl/index/linindep-increasing-span.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.5.14: Increasing Span Criterion">Theorem</a></span>
+<div class="subindexitem">increasing span criterion<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-increasing-span" class="xref" data-knowl="./knowl/index/linindep-increasing-span.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.5.13: Increasing Span Criterion">Theorem</a></span>
 </div>
 <div class="subindexitem">linear dependence relation<span class="indexknowl"> <a href="sec-linear-independence.html#subsec-the-definition-of-linear-independence-3" class="xref" data-knowl="./knowl/index/subsec-the-definition-of-linear-independence-3.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraph">Paragraph</a></span>
 </div>
 <div class="subindexitem">pictures of<span class="indexknowl"> <a href="sec-linear-independence.html#subsec-pictures-of-linear-independence" class="internal" title="Subsection 2.5.3: Pictures of Linear Independence">Subsection</a></span>
 </div>
-<div class="subindexitem">verifying<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-matrix-cols" class="xref" data-knowl="./knowl/index/linindep-matrix-cols.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 2.5.9: Checking linear independence">Recipe</a></span>
+<div class="subindexitem">verifying<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-matrix-cols" class="xref" data-knowl="./knowl/index/linindep-matrix-cols.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 2.5.8: Checking Linear Independence">Recipe</a></span>
 </div>
-<div class="subindexitem">wide matrices<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-wide-matrix" class="xref" data-knowl="./knowl/index/linindep-wide-matrix.html" data-reveal-label="Reveal" data-close-label="Close" title="Insight 2.5.10">Insight</a></span>
+<div class="subindexitem">wide matrices<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-wide-matrix" class="xref" data-knowl="./knowl/index/linindep-wide-matrix.html" data-reveal-label="Reveal" data-close-label="Close" title="Insight 2.5.9">Insight</a></span>
 </div>
 <div class="indexitem">Linear independence</div>
 <div class="subindexitem">and determinants<span class="indexknowl"> <a href="sec-determinants-definitions-properties.html#det-defn-dep-det0" class="xref" data-knowl="./knowl/index/det-defn-dep-det0.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 4.1.16">Corollary</a></span>
 </div>
 <div class="subindexitem">and invertibility<span class="indexknowl"> <a href="sec-eigenvectors.html#imt-2" class="xref" data-knowl="./knowl/index/imt-2.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.1.31">Theorem</a></span>
 </div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-defn-linindep" class="xref" data-knowl="./knowl/index/linindep-defn-linindep.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.5.2">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-linear-independence.html#linindep-defn-linindep" class="xref" data-knowl="./knowl/index/linindep-defn-linindep.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.5.2: Linear Independence">Definition</a></span>
 </div>
 <div class="subindexitem">of an orthogonal set<span class="indexknowl"> <a href="sec-orthogonal-sets.html#orthosets-is-li" class="xref" data-knowl="./knowl/index/orthosets-is-li.html" data-reveal-label="Reveal" data-close-label="Close" title="Fact 6.4.7">Fact</a></span>
 </div>
@@ -1261,9 +1260,9 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="subindexitem">basis of<span class="indexknowl"> <span class="see">(<em>see</em> Basis)</span></span>
 </div>
-<div class="subindexitem">computing<span class="indexknowl"> <a href="sec-subspaces.html#subspaces-span-nullspace" class="xref" data-knowl="./knowl/index/subspaces-span-nullspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 2.6.18: Compute a spanning set for a null space">Recipe</a></span>
+<div class="subindexitem">computing<span class="indexknowl"> <a href="sec-subspaces.html#subspaces-span-nullspace" class="xref" data-knowl="./knowl/index/subspaces-span-nullspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 2.6.18: Compute a Spanning Set for a Null Space">Recipe</a></span>
 </div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-subspaces.html#subsec-common-types-of-subspaces-5" class="xref" data-knowl="./knowl/index/subsec-common-types-of-subspaces-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.15">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-subspaces.html#subsec-common-types-of-subspaces-5" class="xref" data-knowl="./knowl/index/subsec-common-types-of-subspaces-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.15: Column Space &amp; Null Space">Definition</a></span>
 </div>
 <div class="subindexitem">is a solution set<span class="indexknowl"> <a href="sec-subspaces.html#subsec-common-types-of-subspaces-10" class="xref" data-knowl="./knowl/index/subsec-common-types-of-subspaces-10.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation 2.6.17: Null Spaces are Solution Sets">Observation</a></span>
 </div>
@@ -1275,7 +1274,7 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="subindexitem">orthogonal complement of<span class="indexknowl"> <a href="sec-orthogonal-complements.html#shortcuts-for-orthog-comp" class="xref" data-knowl="./knowl/index/shortcuts-for-orthog-comp.html" data-reveal-label="Reveal" data-close-label="Close" title="Note: Recipes: Shortcuts for computing orthogonal complements">Note</a></span>
 </div>
-<div class="indexitem">Nullity<span class="indexknowl"> <a href="sec-rank-thm.html#sec-rank-thm-11" class="xref" data-knowl="./knowl/index/sec-rank-thm-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.9.1">Definition</a></span>
+<div class="indexitem">Nullity<span class="indexknowl"> <a href="sec-rank-thm.html#sec-rank-thm-11" class="xref" data-knowl="./knowl/index/sec-rank-thm-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.9.1: Rank &amp; Nullity">Definition</a></span>
 </div>
 <div class="subindexitem">rank theorem<span class="indexknowl"> <a href="sec-rank-thm.html#rank-theorem" class="xref" data-knowl="./knowl/index/rank-theorem.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.9.2: Rank Theorem">Theorem</a></span>
 </div>
@@ -1457,7 +1456,7 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="indexitem">Parameterized equation<span class="indexknowl"> <a href="sec-parametric-form.html#subsec-free-variables-9" class="xref" data-knowl="./knowl/index/subsec-free-variables-9.html" data-reveal-label="Reveal" data-close-label="Close" title="Note 1.3.5: Implicit Versus Parameterized Equations">Note</a></span>
 </div>
-<div class="indexitem">Parametric form<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-parametric-description" class="internal" title="Subsection 1.1.3: Parametric Description of Solution Sets">Subsection</a> <a href="sec-parametric-form.html#subsec-free-variables-7" class="xref" data-knowl="./knowl/index/subsec-free-variables-7.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 1.3.4: Parametric form">Recipe</a></span>
+<div class="indexitem">Parametric form<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-parametric-description" class="internal" title="Subsection 1.1.3: Parametric Description of Solution Sets">Subsection</a> <a href="sec-parametric-form.html#subsec-free-variables-7" class="xref" data-knowl="./knowl/index/subsec-free-variables-7.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 1.3.4: Parametric Form">Recipe</a></span>
 </div>
 <div class="indexitem">Parametric vector form</div>
 <div class="subindexitem">of a homogeneous equation<span class="indexknowl"> <a href="sec-solution-sets.html#subsec-solnsets-homog-10" class="xref" data-knowl="./knowl/index/subsec-solnsets-homog-10.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.4.5: Parametric Vector Form (Homogeneous Case)">Example</a> <a href="sec-solution-sets.html#subsec-solnsets-homog-12" class="xref" data-knowl="./knowl/index/subsec-solnsets-homog-12.html" data-reveal-label="Reveal" data-close-label="Close" title="Recipe 2.4.6: Parametric Vector Form (Homogeneous Case)">Recipe</a></span>
@@ -1476,7 +1475,7 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="indexitem">Plane</div>
 <div class="subindexitem">
-<span class="process-math">\(xy\)</span>-plane<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-6" class="xref" data-knowl="./knowl/index/subsec-Rn-6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.1.6: The Euclidean plane">Example</a></span>
+<span class="process-math">\(xy\)</span>-plane<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-6" class="xref" data-knowl="./knowl/index/subsec-Rn-6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.1.6: The Euclidean Plane">Example</a></span>
 </div>
 <div class="subindexitem">dimension-2 solution set<span class="indexknowl"> <a href="sec-solution-sets.html#soln-sets-dim-hom" class="xref" data-knowl="./knowl/index/soln-sets-dim-hom.html" data-reveal-label="Reveal" data-close-label="Close" title="Note: Dimension of the Solution Set">Note</a> <a href="sec-solution-sets.html#soln-sets-dim-inhom" class="xref" data-knowl="./knowl/index/soln-sets-dim-inhom.html" data-reveal-label="Reveal" data-close-label="Close" title="Note: Dimension of the Solution Set (Inhomogeneous)">Note</a></span>
 </div>
@@ -1515,7 +1514,7 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 </div>
 <div class="indexletter" id="indexletter-q">
-<div class="indexitem">QR codes<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-15" class="xref" data-knowl="./knowl/index/subsec-Rn-15.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.1.12: QR Codes">Example</a></span>
+<div class="indexitem">QR codes<span class="indexknowl"> <a href="sec-systems-of-eqns.html#ex-qrcode-intro" class="xref" data-knowl="./knowl/index/ex-qrcode-intro.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.1.12: QR Codes">Example</a></span>
 </div>
 <div class="indexitem">Quadratic formula<span class="indexknowl"> <a href="complex-numbers.html#complex-numbers-12" class="xref" data-knowl="./knowl/index/complex-numbers-12.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation A.0.4: Degree-2 Polynomials">Observation</a></span>
 </div>
@@ -1523,7 +1522,7 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="indexletter" id="indexletter-r">
 <div class="indexitem">Range<span class="indexknowl">. <span class="see"><em>See</em> Transformation</span></span>
 </div>
-<div class="indexitem">Rank<span class="indexknowl"> <a href="sec-rank-thm.html#sec-rank-thm-11" class="xref" data-knowl="./knowl/index/sec-rank-thm-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.9.1">Definition</a></span>
+<div class="indexitem">Rank<span class="indexknowl"> <a href="sec-rank-thm.html#sec-rank-thm-11" class="xref" data-knowl="./knowl/index/sec-rank-thm-11.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.9.1: Rank &amp; Nullity">Definition</a></span>
 </div>
 <div class="subindexitem">rank theorem<span class="indexknowl"> <a href="sec-rank-thm.html#rank-theorem" class="xref" data-knowl="./knowl/index/rank-theorem.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.9.2: Rank Theorem">Theorem</a></span>
 </div>
@@ -1533,11 +1532,11 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="indexitem">Real <span class="process-math">\(n\)</span>-space<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-3" class="xref" data-knowl="./knowl/index/subsec-Rn-3.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.4: Real n-space">Definition</a></span>
 </div>
-<div class="subindexitem">as a subspace of itself<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-8" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-8.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation 2.6.4">Observation</a></span>
+<div class="subindexitem">as a subspace of itself<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-8" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-8.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.6.4">Example</a></span>
 </div>
 <div class="subindexitem">point of<span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-3" class="xref" data-knowl="./knowl/index/subsec-Rn-3.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.4: Real n-space">Definition</a></span>
 </div>
-<div class="indexitem">Real numbers <span class="process-math">\(\R\)</span><span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-2" class="xref" data-knowl="./knowl/index/subsec-Rn-2.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraph">Paragraph</a> <a href="sec-systems-of-eqns.html#subsec-Rn-5" class="xref" data-knowl="./knowl/index/subsec-Rn-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.1.5: The number line">Example</a></span>
+<div class="indexitem">Real numbers <span class="process-math">\(\R\)</span><span class="indexknowl"> <a href="sec-systems-of-eqns.html#subsec-Rn-2" class="xref" data-knowl="./knowl/index/subsec-Rn-2.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraph">Paragraph</a> <a href="sec-systems-of-eqns.html#subsec-Rn-5" class="xref" data-knowl="./knowl/index/subsec-Rn-5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.1.5: The Number Line">Example</a></span>
 </div>
 <div class="indexitem">Real part<span class="indexknowl">. <span class="see"><em>See</em> Complex numbers</span></span>
 </div>
@@ -1671,7 +1670,7 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="indexitem">Solution<span class="indexknowl">. <span class="see"><em>See</em> System of linear equations</span></span>
 </div>
 <div class="indexitem">Solution set</div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-systems-of-eqns.html#systems-eqns-soln-sets" class="xref" data-knowl="./knowl/index/systems-eqns-soln-sets.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.2: Solution sets">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-systems-of-eqns.html#systems-eqns-soln-sets" class="xref" data-knowl="./knowl/index/systems-eqns-soln-sets.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.2: Solution Sets">Definition</a></span>
 </div>
 <div class="subindexitem">of a homogeneous system is a null space<span class="indexknowl"> <a href="sec-subspaces.html#subsec-common-types-of-subspaces-10" class="xref" data-knowl="./knowl/index/subsec-common-types-of-subspaces-10.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation 2.6.17: Null Spaces are Solution Sets">Observation</a></span>
 </div>
@@ -1737,7 +1736,7 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="subindexitem">sum of entries of vector<span class="indexknowl"> <a href="sec-stochastic-matrices.html#subsec-stochastic-matrices-and-the-steady-state-8" class="xref" data-knowl="./knowl/index/subsec-stochastic-matrices-and-the-steady-state-8.html" data-reveal-label="Reveal" data-close-label="Close" title="Note">Note</a></span>
 </div>
 <div class="indexitem">Subset</div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-2" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-2.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.1">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-2" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-2.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.1: Subset">Definition</a></span>
 </div>
 <div class="subindexitem">set builder notation<span class="indexknowl"> <a href="sec-spans.html#set-builder-notation" class="xref" data-knowl="./knowl/index/set-builder-notation.html" data-reveal-label="Reveal" data-close-label="Close" title="Note 2.2.7: Set Builder Notation">Note</a></span>
 </div>
@@ -1746,19 +1745,19 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="indexitem">Subspace</div>
 <div class="subindexitem">and spans<span class="indexknowl"> <a href="sec-subspaces.html#subspaces-spans-are-subspaces" class="xref" data-knowl="./knowl/index/subspaces-spans-are-subspaces.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.6.14: Spans are Subspaces and Subspaces are Spans">Theorem</a></span>
 </div>
-<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-subspaces.html#subspaces-defn-of" class="xref" data-knowl="./knowl/index/subspaces-defn-of.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.2">Definition</a></span>
+<div class="subindexitem">definition of<span class="indexknowl"> <a href="sec-subspaces.html#subspaces-defn-of" class="xref" data-knowl="./knowl/index/subspaces-defn-of.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.2: Subspace">Definition</a></span>
 </div>
 <div class="subindexitem">is a span<span class="indexknowl"> <a href="sec-subspaces.html#subspaces-spans-are-subspaces" class="xref" data-knowl="./knowl/index/subspaces-spans-are-subspaces.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.6.14: Spans are Subspaces and Subspaces are Spans">Theorem</a></span>
 </div>
 <div class="subindexitem">orthogonal complement of<span class="indexknowl"> <span class="see">(<em>see</em> Orthogonal complement)</span></span>
 </div>
-<div class="subindexitem">real <span class="process-math">\(n\)</span>-space<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-8" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-8.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation 2.6.4">Observation</a></span>
+<div class="subindexitem">real <span class="process-math">\(n\)</span>-space<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-8" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-8.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.6.4">Example</a></span>
 </div>
 <div class="subindexitem">versus subset<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-16" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-16.html" data-reveal-label="Reveal" data-close-label="Close" title="Note: Subsets versus Subspaces">Note</a></span>
 </div>
 <div class="subindexitem">writing as column or null space<span class="indexknowl"> <a href="sec-subspaces.html#subsec-common-types-of-subspaces-15" class="xref" data-knowl="./knowl/index/subsec-common-types-of-subspaces-15.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraphs: Writing a subspace as a column space or a null space">Paragraphs</a></span>
 </div>
-<div class="subindexitem">zero<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-9" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-9.html" data-reveal-label="Reveal" data-close-label="Close" title="Observation 2.6.5">Observation</a></span>
+<div class="subindexitem">zero<span class="indexknowl"> <a href="sec-subspaces.html#subsec-subspaces-definition-and-examples-9" class="xref" data-knowl="./knowl/index/subsec-subspaces-definition-and-examples-9.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.6.5">Example</a></span>
 </div>
 <div class="indexitem">Superposition principle<span class="indexknowl"> <a href="sec-linear-transformations.html#subsec-linear-transformations-definition-7" class="xref" data-knowl="./knowl/index/subsec-linear-transformations-definition-7.html" data-reveal-label="Reveal" data-close-label="Close" title="Paragraph">Paragraph</a></span>
 </div>
@@ -1801,7 +1800,7 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="subindexitem">particular solution of<span class="indexknowl"> <span class="see">(<em>see</em> Parametric vector form)</span></span>
 </div>
-<div class="subindexitem">solution of<span class="indexknowl"> <a href="sec-systems-of-eqns.html#systems-eqns-soln-sets" class="xref" data-knowl="./knowl/index/systems-eqns-soln-sets.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.2: Solution sets">Definition</a></span>
+<div class="subindexitem">solution of<span class="indexknowl"> <a href="sec-systems-of-eqns.html#systems-eqns-soln-sets" class="xref" data-knowl="./knowl/index/systems-eqns-soln-sets.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.2: Solution Sets">Definition</a></span>
 </div>
 <div class="subindexitem">solving with the inverse matrix<span class="indexknowl"> <a href="sec-matrix-inverses.html#matrix-inv-solve-system" class="xref" data-knowl="./knowl/index/matrix-inv-solve-system.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.5.11">Theorem</a></span>
 </div>
