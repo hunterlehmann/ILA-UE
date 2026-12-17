@@ -1,0 +1,9 @@
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="(10,10,25,20)">
+    <coordinates bbox="(-4,-4,4,4)">
+        <grid spacings="((-4,1,4),(-4,1,4))"/>
+        <axes hlabels="(-4,1,4)" vlabels="(-4,1,4)">
+        <xlabel><m>x_1</m></xlabel>
+        <ylabel><m>x_2</m></ylabel>
+    </axes>
+    </coordinates>
+</diagram>

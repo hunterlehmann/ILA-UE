@@ -9,7 +9,7 @@ any later version published by the Free Software Foundation.  A copy of
 the license is included in gfdl.xml.
 *********************************************************************-->
 
-<section xml:id="sec-dimension">
+<section xml:id="sec-dimension"  xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Basis and Dimension</title>
 
   <objectives>
@@ -27,10 +27,11 @@ the license is included in gfdl.xml.
     <title>Basis of a Subspace</title>
 
     <p>
-      As we discussed in <xref ref="sec-subspaces" text="type-global"/>, a subspace is the same as a span, except we do not have a set of spanning vectors in mind.  There are infinitely many choices of spanning sets for a nonzero subspace; to avoid reduncancy, usually it is most convenient to choose a spanning set with the <em>minimal</em> number of vectors in it.  This is the idea behind the notion of a basis.
+      As we discussed in <xref ref="sec-subspaces" text="type-global"/>, a subspace is the same as a span, except we do not have a set of spanning vectors in mind.  There are infinitely many choices of spanning sets for a nonzero subspace; to avoid redundancy, usually it is most convenient to choose a spanning set with the <em>minimal</em> number of vectors in it.  This is the idea behind the notion of a basis.
     </p>
 
     <definition xml:id="dimension-defn-basis">
+      <title>Basis</title>
       <idx><h>Basis</h><h>definition of</h></idx>
       <statement>
         <sidebyside widths="5% 90%"><image source="images/important.svg" width="8%">
@@ -46,13 +47,13 @@ the license is included in gfdl.xml.
     </definition>
 
     <p>
-      Recall that a set of vectors is <em>linearly independent</em> if and only if, when you remove any vector from the set, the span shrinks (<xref ref="linindep-criterion-inspan" text="type-global"/>).  In other words, if <m>\{v_1,v_2,\ldots,v_m\}</m> is a basis of a subspace <m>V</m>, then no proper subset of <m>\{v_1,v_2,\ldots,v_m\}</m> will span <m>V</m>: it is a <em>minimal</em> spanning set.  Any subspace admits a basis by <xref ref="subspaces-spans-are-subspaces"/>.
+      Recall that a set of vectors is <em>linearly independent</em> if and only if, when you remove any vector from the set, the span shrinks (<xref ref="linindep-criterion-inspan"/>).  In other words, if <m>\{v_1,v_2,\ldots,v_m\}</m> is a basis of a subspace <m>V</m>, then no proper subset of <m>\{v_1,v_2,\ldots,v_m\}</m> will span <m>V</m>: it is a <em>minimal</em> spanning set.  Any subspace admits a basis by <xref ref="subspaces-spans-are-subspaces"/>.
     </p>
 
-    <insight>
+    <assemblage>
       <idx><h>Basis</h><h>infinitely many</h></idx>
       <p>A nonzero subspace has <em>infinitely many</em> different bases, but they all contain the same number of vectors.</p>
-    </insight>
+    </assemblage>
 
     <p>We leave it as an exercise to prove that any two bases have the same number of vectors; one might want to wait until after learning the invertible matrix theorem in <xref ref="sec-matrix-inverses" text="type-global"/>.</p>
 
@@ -74,7 +75,7 @@ the license is included in gfdl.xml.
     </definition>
 
     <example xml:id="dimension-eg-R2">
-      <title>A basis of <m>\R^2</m></title>
+      <title>A Basis of <m>\R^2</m></title>
       <statement>
         <p>Find a basis of <m>\R^2</m>.</p>
       </statement>
@@ -118,20 +119,15 @@ y
           </ol>
           This shows that the plane <m>\R^2</m> has dimension 2.
           </p>
-<image width="60%">
+<image width="30%">
 <shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
+The vectors (1,0) and (0,1) in the plane R2.
 </shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
 <latex-image>
 \begin{tikzpicture}
   \draw[grid lines] (-2,-2) grid (2,2);
-  \draw[thick vector] (0,0) -- (1,0) node[right,whitebg] {$1\choose 0$};
-  \draw[thick vector] (0,0) -- (0,1) node[above,whitebg] {$0\choose 1$};
+  \draw[thick vector] (0,0) -- (1,0) node[right,whitebg] {\large $1\choose 0$};
+  \draw[thick vector] (0,0) -- (0,1) node[above,whitebg] {\large $0\choose 1$};
   \point at (0,0);
 \end{tikzpicture}
           </latex-image>
@@ -140,7 +136,7 @@ y
     </example>
 
     <example>
-      <title>All bases of <m>\R^2</m></title>
+      <title>All Bases of <m>\R^2</m></title>
       <statement>
         <p>Find all bases of <m>\R^2</m>.</p>
       </statement>
@@ -155,42 +151,37 @@ y
           </ol>
           Since <m>A</m> is a <m>2\times 2</m> matrix, it has a pivot in every row exactly when it has a pivot in every column.  Hence any two noncollinear vectors form a basis of <m>\R^2</m>.  For example,
           <md>
-<mrow>\left\{\begin{pmatrix}
-1 \\
-0
-\end{pmatrix},\;\begin{pmatrix}
-1 \\
-1
-\end{pmatrix}\right\}</mrow>
-</md>
+          <mrow>\left\{\begin{pmatrix}
+          1 \\
+          0
+          \end{pmatrix},\;\begin{pmatrix}
+          1 \\
+          1
+          \end{pmatrix}\right\}</mrow>
+          </md>
           is a basis.
           </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image>
-\begin{tikzpicture}
-  \draw[grid lines] (-2,-2) grid (2,2);
-  \draw[thick vector] (0,0) -- (1,0) node[anchor=west,whitebg] {$1\choose 0$};
-  \draw[thick vector] (0,0) -- (1,1) node[anchor=south,whitebg] {$1\choose 1$};
-  \point at (0,0);
-\end{tikzpicture}
-          </latex-image>
-</image>
+          <image width="30%">
+            <shortdescription>
+            The vectors (1,0) and (1,1) are two noncollinear vectors in the plane R2 that form a basis.
+            </shortdescription>
+            <latex-image>
+            \begin{tikzpicture}
+            \draw[grid lines] (-2,-2) grid (2,2);
+            \draw[thick vector] (0,0) -- (1,0) node[anchor=west,whitebg] {\large $1\choose 0$};
+            \draw[thick vector] (0,0) -- (1,1) node[anchor=south,whitebg] {\large $1\choose 1$};
+            \point at (0,0);
+            \end{tikzpicture}
+            </latex-image>
+          </image>
       </solution>
     </example>
 
     <example xml:id="dimension-eg-Rn">
-      <title>The standard basis of <m>\R^n</m></title>
+      <title>The Standard Basis of <m>\R^n</m></title>
       <idx><h>Basis</h><h>of <m>\R^n</m></h></idx>
       <p>
-        One shows exactly as in the above <xref ref="dimension-eg-R2"/> that the standard coordinate vectors
+        One shows exactly as in <xref ref="dimension-eg-R2"/> that the standard coordinate vectors
         <md>
 <mrow>e_1=\begin{pmatrix}
 1 \\
@@ -225,19 +216,19 @@ y
       <p>In particular, <m>\R^n</m> has dimension <m>n</m>.</p>
     </example>
 
-    <observation xml:id="dimension-eg-Rn-any">
+    <convention xml:id="dimension-eg-Rn-any">
       <idx><h>Basis</h><h>of <m>\R^n</m></h></idx>
       <p>
         <xref ref="dimension-eg-Rn"/> implies that any basis for <m>\R^n</m> has <m>n</m> vectors in it.  Let <m>v_1,v_2,\ldots,v_n</m> be vectors in <m>\R^n</m>, and let <m>A</m> be the <m>n\times n</m> matrix with columns <m>v_1,v_2,\ldots,v_n</m>.
           <ol>
-            <li><p>To say that <m>\{v_1,v_2,\ldots,v_n\}</m> spans <m>\R^n</m> means that <m>A</m> has a <xref ref="defn-pivot-pos" text="title">pivot position</xref> in every <em>row</em>: see <xref ref="matrixeq-thm-full-span"/>.</p></li>
+            <li><p>To say that <m>\{v_1,v_2,\ldots,v_n\}</m> spans <m>\R^n</m> means that <m>A</m> has a <xref ref="defn-pivot-pos" text="custom">pivot position</xref> in every <em>row</em>: see <xref ref="matrixeq-thm-full-span"/>.</p></li>
             <li><p>To say that <m>\{v_1,v_2,\ldots,v_n\}</m> is linearly independent means that <m>A</m> has a pivot position in every <em>column</em>: see <xref ref="linindep-matrix-cols"/>.
             </p></li>
           </ol>
           Since <m>A</m> is a square matrix, it has a pivot in every row if and only if it has a pivot in every column.
           We will see in <xref ref="sec-matrix-inverses" text="type-global"/> that the above two conditions are equivalent to the <em>invertibility</em> of the matrix <m>A</m>.
       </p>
-    </observation>
+    </convention>
 
     <example>
       <statement>
@@ -267,11 +258,10 @@ z
           <ol marker="(1)">
             <li><p>Both vectors are in <m>V</m> because
             <md>
-<mrow>\spalignsysdelims..
-            \left\{\begin{alignedat}{5}
-( \amp {}-{} \amp 3) \amp {}+{} \amp 3(1) \amp {}+{} \amp (0) \amp {}={} \amp 0 \amp {} \\
-(0) \amp {}+{} \amp 3(1) \amp {}+{} \amp ( \amp {}-{} \amp 3) \amp {}={} \amp 0. \amp {}
-\end{alignedat}\right</mrow>
+  \begin{alignedat}{4}
+    (-3) \amp {}+{} \amp 3(1) \amp {}+{} \amp (0)  \amp {}={} \amp 0 \\
+    (0)  \amp {}+{} \amp 3(1) \amp {}+{} \amp (-3) \amp {}={} \amp 0.
+  \end{alignedat}
 </md>.
             </p></li>
             <li><p>
@@ -287,8 +277,7 @@ y \\
 z
 \end{pmatrix} = \begin{pmatrix}
 x \\
--\frac \\
-13(x+z) \\
+-\frac{1}{3}(x+z) \\
 z
 \end{pmatrix}
                 = -\frac x3\begin{pmatrix}
@@ -315,7 +304,7 @@ z
 1 \\
 -3
 \end{pmatrix} = 0
-    \implies \begin{pmatrix}
+   \amp \implies \begin{pmatrix}
 -3c_1 \\
 c_1+c_2 \\
 -3c_2
@@ -323,8 +312,9 @@ c_1+c_2 \\
 0 \\
 0 \\
 0
-\end{pmatrix}
-              \implies c_1 = c_2 = 0</mrow>
+\end{pmatrix}</mrow>
+<mrow>
+            \amp  \implies c_1 = c_2 = 0</mrow>
 </md>.
               Alternatively, one can observe that the two vectors are not collinear.
             </p></li>
@@ -336,21 +326,10 @@ c_1+c_2 \\
           <interactive
               iframe="iframes/spans-if.html?v1=-3,1,0&amp;v2=0,1,-3&amp;range=5&amp;captions=indep"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive demo showing the plane and its basis to explore.
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
-            <instructions>
-              <p>
-                
-              </p>
-            </instructions>
           </interactive>
         </figure>
         <p>
@@ -369,7 +348,7 @@ c_1+c_2 \\
     </p>
 
     <paragraphs>
-      <title>A basis for the column space</title>
+      <title>A Basis for the Column Space</title>
 
       <p>First we show how to compute a basis for the column space of a matrix.</p>
 
@@ -380,97 +359,92 @@ c_1+c_2 \\
         <p>The pivot columns of a matrix <m>A</m> form a basis for <m>\Col(A)</m>.</p>
       </statement>
       <proof>
-        <p>This is a restatement of a <xref ref="linindep-pivot-cols"/>.</p>
+        <p>This is a restatement of <xref ref="linindep-pivot-cols"/>.</p>
       </proof>
     </theorem>
 
-    <insight>
+    <assemblage>
       <p>
         The above theorem is referring to the pivot columns in the <em>original</em> matrix, not its reduced row echelon form.  Indeed, a matrix and its reduced row echelon form generally have different column spaces.  For example, in the matrix <m>A</m> below:
         </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}
-  \tikzset{
-    my matrix/.style={
-      matrix, math matrix,
-      column sep={2.2em,between origins},
-      every node/.append style={anchor=base east}},
-  }
-  \node (symb) {$A=\;\;\null$};
-  \path (symb.east) node[my matrix, right] (A) {
-    1  \&  2 \& 0 \& -1 \\
-    -2 \& -3 \& 4 \&  5 \\
-    2  \&  4 \& 0 \& -2 \\
-  } (A.east) ++(2cm,0) node {$\xrightarrow{\text{RREF}}$}
-    ++(2cm, 0) node[my matrix, right] (B) {
-    1 \& 0 \& -8 \& -7 \\
-    0 \& 1 \&  4 \&  3 \\
-    0 \& 0 \&  0 \&  0 \\
-  };
-  \node[fit=(A-1-1) (A-3-1), draw=orange, rounded corners] (box1) {};
-  \node[fit=(A-1-2) (A-3-2), draw=orange, rounded corners] (box2) {};
-  \path ($(box1.south)!.5!(box2.south)$) ++(0,-1cm)
-      node[blue!50, font=\small,anchor=base] (orig) {pivot columns $=$ basis};
-  \draw[->,blue!50, shorten >=1pt] (orig.north) to[out=90,in=-90] (box1.south);
-  \draw[->,blue!50, shorten >=1pt] (orig.north) to[out=90,in=-90] (box2.south);
-  \path let \p1=($(B-3-1.south)!.5!(B-3-2.south)$) in (\p1 |- orig.base)
-      node[blue!50, font=\small,anchor=base] (rref) {pivot columns in RREF};
-  \draw[->,blue!50, shorten >=1pt] (rref.north) to[out=90,in=-90] (B-3-1.south);
-  \draw[->,blue!50, shorten >=1pt] (rref.north) to[out=90,in=-90] (B-3-2.south);
-  \ifpdfvers
-    \draw[->] (rref.west) -- (orig.east);
-  \else
-    \draw[->,
-        decoration={snake, amplitude=.4mm, segment length=1mm, post length=.5mm},
-        decorate] (rref.west) -- (orig.east);
-  \fi
+      <image width="90%">
+      <shortdescription>
+      A matrix and its RREF showing that the pivot columns of the RREF correspond to the pivot columns of the matrix, which form a basis for the column space of the matrix.
+      </shortdescription>
+      <latex-image><![CDATA[
+      \begin{tikzpicture}
+        \tikzset{
+          my matrix/.style={
+            matrix, math matrix,
+            column sep={2.2em,between origins},
+            every node/.append style={anchor=base east}},
+        }
+        \node (symb) {$A=\;\;\null$};
+        \path (symb.east) node[my matrix, right] (A) {
+          1  \&  2 \& 0 \& -1 \\
+          -2 \& -3 \& 4 \&  5 \\
+          2  \&  4 \& 0 \& -2 \\
+        } (A.east) ++(2cm,0) node {$\xrightarrow{\text{RREF}}$}
+          ++(2cm, 0) node[my matrix, right] (B) {
+          1 \& 0 \& -8 \& -7 \\
+          0 \& 1 \&  4 \&  3 \\
+          0 \& 0 \&  0 \&  0 \\
+        };
+        \node[fit=(A-1-1) (A-3-1), draw=orange, rounded corners] (box1) {};
+        \node[fit=(A-1-2) (A-3-2), draw=orange, rounded corners] (box2) {};
+        \path ($(box1.south)!.5!(box2.south)$) ++(0,-1cm)
+            node[blue!50, font=\small,anchor=base] (orig) {pivot columns $=$ basis};
+        \draw[->,blue!50, shorten >=1pt] (orig.north) to[out=90,in=-90] (box1.south);
+        \draw[->,blue!50, shorten >=1pt] (orig.north) to[out=90,in=-90] (box2.south);
+        \path let \p1=($(B-3-1.south)!.5!(B-3-2.south)$) in (\p1 |- orig.base)
+            node[blue!50, font=\small,anchor=base] (rref) {pivot columns in RREF};
+        \draw[->,blue!50, shorten >=1pt] (rref.north) to[out=90,in=-90] (B-3-1.south);
+        \draw[->,blue!50, shorten >=1pt] (rref.north) to[out=90,in=-90] (B-3-2.south);
+        \ifpdfvers
+          \draw[->] (rref.west) -- (orig.east);
+        \else
+          \draw[->,
+              decoration={snake, amplitude=.4mm, segment length=1mm, post length=.5mm},
+              decorate] (rref.west) -- (orig.east);
+        \fi
 
-\end{tikzpicture}
-            ]]></latex-image>
-</image>
-<p>
+      \end{tikzpicture}
+                  ]]></latex-image>
+      </image>
+      <p>
         the pivot columns are the first two columns, so a basis for <m>\Col(A)</m> is
         <md>
-<mrow>\left\{\begin{pmatrix}
-1 \\
--2 \\
-2
-\end{pmatrix},\;\begin{pmatrix}
-2 \\
--3 \\
-4
-\end{pmatrix}\right\}</mrow>
-</md>.
+        <mrow>\left\{\begin{pmatrix}
+        1 \\
+        -2 \\
+        2
+        \end{pmatrix},\;\begin{pmatrix}
+        2 \\
+        -3 \\
+        4
+        \end{pmatrix}\right\}</mrow>
+        </md>.
         The first two columns of the reduced row echelon form certainly span a different subspace, as
         <md>
-<mrow>\Span\left\{\begin{pmatrix}
-1 \\
-0 \\
-0
-\end{pmatrix},\;\begin{pmatrix}
-0 \\
-1 \\
-0
-\end{pmatrix}\right\}
-        = \left\{\begin{pmatrix}
-a \\
-b \\
-0
-\end{pmatrix}\Bigm|a, b \text{ in } \R\right\}
-        = \text{($xy$-plane)}</mrow>
-</md>,
+        <mrow>\Span\left\{\begin{pmatrix}
+        1 \\
+        0 \\
+        0
+        \end{pmatrix},\;\begin{pmatrix}
+        0 \\
+        1 \\
+        0
+        \end{pmatrix}\right\}
+                = \left\{\begin{pmatrix}
+        a \\
+        b \\
+        0
+        \end{pmatrix}\Bigm|a, b \text{ in } \R\right\}
+                = \text{($xy$-plane)}</mrow>
+        </md>,
         but <m>\Col(A)</m> contains vectors whose last coordinate is nonzero.
       </p>
-    </insight>
+    </assemblage>
 
     <corollary xml:id="dimension-basis-colspace-dim">
       <statement>
@@ -481,7 +455,7 @@ b \\
     </paragraphs>
 
     <paragraphs>
-      <title>A basis of a span</title>
+      <title>A Basis of a Span</title>
 
     <p>
       <idx><h>Basis</h><h>of a span</h></idx>
@@ -489,37 +463,37 @@ b \\
       Computing a basis for a span is the same as computing a basis for a column space.  Indeed, the span of finitely many vectors <m>v_1,v_2,\ldots,v_m</m> <em>is</em> the column space of a matrix, namely, the matrix <m>A</m> whose columns are <m>v_1,v_2,\ldots,v_m</m>:
       <md>
 <mrow>A = \begin{pmatrix}
-| \amp | \amp | \\
+| \amp | \amp \amp | \\
 v_1 \amp v_2 \amp \cdots \amp v_m \\
-| \amp | \amp |
+| \amp | \amp \amp |
 \end{pmatrix}</mrow>
 </md>.
     </p>
 
     <example xml:id="dimension-eg-basis-span">
-      <title>A basis of a span</title>
+      <title>A Basis of a Span</title>
       <statement>
         <p>
           Find a basis of the subspace
           <md>
-<mrow>V = \Span\left\{\begin{pmatrix}
-1 \\
--2 \\
-2
-\end{pmatrix},\;\begin{pmatrix}
-2 \\
--3 \\
-4
-\end{pmatrix},\;\begin{pmatrix}
-0 \\
-4 \\
-0
-\end{pmatrix},\;\begin{pmatrix}
--1 \\
-5 \\
--2
-\end{pmatrix}\right\}</mrow>
-</md>.
+            <mrow>V = \Span\left\{\begin{pmatrix}
+            1 \\
+            -2 \\
+            2
+            \end{pmatrix},\;\begin{pmatrix}
+            2 \\
+            -3 \\
+            4
+            \end{pmatrix},\;\begin{pmatrix}
+            0 \\
+            4 \\
+            0
+            \end{pmatrix},\;\begin{pmatrix}
+            -1 \\
+            5 \\
+            -2
+            \end{pmatrix}\right\}</mrow>
+          </md>.
         </p>
       </statement>
       <solution>
@@ -558,28 +532,17 @@ v_1 \amp v_2 \amp \cdots \amp v_m \\
           <interactive
               iframe="iframes/spans-if.html?v1=1,-2,2&amp;v2=2,-3,4&amp;range=6&amp;captions=indep"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive demo to explore how B is a basis for V
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
-            <instructions>
-              <p>
-                
-              </p>
-            </instructions>
           </interactive>
         </figure>
       </solution>
     </example>
 
     <example xml:id="dimension-eg-basis-span2">
-      <title>Another basis of the same span</title>
+      <title>Another Basis of the Same Span</title>
       <statement>
         <p>
           Find a basis of the subspace
@@ -607,7 +570,7 @@ v_1 \amp v_2 \amp \cdots \amp v_m \\
       </statement>
       <solution>
         <p>
-          The point of this example is that the above <xref ref="dimension-basis-colspace"/> gives <em>one</em> basis for <m>V</m>; as always, there are infinitely more.
+          The point of this example is that <xref ref="dimension-basis-colspace"/> gives <em>one</em> basis for <m>V</m>; as always, there are infinitely more.
         </p>
         <p>
           Reordering the vectors, we can express <m>V</m> as the column space of
@@ -645,21 +608,10 @@ v_1 \amp v_2 \amp \cdots \amp v_m \\
           <interactive
               iframe="iframes/spans-if.html?v1=0,4,0&amp;v2=-1,5,-2&amp;range=6&amp;captions=indep"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive demo to explore how B is a basis for V
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
-            <instructions>
-              <p>
-                
-              </p>
-            </instructions>
           </interactive>
         </figure>
       </solution>
@@ -668,7 +620,7 @@ v_1 \amp v_2 \amp \cdots \amp v_m \\
     </paragraphs>
 
     <paragraphs>
-      <title>A basis for the null space </title>
+      <title>A Basis for the Null Space </title>
 
     <p>In order to compute a basis for the null space of a matrix, one has to find the parametric vector form of the solutions of the homogeneous equation <m>Ax=0</m>.</p>
 
@@ -685,14 +637,14 @@ v_1 \amp v_2 \amp \cdots \amp v_m \\
     </paragraphs>
 
     <paragraphs>
-      <title>A basis for a general subspace</title>
+      <title>A Basis for a General Subspace</title>
 
       <p>
         As mentioned at the beginning of this subsection, when given a subspace written in a different form, in order to compute a basis it is usually best to rewrite it as a column space or null space of a matrix.
       </p>
 
       <example>
-        <title>A basis of a subspace</title>
+        <title>A Basis of a Subspace</title>
         <statement>
           <p>
             Let <m>V</m> be the subspace defined by
@@ -756,6 +708,7 @@ z
     </p>
 
     <theorem xml:id="basis-theorem">
+      <title>Basis Theorem</title>
       <idx><h>Basis</h><h>basis theorem</h></idx>
       <statement>
         <p>
@@ -768,7 +721,7 @@ z
       </statement>
       <proof>
         <p>
-          Suppose that <m>\cB = \{v_1,v_2,\ldots,v_m\}</m> is a set of linearly independent vectors in <m>V</m>.  In order to show that <m>\cB</m> is a basis for <m>V</m>, we must prove that <m>V = \Span\{v_1,v_2,\ldots,v_m\}.</m>  If not, then there exists some vector <m>v_{m+1}</m> in <m>V</m> that is not contained in <m>\Span\{v_1,v_2,\ldots,v_m\}.</m>  By the <xref ref="linindep-increasing-span">increasing span criterion</xref>, the set <m>\{v_1,v_2,\ldots,v_m,v_{m+1}\}</m> is also linearly independent.  Continuing in this way, we keep choosing vectors until we eventually do have a linearly independent spanning set: say <m>V = \Span\{v_1,v_2,\ldots,v_m,\ldots,v_{m+k}\}</m>.  Then <m>\{v_1,v_2,\ldots,v_{m+k}\}</m> is a basis for <m>V</m>, which implies that <m>\dim(V) = m+k > m</m>.  But we were assuming that <m>V</m> has dimension <m>m</m>, so <m>\cB</m> must have already been a basis.
+          Suppose that <m>\cB = \{v_1,v_2,\ldots,v_m\}</m> is a set of linearly independent vectors in <m>V</m>.  In order to show that <m>\cB</m> is a basis for <m>V</m>, we must prove that <m>V = \Span\{v_1,v_2,\ldots,v_m\}.</m>  If not, then there exists some vector <m>v_{m+1}</m> in <m>V</m> that is not contained in <m>\Span\{v_1,v_2,\ldots,v_m\}.</m>  By the <xref ref="linindep-increasing-span" text="title"/>, the set <m>\{v_1,v_2,\ldots,v_m,v_{m+1}\}</m> is also linearly independent.  Continuing in this way, we keep choosing vectors until we eventually do have a linearly independent spanning set: say <m>V = \Span\{v_1,v_2,\ldots,v_m,\ldots,v_{m+k}\}</m>.  Then <m>\{v_1,v_2,\ldots,v_{m+k}\}</m> is a basis for <m>V</m>, which implies that <m>\dim(V) = m+k > m</m>.  But we were assuming that <m>V</m> has dimension <m>m</m>, so <m>\cB</m> must have already been a basis.
         </p>
 
         <p>
@@ -800,7 +753,7 @@ z
     <p>For example, if <m>V</m> is a plane, then any two noncollinear vectors in <m>V</m> form a basis.</p>
 
     <example>
-      <title>Two noncollinear vectors form a basis of a plane</title>
+      <title>Two Noncollinear Vectors form a Basis of a Plane</title>
       <statement>
         <p>
           Find a basis of the subspace
@@ -828,7 +781,7 @@ z
       </statement>
       <solution>
         <p>
-          We know from the previous examples that <m>\dim V = 2</m>.  By the <xref ref="basis-theorem"/>, it suffices to find any two noncollinear vectors in <m>V</m>.  We write two linear combinations of the four given spanning vectors, chosen at random:
+          We know from the previous examples that <m>\dim V = 2</m>.  By the <xref ref="basis-theorem" text="title"/>, it suffices to find any two noncollinear vectors in <m>V</m>.  We write two linear combinations of the four given spanning vectors, chosen at random:
           <md>
 <mrow>w_1 = \begin{pmatrix}
 1 \\
@@ -842,7 +795,7 @@ z
 3 \\
 -5 \\
 6
-\end{pmatrix} \qquad
+\end{pmatrix} </mrow><mrow>
             w_2 = -\begin{pmatrix}
 2 \\
 -3 \\
@@ -864,28 +817,17 @@ z
           <interactive
               iframe="iframes/spans-if.html?v1=3,-5,6&amp;v2=-2,5,-4&amp;range=6&amp;captions=indep&amp;labels=w1,w2"
               width="90%"
-              aspect="4:3">
+              aspect="4:4">
             <shortdescription>
-              <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+              Interactive demo to explore how B is a basis for V
             </shortdescription>
-            <description>
-              <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-              <p>
-                
-              </p>
-            </description>
-            <instructions>
-              <p>
-                
-              </p>
-            </instructions>
           </interactive>
         </figure>
       </solution>
     </example>
 
     <example>
-      <title>Finding a basis by inspection</title>
+      <title>Finding a Basis by Inspection</title>
       <statement>
         <p>
           Find a basis for the plane
@@ -896,7 +838,7 @@ x_2 \\
 x_3
 \end{pmatrix}\bigm| x_1 + x_2 = x_3\right\}</mrow>
 </md>
-          by inspection.  (This plane is expressed in <xref ref="set-builder-notation" text="title">set builder notation</xref>.)
+          by inspection.  (This plane is expressed in <xref ref="set-builder-notation" text="custom">set builder notation</xref>.)
         </p>
       </statement>
       <solution>
@@ -930,7 +872,7 @@ x_3
     </statement>
     <solution>
       <p>True. Since <m>S</m> is a plane through the origin in <m>{\bf R}^3</m>, it is a subspace
-        of <m>{\bf R}^3</m> and it is two-dimensional, so any basis for <m>S</m> conssists of
+        of <m>{\bf R}^3</m> and it is two-dimensional, so any basis for <m>S</m> consists of
         exactly two vectors.</p>
     </solution>
   </exercise>
@@ -1033,7 +975,7 @@ x_3
   </exercise>
   <exercise>
     <statement>
-      <p>Find a basis for <m>{\bf R}^3</m> where no basis vector has <m>0</m> as entry.</p>
+      <p>Find a basis for <m>{\bf R}^3</m> where no basis vector has <m>0</m> as an entry.</p>
     </statement>
     <solution>
       <p>
@@ -1065,7 +1007,8 @@ x_3
           The RREF of <m>A</m> shows that if <m>Ax=0</m> then
           <md><mrow>x_1 = 2x_2 - 4x_4, \ x_2 = x_2, \ x_3 = -10x_4, \ x_4 = x_4</mrow></md>.
           So <m>\begin{pmatrix}x_1 \\ x_2 \\ x_3 \\ x_4\end{pmatrix} = \begin{pmatrix}2x_2-4x_4 \\ x_2 \\ -10x_4 \\ x_4\end{pmatrix}
-          	= x_2 \begin{pmatrix}2 \\ 1 \\ 0 \\ 0\end{pmatrix} + x_4 \begin{pmatrix}-4 \\ 0 \\ -10 \\ 1\end{pmatrix}</m>.
+          	= x_2 \begin{pmatrix}2 \\ 1 \\ 0 \\ 0\end{pmatrix} + x_4 \begin{pmatrix}-4 \\ 0 \\ -10 \\ 1\end{pmatrix}</m>.</p>
+            <p>
           	Thus <m>\mathcal{B} = \left\{\begin{pmatrix}2 \\ 1 \\ 0 \\ 0\end{pmatrix}, \begin{pmatrix}-4 \\ 0 \\ -10 \\ 1\end{pmatrix}\right\}.</m>
         </p>
       </solution>
@@ -1078,10 +1021,44 @@ x_3
       </statement>
       <solution>
         <p>
-          <md><mrow>\left(\begin{array}{rr|r}2 \amp -4 \amp 2 \\ 1 \amp 0 \amp 3 \\ 0 \amp -10 \amp -10 \\ 0 \amp 1 \amp 1\end{array}\right)
-                \xrightarrow[R_3= -R_3/10]{R_1 \leftrightarrow R_2} \left(\begin{array}{rr|r}1 \amp 0 \amp 3 \\ 2 \amp -4 \amp 2 \\ 0 \amp 1 \amp 1 \\ 0 \amp 1 \amp 1\end{array}\right) \xrightarrow[R_4=R_4-R_3]{R_2=R_2-2R_1}
-                \left(\begin{array}{rr|r}1 \amp 0 \amp 3 \\ 0 \amp -4 \amp -4 \\ 0 \amp 1 \amp 1 \\ 0 \amp 0 \amp 0\end{array}\right)
-                \xrightarrow[R_3=R_3-R_2]{R_2=R_2/-4} \left(\begin{array}{rr|r}1 \amp 0 \amp 3 \\ 0 \amp 1 \amp 1 \\ 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0\end{array}\right)</mrow></md>.
+          <md>
+            <mrow>
+              \left(\begin{array}{rr|r}
+                2 \amp -4 \amp 2 \\
+                1 \amp 0 \amp 3 \\
+                0 \amp -10 \amp -10 \\
+                0 \amp 1 \amp 1
+              \end{array}\right)
+              \xrightarrow[R_3=-R_3/10]{R_1\leftrightarrow R_2}
+              \amp
+              \left(\begin{array}{rr|r}
+                1 \amp 0 \amp 3 \\
+                2 \amp -4 \amp 2 \\
+                0 \amp 1 \amp 1 \\
+                0 \amp 1 \amp 1
+              \end{array}\right)
+            </mrow>
+            <mrow>
+              \xrightarrow[R_4=R_4-R_3]{R_2=R_2-2R_1}
+              \amp
+              \left(\begin{array}{rr|r}
+                1 \amp 0 \amp 3 \\
+                0 \amp -4 \amp -4 \\
+                0 \amp 1 \amp 1 \\
+                0 \amp 0 \amp 0
+              \end{array}\right)
+            </mrow>
+            <mrow>
+              \xrightarrow[R_3=R_3-R_2]{R_2=R_2/-4}
+              \amp
+              \left(\begin{array}{rr|r}
+                1 \amp 0 \amp 3 \\
+                0 \amp 1 \amp 1 \\
+                0 \amp 0 \amp 0 \\
+                0 \amp 0 \amp 0
+              \end{array}\right)
+            </mrow>
+          </md>.
           Therefore, <m>x</m> is in <m>\Nul(A)</m>, in fact <m>x=3b_1 + b_2</m>.
         </p>
       </solution>
@@ -1092,8 +1069,7 @@ x_3
       </statement>
       <solution>
         <p>Yes.  <m>\begin{pmatrix}0 \\ -3 \\ 2\end{pmatrix}</m> is
-            <m>(-1)*(\textup{third column of</m>A<m>})</m> so it is in <m>\Col(A)</m>, no
-            work required.</p>
+            <m>-1</m> times the third column of <m>A</m> so it is in <m>\Col(A)</m>, no  work required.</p>
       </solution>
     </task>
   </exercise>
@@ -1102,39 +1078,78 @@ x_3
       <p>Let <m>A=\begin{pmatrix}1 \amp -2 \\ -2 \amp 4\end{pmatrix}</m>.  Clearly draw <m>\Col(A)</m> and
       <m>\Nul(A)</m>, using the usual convention of labeling points in
       <m>{\bf R}^2</m> by <m>(x,y)</m>.</p>
-      <image source="images/2_7/blank-graph">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
+      <sidebyside widths="40% 40%">
+        <image>
+        <prefigure xmlns="https://prefigure.org" label="prefig-blank-graph-col-nul-ex-1">
+          <xi:include href="prefigure/blank-graph.xml"/>
+        </prefigure>
+        <shortdescription>Axes and grid in R2 from -4 to 4 on both axes</shortdescription>
       </image>
-      <p>\qquad
-      \quad</p>
-      <image source="images/2_7/blank-graph">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
-      </image>
+      <image>
+        <prefigure xmlns="https://prefigure.org" label="prefig-blank-graph-col-nul-ex-2">
+          <xi:include href="prefigure/blank-graph.xml"/>
+        </prefigure>
+        <shortdescription>Axes and grid in R2 from -4 to 4 on both axes</shortdescription>
+      </image></sidebyside>
     </statement>
     <solution>
       <p><m>\Col(A)</m> is the span of <m>\begin{pmatrix}1 \\ -2\end{pmatrix}</m>; <m>\Nul(A)</m> is the span of <m>\begin{pmatrix}2 \\ 1\end{pmatrix}</m>.
          We graph <m>\Col(A)</m> first, then graph <m>\Nul(A)</m>.  For emphasis, we draw the
          column space a solid line and the null space as a dashed line.</p>
-      <image source="images/2_7/2_7-pr-11-col.pdf">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
-      </image>
-      <p>\qquad \qquad</p>
-      <image source="images/2_7/2_7-pr-11-null.pdf">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
-      </image>
+      <sidebyside widths="40% 40%">
+        <image>
+          <shortdescription>The line through the origin with slope negative 2</shortdescription>
+          <prefigure xmlns="https://prefigure.org" label="prefig-col-nul-ex-soln-col">
+            <diagram dimensions="(300,300)" margins="(10,10,25,20)">
+                <coordinates bbox="(-4,-4,4,4)">
+                    <grid spacings="((-4,1,4),(-4,1,4))"/>
+                    <axes hlabels="(-4,1,4)" vlabels="(-4,1,4)">
+                        <xlabel><m>x_1</m></xlabel>
+                        <ylabel><m>x_2</m></ylabel>
+                    </axes>
+                    <line endpoints="(-2,4),(2,-4)" stroke="blue" thickness="2" />
+                </coordinates>
+            </diagram>
+        </prefigure>
+        </image>
+        <image>
+          <shortdescription>The line through the origin with slope one half</shortdescription>
+          <prefigure xmlns="https://prefigure.org" label="prefig-col-nul-ex-soln-nul">
+            <diagram dimensions="(300,300)" margins="(10,10,25,20)">
+                <coordinates bbox="(-4,-4,4,4)">
+                    <grid spacings="((-4,1,4),(-4,1,4))"/>
+                    <axes hlabels="(-4,1,4)" vlabels="(-4,1,4)">
+                        <xlabel><m>x_1</m></xlabel>
+                        <ylabel><m>x_2</m></ylabel>
+                    </axes>
+                    <line endpoints="(-4,-2),(4,2)" stroke="red" thickness="2" dash="9 9" />
+                </coordinates>
+            </diagram>
+        </prefigure>
+          
+        </image>
+      </sidebyside>
     </solution>
   </exercise>
   <exercise>
     <statement>
       <p>Write a matrix whose column space is the solid line and whose null space is the
        dashed line graphed below.</p>
-      <image source="images/2_7/2_7-pr-12.pdf">
-        <shortdescription><!-- FILL: concise image description --></shortdescription>
-        <description><p><!-- FILL: complete image description --></p></description>
+      <image width="40%">
+        <shortdescription>The solid line through the origin with slope 3 and the dashed line through the origin with slope negative 4</shortdescription>
+        <prefigure xmlns="https://prefigure.org" label="prefig-mat-from-col-nul-lines-exercise">
+            <diagram dimensions="(300,300)" margins="(10,10,25,20)">
+                <coordinates bbox="(-4,-4,4,4)">
+                    <grid spacings="((-4,1,4),(-4,1,4))"/>
+                    <axes hlabels="(-4,1,4)" vlabels="(-4,1,4)">
+                        <xlabel><m>x_1</m></xlabel>
+                        <ylabel><m>x_2</m></ylabel>
+                    </axes>
+                    <line endpoints="(-1,4),(1,-4)" stroke="red" thickness="2" dash="9 9" />
+                    <line endpoints="(-4/3,-4),(4/3,4)" stroke="blue" thickness="2" />
+                </coordinates>
+            </diagram>
+        </prefigure>
       </image>
     </statement>
     <solution>
@@ -1160,7 +1175,7 @@ x_3
         basis of <m>W</m> consisting of exactly <m>4</m> vectors
         <m>v_1, \ v_2, \ v_3, \ v_4</m> so that
         <m>W = \Span\{v_1, v_2, v_3, v_4\}</m>.  Therefore, <m>W = \Col(A)</m> for the
-        matrix <m>A = \begin{pmatrix}| \amp | \amp | \amp | \\ v_1 \amp v_2 \amp v_3 \amp v_4 \\ | \amp | \amp | \amp |\end{pmatrix}.</m></p>
+        matrix <md>A = \begin{pmatrix}| \amp | \amp | \amp | \\ v_1 \amp v_2 \amp v_3 \amp v_4 \\ | \amp | \amp | \amp |\end{pmatrix}.</md></p>
     </solution>
   </exercise>
   <exercise>
@@ -1179,9 +1194,9 @@ x_3
         <p>We could verify that <m>V</m> is a subspace using the
              properties of a subspace, but there is a much faster way.  <m>V</m> is
              the set of all points <m>(x, y, z)</m> in <m>{\bf R}^3</m> so that
-             <m>x - y = 0</m>.  This is <m>\textup{Nul}\begin{pmatrix}1 \amp -1 \amp 0\end{pmatrix}</m>, which is
+             <m>x - y = 0</m>.  This is <m>\Nul\begin{pmatrix}1 \amp -1 \amp 0\end{pmatrix}</m>, which is
              automatically a subspace of <m>{\bf R}^3</m> since the null space of
-             \textit{any} matrix with <m>3</m> columns is a subspace of
+             <em>any</em> matrix with <m>3</m> columns is a subspace of
              <m>{\bf R}^3</m>.</p>
       </solution>
     </task>
@@ -1192,7 +1207,7 @@ x_3
       </statement>
       <solution>
         <p>
-          To find <m>\textup{Nul}\begin{pmatrix}1 \amp -1 \amp 0\end{pmatrix}</m> we use the
+          To find <m>\Nul\begin{pmatrix}1 \amp -1 \amp 0\end{pmatrix}</m> we use the
                augmented matrix <m>\left(\begin{array}{rrr|r}1 \amp -1 \amp 0 \amp 0\end{array}\right)</m>, which gives us <m>x_1 = x_2</m>,
                <m>x_2</m> is free, and <m>x_3</m> is free.  Therefore, a basis for <m>V</m> is
           <md><mrow>\begin{pmatrix}1 \\ 1 \\ 0\end{pmatrix}, \begin{pmatrix}0 \\ 0 \\ 1\end{pmatrix}</mrow></md>.
@@ -1209,8 +1224,8 @@ x_3
                we go back to the fundamentals, we see it is a concept check
                using the definition of column space.  We just need to write a
                matrix <m>B</m> so that
-               <m>\Col(B)= \textup{Span}\left\{\begin{pmatrix}1 \\ 1 \\ 0\end{pmatrix}, \begin{pmatrix}0 \\ 0 \\ 1\end{pmatrix}\right\} =
-               V</m>.  One way to do this is just to let
+               <md>\Col(B)= \textup{Span}\left\{\begin{pmatrix}1 \\ 1 \\ 0\end{pmatrix}, \begin{pmatrix}0 \\ 0 \\ 1\end{pmatrix}\right\} =
+               V</md>.  One way to do this is just to let
           <md><mrow>B = \begin{pmatrix}1 \amp 0 \\ 1 \amp 0 \\ 0 \amp 1\end{pmatrix}</mrow></md>.
         </p>
       </solution>
@@ -1255,8 +1270,8 @@ x_3
       <solution>
         <p>
           A basis for <m>W</m> is <m>\{f_1, f_2, f_3\}</m> where
-          <md><mrow>f_1(x) = 1 + 0x + 0x^2, \qquad f_2(x) = 0 + 1x + 0x^2,
-                \qquad f_3(x) = 0 + 0x + 1x^2</mrow></md>.
+          <md><mrow>f_1(x) = 1 + 0x + 0x^2, \,\, f_2(x) = 0 + 1x + 0x^2,
+                \,\, f_3(x) = 0 + 0x + 1x^2</mrow></md>.
         </p>
         <p>
           First we show that <m>f_1, f_2</m>, and <m>f_3</m> span <m>W</m>.  Let <m>f</m> be any
