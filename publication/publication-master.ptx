@@ -37,7 +37,7 @@
 
     <!-- Style of fill-in-the-blanks.  Each attribute may be "underline", -->
     <!-- "box", or "shade".  Defaults are shown.                          -->
-      <!--<fillin textstyle="underline" mathstyle="shade" />-->
+      <fillin textstyle="underline" mathstyle="underline" />
 
     <!-- Spacing around an em dash (the "mdash" element) is set by an -->
     <!-- attribute on common itself, either "none" (the default) or   -->

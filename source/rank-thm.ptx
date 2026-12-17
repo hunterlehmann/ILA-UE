@@ -28,208 +28,209 @@ the license is included in gfdl.xml.
     <p>
       The reader may have observed a relationship between the column space and the null space of a matrix.  In <xref ref="subspaces-col-nul-1"/>, the column space and the null space of a <m>3\times 2</m> matrix are both lines, in <m>\R^2</m> and <m>\R^3</m>, respectively:
           </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image>
-\begin{tikzpicture}[myxyz, scale=.8]
-\begin{scope}[resetxy]
-  \draw[grid lines] (-3,-3) grid (3,3);
-  \draw[seq4] (-3,3) -- (3,-3);
-  \point at (0,0);
-  \node[seq4,fill=white, inner sep=1pt] at (-.7,2) {$\Nul(A)$};
-\end{scope}
+      <image width="90%">
+      <shortdescription>
+      A matrix A, its null space, and its column space
+      </shortdescription>
+      <description>
+      <p>
+      The matrix <m>A=\begin{pmatrix} 1 \amp 1 \\ 1 \amp 1 \\ 1 \amp 1\end{pmatrix}</m>, its null space (a line in <m>R^2</m>), and its column space (a line in <m>R^3</m>).
+      </p>
+      </description>
+      <latex-image>
+      \begin{tikzpicture}[myxyz, scale=.8]
+      \begin{scope}[resetxy]
+        \draw[grid lines] (-3,-3) grid (3,3);
+        \draw[seq4] (-3,3) -- (3,-3);
+        \point at (0,0);
+        \node[seq4,fill=white, inner sep=1pt] at (-.7,2) {$\Nul(A)$};
+      \end{scope}
 
-\begin{scope}[xshift=9cm]
-  \path[clip, resetxy] (-6,-4) rectangle (6,4);
+      \begin{scope}[xshift=9cm]
+        \path[clip, resetxy] (-6,-4) rectangle (6,4);
 
-  \def\v{(1, 1, 1)}
-  \node[coordinate] (X) at \v {};
+        \def\v{(1, 1, 1)}
+        \node[coordinate] (X) at \v {};
 
-  \draw[seq4] (0,0,0) -- ($-6*(X)$);
-  \draw (0,0,-3) -- (0,0,0);
+        \draw[seq4] (0,0,0) -- ($-6*(X)$);
+        \draw (0,0,-3) -- (0,0,0);
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-3, -3) rectangle (3, 3);
-    \draw[grid lines] (-3, -3) grid (3, 3);
-    \draw[->] (-3,0) -- (3,0);
-    \draw[->] (0,-3) -- (0,3);
-  \end{scope}
+        \begin{scope}[transformxy]
+          \fill[white, nearly opaque] (-3, -3) rectangle (3, 3);
+          \draw[grid lines] (-3, -3) grid (3, 3);
+          \draw[->] (-3,0) -- (3,0);
+          \draw[->] (0,-3) -- (0,3);
+        \end{scope}
 
-  \draw[seq4] (0,0,0) -- node[right, pos=.7] {$\Col(A)$} ($6*(X)$);
-  \draw[->] (0,0,0) -- (0,0,3);
+        \draw[seq4] (0,0,0) -- node[right, pos=.7] {$\Col(A)$} ($6*(X)$);
+        \draw[->] (0,0,0) -- (0,0,3);
 
-  \point at (0,0,0);
-\end{scope}
+        \point at (0,0,0);
+      \end{scope}
 
-  \node[fill=white, resetxy] at (5, 2) {$A = \begin{pmatrix}
-1 \amp 1 \\
-1 \amp 1 \\
-1 \amp 1
-\end{pmatrix}$};
+        \node[fill=white, resetxy] at (5, 2) {$A = \begin{pmatrix}
+      1 \amp 1 \\
+      1 \amp 1 \\
+      1 \amp 1
+      \end{pmatrix}$};
 
-\end{tikzpicture}
-          </latex-image>
-</image>
-<p>
+      \end{tikzpicture}
+                </latex-image>
+      </image>
+      <p>
           In <xref ref="solnsets-eg-plane2"/>, the null space of the <m>2\times 3</m> matrix <m>\bigl(\begin{smallmatrix}1&amp;-1&amp;2\\-2&amp;2&amp;-4\end{smallmatrix}\bigr)</m> is a plane in <m>\R^3</m>, and the column space the line in <m>\R^2</m> spanned by <m>{1\choose-2}</m>:
         </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}[myxyz, scale=.8]
-\begin{scope}[xshift=9cm, resetxy]
-  \draw[grid lines] (-3,-3) grid (3,3);
-  \draw[seq4] (-1.5,3) -- (1.5,-3);
-  \point at (0,0);
-  \node[seq4,fill=white, inner sep=1pt] at (-.7,2) {$\Col(A)$};
-\end{scope}
-
-\begin{scope}
-  \path[clip, resetxy] (-6,-4) rectangle (6,4);
-
-  \def\v{(1, 1, 0)}
-  \def\w{(-2, 0, 1)}
-
-  \node[coordinate] (X) at \v {};
-  \node[coordinate] (Y) at \w {};
-
-  \draw (0,0,-3) -- (0,0,0);
-
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-5, 0) -- (-5, -5) -- (5, -5) -- (5, 0) -- cycle;
-    \fill[seq4!30, nearly opaque] (-3,-2) rectangle (3,2);
-    \draw[step=1cm, seq4, very thin] (-3,-2) grid (3,2);
-  \end{scope}
-
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-3, -3) rectangle (3, 3);
-    \draw[grid lines] (-3, -3) grid (3, 3);
-    \draw[->] (-3,0) -- (3,0);
-    \draw[->] (0,-3) -- (0,3);
-  \end{scope}
-
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-5, 0) -- (-5, 5) -- (5, 5) -- (5, 0) -- cycle;
-    \fill[seq4!30, nearly opaque] (-3,-2) rectangle (3,2);
-    \draw[step=1cm, seq4, very thin] (-3,-2) grid (3,2);
-  \end{scope}
-
-  \draw[->] (0,0,0) -- (0,0,3);
-
-  \node[seq4, anchor=south east] at (-3,-2.5,.5) {$\Nul(A)$};
-
-  \point at (0,0,0);
-\end{scope}
-
-  \node[fill=white, resetxy] at (5, -2) {$A = \begin{pmatrix}
-1 \amp -1 \amp 2 \\
--2 \amp 2 \amp -4
-\end{pmatrix}$};
-
-\end{tikzpicture}
-              ]]></latex-image>
-</image>
-<p>
-        In <xref ref="solnsets-line-plane"/>, the null space of a <m>3\times 3</m> matrix is a line in <m>\R^3</m>, and the column space is a plane in <m>\R^3</m>:
+        <image width="90%">
+        <shortdescription>
+        A matrix A, its null space, and its column space.
+        </shortdescription>
+        <description>
+        <p>
+        The matrix <m>A=\begin{pmatrix} 1 \amp -1 \amp 2 \\ -2 \amp 2 \amp -4 \end{pmatrix}</m>, its null space (a plane in <m>\R^3</m>), and its column space (a line in <m>\R^2</m>)
         </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}[myxyz, scale=.8]
-\begin{scope}[xshift=9cm]
-  \path[clip, resetxy] (-6,-4) rectangle (6,4);
+        </description>
+        <latex-image><![CDATA[
+        \begin{tikzpicture}[myxyz, scale=.8]
+        \begin{scope}[xshift=9cm, resetxy]
+          \draw[grid lines] (-3,-3) grid (3,3);
+          \draw[seq4] (-1.5,3) -- (1.5,-3);
+          \point at (0,0);
+          \node[seq4,fill=white, inner sep=1pt] at (-.7,2) {$\Col(A)$};
+        \end{scope}
 
-  \draw (0,0,-3) -- (0,0,0);
+        \begin{scope}
+          \path[clip, resetxy] (-6,-4) rectangle (6,4);
 
-  \def\v{(1, 0, 1)}
-  \def\w{(-1/2, 1, 1/2)}
+          \def\v{(1, 1, 0)}
+          \def\w{(-2, 0, 1)}
 
-  \node[coordinate] (X) at \v {};
-  \node[coordinate] (Y) at \w {};
+          \node[coordinate] (X) at \v {};
+          \node[coordinate] (Y) at \w {};
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-5/2, 5) -- (-5, 5) -- (-5, -5) -- (5/2, -5) -- cycle;
-    \fill[seq4!30, nearly opaque] (-2,-2) rectangle (2,2);
-    \draw[step=1cm, seq4, very thin] (-2,-2) grid (2,2);
-  \end{scope}
+          \draw (0,0,-3) -- (0,0,0);
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-3, -3) rectangle (3, 3);
-    \draw[grid lines] (-3, -3) grid (3, 3);
-    \draw[->] (-3,0) -- (3,0);
-    \draw[->] (0,-3) -- (0,3);
-  \end{scope}
+          \begin{scope}[x=(X), y=(Y), transformxy]
+            \path[clip] (-5, 0) -- (-5, -5) -- (5, -5) -- (5, 0) -- cycle;
+            \fill[seq4!30, nearly opaque] (-3,-2) rectangle (3,2);
+            \draw[step=1cm, seq4, very thin] (-3,-2) grid (3,2);
+          \end{scope}
 
-  \begin{scope}[x=(X), y=(Y), transformxy]
-    \path[clip] (-5/2, 5) -- (5, 5) -- (5, -5) -- (5/2, -5) -- cycle;
-    \fill[seq4!30, nearly opaque] (-2,-2) rectangle (2,2);
-    \draw[step=1cm, seq4, very thin] (-2,-2) grid (2,2);
-  \end{scope}
+          \begin{scope}[transformxy]
+            \fill[white, nearly opaque] (-3, -3) rectangle (3, 3);
+            \draw[grid lines] (-3, -3) grid (3, 3);
+            \draw[->] (-3,0) -- (3,0);
+            \draw[->] (0,-3) -- (0,3);
+          \end{scope}
 
-  \draw[->] (0,0,0) -- (0,0,3);
+          \begin{scope}[x=(X), y=(Y), transformxy]
+            \path[clip] (-5, 0) -- (-5, 5) -- (5, 5) -- (5, 0) -- cycle;
+            \fill[seq4!30, nearly opaque] (-3,-2) rectangle (3,2);
+            \draw[step=1cm, seq4, very thin] (-3,-2) grid (3,2);
+          \end{scope}
 
-  \node[seq4, anchor=south east] at (-3,-2.5,0) {$\Col(A)$};
+          \draw[->] (0,0,0) -- (0,0,3);
 
-  \point at (0,0,0);
-\end{scope}
+          \node[seq4, anchor=south east] at (-3,-2.5,.5) {$\Nul(A)$};
 
-\begin{scope}
-  \path[clip, resetxy] (-6,-4) rectangle (6,4);
+          \point at (0,0,0);
+        \end{scope}
 
-  \def\v{(1, -1, 1)}
-  \node[coordinate] (X) at \v {};
+          \node[fill=white, resetxy] at (5, -2) {$A = \begin{pmatrix}
+        1 \amp -1 \amp 2 \\
+        -2 \amp 2 \amp -4
+        \end{pmatrix}$};
 
-  \draw[seq4] (0,0,0) -- ($-3*(X)$);
-  \draw (0,0,-3) -- (0,0,0);
+        \end{tikzpicture}
+                      ]]></latex-image>
+        </image>
+        <p>
+          In <xref ref="solnsets-line-plane"/>, the null space of a <m>3\times 3</m> matrix is a line in <m>\R^3</m>, and the column space is a plane in <m>\R^3</m>:
+        </p>
+        <image width="90%">
+        <shortdescription>
+        A matrix A, its null space, and its column space.
+        </shortdescription>
+        <description>
+        <p>
+          The matrix <m>A=\begin{pmatrix} 1 \amp 0 \amp -1 \\ 0 \amp 1 \amp 1 \\ 1 \amp 1 \amp 0\end{pmatrix}</m>, its null space (a line in <m>\R^3</m>), and its column space (a plane in <m>\R^3</m>).
+        </p>
+        </description>
+        <latex-image><![CDATA[
+        \begin{tikzpicture}[myxyz, scale=.8]
+        \begin{scope}[xshift=9cm]
+          \path[clip, resetxy] (-6,-4) rectangle (6,4);
 
-  \begin{scope}[transformxy]
-    \fill[white, nearly opaque] (-3, -3) rectangle (3, 3);
-    \draw[grid lines] (-3, -3) grid (3, 3);
-    \draw[->] (-3,0) -- (3,0);
-    \draw[->] (0,-3) -- (0,3);
-  \end{scope}
+          \draw (0,0,-3) -- (0,0,0);
 
-  \draw[seq4] (0,0,0) -- node[above] {$\Nul(A)$} ($3*(X)$);
-  \draw[->] (0,0,0) -- (0,0,3);
+          \def\v{(1, 0, 1)}
+          \def\w{(-1/2, 1, 1/2)}
 
-  \point at (0,0,0);
-\end{scope}
+          \node[coordinate] (X) at \v {};
+          \node[coordinate] (Y) at \w {};
 
-  \node[fill=white, resetxy] at (3, -2) {$A = \begin{pmatrix}
-1 \amp 0 \amp -1 \\
-0 \amp 1 \amp 1 \\
-1 \amp 1 \amp 0
-\end{pmatrix}$};
+          \begin{scope}[x=(X), y=(Y), transformxy]
+            \path[clip] (-5/2, 5) -- (-5, 5) -- (-5, -5) -- (5/2, -5) -- cycle;
+            \fill[seq4!30, nearly opaque] (-2,-2) rectangle (2,2);
+            \draw[step=1cm, seq4, very thin] (-2,-2) grid (2,2);
+          \end{scope}
 
-\end{tikzpicture}
-              ]]></latex-image>
-</image>
-<p>
-        In all examples, the dimension of the column space plus the dimension of the null space is equal to the number of <em>columns</em> of the matrix.  This is the content of the rank theorem.
-    </p>
+          \begin{scope}[transformxy]
+            \fill[white, nearly opaque] (-3, -3) rectangle (3, 3);
+            \draw[grid lines] (-3, -3) grid (3, 3);
+            \draw[->] (-3,0) -- (3,0);
+            \draw[->] (0,-3) -- (0,3);
+          \end{scope}
+
+          \begin{scope}[x=(X), y=(Y), transformxy]
+            \path[clip] (-5/2, 5) -- (5, 5) -- (5, -5) -- (5/2, -5) -- cycle;
+            \fill[seq4!30, nearly opaque] (-2,-2) rectangle (2,2);
+            \draw[step=1cm, seq4, very thin] (-2,-2) grid (2,2);
+          \end{scope}
+
+          \draw[->] (0,0,0) -- (0,0,3);
+
+          \node[seq4, anchor=south east] at (-3,-2.5,0) {$\Col(A)$};
+
+          \point at (0,0,0);
+        \end{scope}
+
+        \begin{scope}
+          \path[clip, resetxy] (-6,-4) rectangle (6,4);
+
+          \def\v{(1, -1, 1)}
+          \node[coordinate] (X) at \v {};
+
+          \draw[seq4] (0,0,0) -- ($-3*(X)$);
+          \draw (0,0,-3) -- (0,0,0);
+
+          \begin{scope}[transformxy]
+            \fill[white, nearly opaque] (-3, -3) rectangle (3, 3);
+            \draw[grid lines] (-3, -3) grid (3, 3);
+            \draw[->] (-3,0) -- (3,0);
+            \draw[->] (0,-3) -- (0,3);
+          \end{scope}
+
+          \draw[seq4] (0,0,0) -- node[above] {$\Nul(A)$} ($3*(X)$);
+          \draw[->] (0,0,0) -- (0,0,3);
+
+          \point at (0,0,0);
+        \end{scope}
+
+          \node[fill=white, resetxy] at (3, -2) {$A = \begin{pmatrix}
+        1 \amp 0 \amp -1 \\
+        0 \amp 1 \amp 1 \\
+        1 \amp 1 \amp 0
+        \end{pmatrix}$};
+
+        \end{tikzpicture}
+                      ]]></latex-image>
+        </image>
+        <p>
+            In all examples, the dimension of the column space plus the dimension of the null space is equal to the number of <em>columns</em> of the matrix.  This is the content of the rank theorem.
+        </p>
 
   <definition>
+    <title>Rank &amp; Nullity</title>
     <idx><h>Matrix</h><h>rank of</h><see>Rank</see></idx>
     <idx><h>Column space</h><h>and rank</h><see>Rank</see></idx>
     <idx><h>Rank</h></idx>
@@ -254,7 +255,7 @@ the license is included in gfdl.xml.
 	</p>
 
     <p>
-      We know that the rank of <m>A</m> is equal to the number of <xref ref="defn-pivot-pos" text="title">pivot columns</xref> (see <xref ref="dimension-basis-colspace"/>), and the nullity of <m>A</m> is equal to the number of free variables (see <xref ref="dimension-basis-nulspace"/>), which is the number of columns without pivots.  To summarize:
+      We know that the rank of <m>A</m> is equal to the number of <xref ref="defn-pivot-pos" text="custom">pivot columns</xref> (see <xref ref="dimension-basis-colspace"/>), and the nullity of <m>A</m> is equal to the number of free variables (see <xref ref="dimension-basis-nulspace"/>), which is the number of columns without pivots.  To summarize:
       <md>
         <mrow>\rank(A) = \dim\Col(A) \amp= \text{the number of columns with pivots}</mrow>
         <mrow>\nullity(A) = \dim\Nul(A) \amp= \text{the number of free variables}</mrow>
@@ -297,7 +298,7 @@ the license is included in gfdl.xml.
     </p>
 
     <example>
-      <title>Rank and nullity</title>
+      <title>Rank and Nullity</title>
 	<p>
 	Here is a concrete example of the rank theorem and the interplay between the degrees of freedom we have in choosing <m>x</m> and <m>b</m> in a matrix equation <m>Ax=b</m>.</p><p>Consider the matrices <md>
 <mrow>A = \begin{pmatrix}
@@ -320,53 +321,41 @@ the license is included in gfdl.xml.
 	</p>
 
     <example>
-      <title>The rank is 2 and the nullity is 2</title>
+      <title>The Rank is 2 and the Nullity is 2</title>
       <p>
         Consider the following matrix and its reduced row echelon form:
+        <md>
+          <mrow>
+            A =
+            \underset{
+              \substack{
+                \underbrace{\hphantom{\boxed{-2}\quad\boxed{-3}}}_{\mhb{\text{basis of }\Col(A)}}
+                \qquad\qquad
+              }
+            }{
+              \left(\begin{array}{rrrr}
+              \mhb{\boxed{1}} \amp \mhb{\boxed{2}} \amp 0 \amp -1 \\
+              \mhb{\boxed{-2}} \amp \mhb{\boxed{-3}} \amp 4 \amp 5 \\
+              \mhb{\boxed{2}} \amp \mhb{\boxed{-4}} \amp 0 \amp -2
+              \end{array}\right)
+            }
+            \amp \xrightarrow{\mathrm{RREF}}
+            \underset{
+              \substack{
+                \qquad\qquad
+                \underbrace{\hphantom{\boxed{-8}\quad\boxed{7}}}_{\mhg{\text{free variables}}}
+              }
+            }{
+              \left(\begin{array}{rrrr}
+              1 \amp 0 \amp \mhg{\boxed{-8}} \amp \mhg{\boxed{7}} \\
+              0 \amp 1 \amp \mhg{\boxed{4}} \amp \mhg{\boxed{3}} \\
+              0 \amp 0 \amp \mhg{\boxed{0}} \amp \mhg{\boxed{0}}
+              \end{array}\right)
+            }
+          </mrow>
+        </md>
+
         </p>
-<image width="60%">
-<shortdescription>
-<!-- FILL: Brief alt-text for this TikZ figure (linear algebra context) -->
-</shortdescription>
-<description>
-<p>
-<!-- FILL: Complete accessibility description of this TikZ figure for a linear algebra course -->
-</p>
-</description>
-<latex-image><![CDATA[
-\begin{tikzpicture}
-  \tikzset{
-    my matrix/.style={
-      matrix, math matrix,
-      column sep={2.2em,between origins},
-      every node/.append style={anchor=base east}},
-  }
-  \node (symb) {$A=\;\;\null$};
-  \path (symb.east) node[my matrix, right] (A) {
-    1  \&  2 \& 0 \& -1 \\
-    -2 \& -3 \& 4 \&  5 \\
-    2  \&  4 \& 0 \& -2 \\
-  } (A.east) ++(2cm,0) node {$\xrightarrow{\text{RREF}}$}
-    ++(2cm, 0) node[my matrix, right] (B) {
-    1 \& 0 \& \llap{$-$}8 \& \llap{$-$}7 \\
-    0 \& 1 \&  4 \&  3 \\
-    0 \& 0 \&  0 \&  0 \\
-  };
-  \node[fit=(A-1-1) (A-3-1), draw=seq-blue, rounded corners] (box1) {};
-  \node[fit=(A-1-2) (A-3-2), draw=seq-blue, rounded corners] (box2) {};
-  \path ($(box1.south)!.5!(box2.south)$) ++(0,-1cm)
-      node[seq-blue, font=\small,anchor=base] (orig) {basis of $\Col(A)$};
-  \draw[->,seq-blue, shorten >=1pt] (orig.north) to[out=90,in=-90] (box1.south);
-  \draw[->,seq-blue, shorten >=1pt] (orig.north) to[out=90,in=-90] (box2.south);
-  \node[fit=(B-1-3) (B-3-3), draw=seq-green, rounded corners]    (box3) {};
-  \node[fit=(B-1-4) (B-3-4), draw=seq-green, rounded corners] (box4) {};
-  \path ($(box3.south)!.5!(box4.south)$) ++(0,-1cm)
-      node[seq-green, font=\small,anchor=base] (free) {free variables};
-  \draw[->,seq-green, shorten >=1pt] (free.north) to[out=90,in=-90] (box3.south);
-  \draw[->,seq-green, shorten >=1pt] (free.north) to[out=90,in=-90] (box4.south);
-\end{tikzpicture}
-            ]]></latex-image>
-</image>
 <p>
         A basis for <m>\Col(A)</m> is given by the pivot columns:
         <md>
@@ -406,25 +395,19 @@ the license is included in gfdl.xml.
     </example>
 
     <question>
-      <title>Rank is 1, nullity is 2</title>
+      <title>Rank is 1, Nullity is 2</title>
       <figure>
         <caption>This <m>3\times 3</m> matrix has rank 1 and nullity 2.  The violet plane on the left is the null space, and the violet line on the right is the column space.</caption>
         <interactive
             iframe="iframes/Axequalsb-if.html?captions=rankthm"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo to explore the solutions of a matrix equation for a matrix with rank 1 and nullity 2.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Drag the vectors <m>x</m> and <m>b</m> in either panel to see the solution set.
             </p>
           </instructions>
         </interactive>
@@ -432,25 +415,19 @@ the license is included in gfdl.xml.
     </question>
 
     <question>
-      <title>Rank is 2, nullity is 1</title>
+      <title>Rank is 2, Nullity is 1</title>
       <figure>
         <caption>This <m>3\times 3</m> matrix has rank 2 and nullity 1.  The violet line on the left is the null space, and the violet plane on the right is the column space.</caption>
         <interactive
             iframe="iframes/Axequalsb-if.html?mat=1,-1,2:-1,2,4&amp;captions=rankthm"
             width="90%"
-            aspect="4:3">
+            aspect="4:4">
           <shortdescription>
-            <!-- FILL: Brief alt-text for this interactive (linear algebra context) -->
+            Interactive demo to explore solutions of a matrix equation for a matrix with rank 2 and nullity 1.
           </shortdescription>
-          <description>
-            <!-- FILL: Complete accessibility description of this interactive for a linear algebra course -->
-            <p>
-              
-            </p>
-          </description>
           <instructions>
             <p>
-              
+              Drag the vectors <m>x</m> and <m>b</m> in either panel to see the solution set.
             </p>
           </instructions>
         </interactive>
@@ -493,9 +470,9 @@ the license is included in gfdl.xml.
         True.  First we recall that since <m>A</m> has <m>10</m> rows, the column
           space of <m>A</m> is a subspace of <m>{\bf R}^{10}</m>. By the Rank Theorem
           and the fact that the null space is a line, we get
-        <md><mrow>\dim(\Col \ A) + \dim(\Nul \ A) = 11, \qquad
-            \dim(\Col \ A) + 1 = 11, \qquad
-            \dim(\Col \ A) = 10</mrow></md>.
+        <md><mrow>\dim(\Col \ A) + \dim(\Nul \ A) \amp = 11</mrow><mrow>
+            \dim(\Col \ A) + 1 \amp = 11</mrow><mrow>
+            \dim(\Col \ A) \amp = 10</mrow></md>.
         Therefore, <m>\Col(A)</m> is a <m>10</m>-dimensional subspace of <m>{\bf R}^{10}</m>,
           which is just another way of saying <m>\Col(A) = {\bf R}^{10}</m>.
       </p>
@@ -544,30 +521,30 @@ the license is included in gfdl.xml.
   <exercise>
     <statement>
       <p>Is there a <m>3 \times 3</m> matrix <m>A</m> with the property
-      that <m>\textup{Nul}(A) = \textup{Col}(A)</m>?  If so, write one.</p>
+      that <m>\Nul(A) = \Col(A)</m>?  If so, write one.</p>
     </statement>
     <solution>
       <p>
-        No: if <m>\textup{Nul}(A) = \textup{Col}(A)</m>, then by
+        No: if <m>\Nul(A) = \Col(A)</m>, then by
             the Rank Theorem,
-        <md><mrow>3 = \dim(\textup{Nul} \ A) + \dim(\textup{Col} \ A) = 2
-              \dim(\textup{Nul} \ A)</mrow></md>.
+        <md><mrow>3 = \dim(\Nul \ A) + \dim(\Col \ A) = 2
+              \dim(\Nul \ A)</mrow></md>.
         This would mean
-            <m>\dim(\textup{Nul} \ A) = 3/2</m>.
+            <m>\dim(\Nul \ A) = 3/2</m>.
       </p>
     </solution>
   </exercise>
   <exercise>
     <statement>
       <p>Is there a <m>2 \times 2</m> matrix <m>A</m> with the property
-      that <m>\textup{Nul}(A) = \textup{Col}(A)</m>?  If so, write one.</p>
+      that <m>\Nul(A) = \Col(A)</m>?  If so, write one.</p>
     </statement>
     <solution>
       <p>Yes: unlike in the <m>3 \times 3</m> case, the Rank Theorem
           does not rule out the possibility that
-          <m>\textup{Nul}(A) = \textup{Col}(A)</m>.  However, it may take some
+          <m>\Nul(A) = \Col(A)</m>.  However, it may take some
           time and trial and error to write such an <m>A</m>.  One example is
-          <m>A = \begin{pmatrix}0 \amp 1 \\ 0 \amp 0\end{pmatrix}</m>.  Both its range and null space are the span
+          <m>A = \begin{pmatrix}0 \amp 1 \\ 0 \amp 0\end{pmatrix}</m>.  Both its column space and null space are the span
           of <m>\begin{pmatrix}1 \\ 0\end{pmatrix}</m>.</p>
     </solution>
   </exercise>
@@ -592,8 +569,11 @@ the license is included in gfdl.xml.
     <solution>
       <p>
         We are told that <m>\dim(\Col \ A) = 1</m>.  By the Rank Theorem:
-        <md><mrow>\dim(\Col \ A) + \dim(\Nul \ A) = 7, \qquad
-        1 + \dim(\Nul \ A) = 7, \qquad \dim(\Nul \ A) = 6</mrow></md>.
+        <md>
+          <mrow>\dim(\Col \ A) + \dim(\Nul \ A) \amp = 7</mrow>
+          <mrow> 1 + \dim(\Nul \ A) \amp = 7</mrow>
+          <mrow> \dim(\Nul \ A) \amp = 6</mrow>
+        </md>.
         Also, the null space of <m>A</m> lives in <m>{\bf R}^7</m> since <m>A</m> has <m>7</m> columns.
         Therefore, the set of solutions to <m>Ax = 0</m> is <m>6</m>-dimensional subspace of <m>{\bf R}^7</m>.
       </p>
@@ -607,8 +587,9 @@ the license is included in gfdl.xml.
     <solution>
       <p>
         We are told that <m>\dim(\Col \ A) = 5</m>.  By the Rank Theorem:
-        <md><mrow>\dim(\Col \ A) + \dim(\Nul \ A) = 7, \qquad
-        5 + \dim(\Nul \ A) = 7, \qquad \dim(\Nul \ A) = 2</mrow></md>.
+        <md><mrow>\dim(\Col \ A) + \dim(\Nul \ A) \amp = 7</mrow>
+          <mrow> 5 + \dim(\Nul \ A) \amp = 7</mrow>
+        <mrow> \dim(\Nul \ A) \amp = 2</mrow></md>.
         Also, the null space of <m>A</m> lives in <m>{\bf R}^7</m> since <m>A</m> has <m>7</m> columns.
         Therefore, the set of solutions to <m>Ax = 0</m> is a plane in <m>{\bf R}^7</m>.
       </p>
@@ -622,8 +603,9 @@ the license is included in gfdl.xml.
     <solution>
       <p>
         Yes.  The Rank Theorem gives us
-        <md><mrow>\dim(\Col \ A) + \dim(\Nul \ A) = 7, \qquad
-          \dim(\Col \ A) + 2 = 7, \qquad \dim(\Col \ A) = 5</mrow></md>.
+        <md><mrow>\dim(\Col \ A) + \dim(\Nul \ A) \amp = 7</mrow>
+          <mrow>\dim(\Col \ A) + 2 \amp = 7</mrow>
+          <mrow> \dim(\Col \ A) \amp = 5</mrow></md>.
         In other words, the
         column space of <m>A</m> is all of <m>{\bf R}^5</m>, therefore <m>Ax = b</m> is consistent for
         every <m>b</m> in <m>{\bf R}^5</m>.
@@ -632,10 +614,8 @@ the license is included in gfdl.xml.
   </exercise>
   <exercise>
     <statement>
-      <p>Fill in the blanks: If <m>A</m> is a <m>5 \times 6</m> matrix and whose columns span a
-      plane, then the null space of <m>A</m> is a \underline{\qquad \qquad}-dimensional
-      subspace of
-      <m>\R^{\fbox{\phantom{\tiny 2}}}</m>.</p>
+      <p>Fill in the blanks: If <m>A</m> is a <m>5 \times 6</m> matrix whose columns span a plane, then the null space of <m>A</m> is a <fillin characters="4" />-dimensional    subspace of
+      <m>\R^{<fillin characters="1"/>}</m>.</p>
     </statement>
     <solution>
       <p><m>\Nul A</m> is a subspace of <m>{\bf R}^6</m>, and
