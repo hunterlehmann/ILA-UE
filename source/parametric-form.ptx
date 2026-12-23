@@ -236,7 +236,7 @@ y \amp {}={} \amp -1 - 2z \amp .
       <p>This translates into the system of equations
       <md>
 <mrow>\left\{\begin{alignedat}{5}
-x_1 \amp {} \amp {} \amp {} \amp {} \amp {} \amp 3x_4 \amp {}={} \amp 2 \amp {} \\
+x_1 \amp {} \amp {} \amp {} \amp {} \amp {}+{} \amp 3x_4 \amp {}={} \amp 2 \amp {} \\
 {} \amp {} \amp {} \amp {} \amp x_3 \amp {}+{} \amp 4x_4 \amp {}={} \amp -1 \amp {}
 \end{alignedat}\right.
         \quad\xrightarrow{\text{parametric form}}\quad

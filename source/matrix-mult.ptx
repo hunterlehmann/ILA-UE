@@ -524,79 +524,29 @@ Av_1 \amp Av_2 \amp \cdots \amp Av_p \\
 \begin{pmatrix}
 1 \amp 1 \amp 0 \\
 0 \amp 1 \amp 1
-\end{pmatrix}\begin{pmatrix} \amp 1,0,1 \amp \end{pmatrix} \amp %% \amp CHECK: \amp was \amp \begin{pmatrix}
-1,0,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
+\end{pmatrix}\begin{pmatrix}
 1 \\
 0 \\
 1
-\end{pmatrix}; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec \\
-if \amp a \amp vector-accent \amp (v⃗) \amp was \amp intended \amp revert \amp to \amp \vec \amp \begin{pmatrix}
+\end{pmatrix} \amp
+\begin{pmatrix}
 1 \amp 1 \amp 0 \\
 0 \amp 1 \amp 1
-\end{pmatrix}\begin{pmatrix} \amp 0,1,0 \amp \end{pmatrix} \amp %% \amp CHECK: \amp was \amp \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
+\end{pmatrix}\begin{pmatrix}
 0 \\
 1 \\
 0
-\end{pmatrix}; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec \\
-if \amp a \amp vector-accent \amp (v⃗) \amp was \amp intended \amp revert \amp to \amp \vec
+\end{pmatrix}
 \end{pmatrix}</mrow>
 <mrow>\amp= \begin{pmatrix}
-\begin{pmatrix} \amp 1,1 \amp \end{pmatrix} \amp %% \amp CHECK: \amp was \amp \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
+\begin{pmatrix}
 1 \\
 1
-\end{pmatrix}; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec \\
-if \amp a \amp vector-accent \amp (v⃗) \amp was \amp intended \amp revert \amp to \amp \vec \amp \begin{pmatrix} \amp 1,1 \amp \end{pmatrix} \amp %% \amp CHECK: \amp was \amp \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
+\end{pmatrix} \amp
+\begin{pmatrix}
 1 \\
 1
-\end{pmatrix}; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec \\
-if \amp a \amp vector-accent \amp (v⃗) \amp was \amp intended \amp revert \amp to \amp \vec
+\end{pmatrix}
 \end{pmatrix} = \begin{pmatrix}
 1 \amp 1 \\
 1 \amp 1
@@ -669,53 +619,27 @@ x_n
 </md>.
           Here is a diagram:
           <md>
-<mrow><![CDATA[
-\def\spvdots{\vphantom{\vbox{\hbox{(}\kern0pt}}\smash{\vdots}}
-\begin{tikzpicture}[baseline, scale=.95]
-  \matrix[math matrix]  (aij)
-    {
-      a_{11} \& \cdots \& a_{1k} \& \cdots \& a_{1n} \\
-      \spvdots \&        \& \spvdots \&        \& \spvdots \\
-      a_{i1} \& \cdots \& a_{ik} \& \cdots \& a_{in} \\
-      \spvdots \&        \& \spvdots \&        \& \spvdots \\
-      a_{m1} \& \cdots \& a_{mk} \& \cdots \& a_{mn} \\
-    };
-  \node[fit=(aij-3-1) (aij-3-5), inner sep=2pt,
-      draw=green!70!black, thick, rounded corners] (row) {};
-  \node[text=green!70!black, rotate=90, anchor=north, yshift=2mm, font=\small]
-      at (row.east) {$i$th row};
-\end{tikzpicture}\hskip-1mm
-\begin{tikzpicture}[baseline, scale=.95]
-  \matrix[math matrix]  (bij)
-    {
-      b_{11} \& \cdots \& b_{1j} \& \cdots \& b_{1p} \\
-      \spvdots \&        \& \spvdots \&        \& \spvdots \\
-      b_{k1} \& \cdots \& b_{kj} \& \cdots \& b_{kp} \\
-      \spvdots \&        \& \spvdots \&        \& \spvdots \\
-      b_{n1} \& \cdots \& b_{nj} \& \cdots \& b_{np} \\
-    };
-  \node[fit=(bij-1-3) (bij-5-3), inner sep=2pt,
-      draw=blue!50, thick, rounded corners,
-      label={[text=blue!50]below:\small$j$th column}] {};
-\end{tikzpicture}
-\hskip-4pt=\hskip-4pt
-\begin{tikzpicture}[baseline, scale=.95]
-  \matrix[math matrix,
-      label=below:$\textcolor{green!70!black}i\textcolor{blue!50}j$ entry]
-        (cij)
-    {
-      c_{11} \& \cdots \& c_{1j} \& \cdots \& c_{1p} \\
-      \spvdots \&        \& \spvdots \&        \& \spvdots \\
-      c_{i1} \& \cdots \& c_{ij} \& \cdots \& c_{ip} \\
-      \spvdots \&        \& \spvdots \&        \& \spvdots \\
-      c_{m1} \& \cdots \& c_{mj} \& \cdots \& c_{mp} \\
-    };
-  \draw[thick, green!70!black]
-    (cij-3-3.center) circle[radius=1.35ex];
-  \draw[thick, blue!50]
-    (cij-3-3.center) circle[radius=1.35ex+\pgflinewidth];
-\end{tikzpicture}
-            ]]></mrow>
+<mrow>\underset{\mhg{i\text{th row}}}{\begin{pmatrix}
+a_{11} \amp \cdots \amp a_{1k} \amp \cdots \amp a_{1n} \\
+\vdots \amp  \amp \vdots \amp  \amp \vdots \\
+\mhg{a_{i1}} \amp \mhg{\cdots} \amp \mhg{a_{ik}} \amp \mhg{\cdots} \amp \mhg{a_{in}} \\
+\vdots \amp  \amp \vdots \amp  \amp \vdots \\
+a_{m1} \amp \cdots \amp a_{mk} \amp \cdots \amp a_{mn}
+\end{pmatrix}}
+\underset{\mhb{j\text{th column}}}{\begin{pmatrix}
+b_{11} \amp \cdots \amp \mhb{b_{1j}} \amp \cdots \amp b_{1p} \\
+\vdots \amp  \amp \mhb{\vdots} \amp  \amp \vdots \\
+b_{k1} \amp \cdots \amp \mhb{b_{kj}} \amp \cdots \amp b_{kp} \\
+\vdots \amp  \amp \mhb{\vdots} \amp  \amp \vdots \\
+b_{n1} \amp \cdots \amp \mhb{b_{nj}} \amp \cdots \amp b_{np}
+\end{pmatrix}}
+= \underset{\mhg{i}\mhb{j}\text{ entry}}{\begin{pmatrix}
+c_{11} \amp \cdots \amp c_{1j} \amp \cdots \amp c_{1p} \\
+\vdots \amp  \amp \vdots \amp  \amp \vdots \\
+c_{i1} \amp \cdots \amp \boxed{c_{ij}} \amp \cdots \amp c_{ip} \\
+\vdots \amp  \amp \vdots \amp  \amp \vdots \\
+c_{m1} \amp \cdots \amp c_{mj} \amp \cdots \amp c_{mp}
+\end{pmatrix}}</mrow>
 </md>
         </p>
       </algorithm>
@@ -1261,66 +1185,29 @@ U(e_1) \amp U(e_2) \amp U(e_3) \\
 0 \amp 0 \amp 0 \\
 0 \amp 1 \amp 0 \\
 0 \amp 0 \amp 1
-\end{pmatrix}\begin{pmatrix} \amp 1,0,0 \amp \end{pmatrix} \amp %% \amp CHECK: \amp was \amp \begin{pmatrix}
-1,0,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-1,0,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
+\end{pmatrix}\begin{pmatrix}
 1 \\
 0 \\
 0
-\end{pmatrix}; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec \\
-if \amp a \amp vector-accent \amp (v⃗) \amp was \amp intended \amp revert \amp to \amp \vec \amp \begin{pmatrix}
+\end{pmatrix} \amp
+\begin{pmatrix}
 0 \amp 0 \amp 0 \\
 0 \amp 1 \amp 0 \\
 0 \amp 0 \amp 1
-\end{pmatrix}\begin{pmatrix} \amp 0,1,0 \amp \end{pmatrix} \amp %% \amp CHECK: \amp was \amp \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,1,0
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
+\end{pmatrix}\begin{pmatrix}
 0 \\
 1 \\
 0
-\end{pmatrix}; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec \\
-if \amp a \amp vector-accent \amp (v⃗) \amp was \amp intended \amp revert \amp to \amp \vec \amp \begin{pmatrix}
+\end{pmatrix} \amp
+\begin{pmatrix}
 0 \amp 0 \amp 0 \\
 0 \amp 1 \amp 0 \\
 0 \amp 0 \amp 1
-\end{pmatrix}\begin{pmatrix} \amp 0,0,-1 \amp \end{pmatrix} \amp %% \amp CHECK: \amp was \amp \begin{pmatrix}
-0,0,-1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,0,-1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,0,-1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,0,-1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,0,-1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
-0,0,-1
-\end{pmatrix}  %% CHECK: was \begin{pmatrix}
+\end{pmatrix}\begin{pmatrix}
 0 \\
 0 \\
 -1
-\end{pmatrix}; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec; if a vector-accent (v⃗) was intended, revert to \vec \\
-if \amp a \amp vector-accent \amp (v⃗) \amp was \amp intended \amp revert \amp to \amp \vec
+\end{pmatrix}
 \end{pmatrix}</mrow>
 <mrow>\amp= \begin{pmatrix}
 0 \amp 0 \amp 0 \\
@@ -1491,14 +1378,13 @@ a_{21}+b_{21} \amp a_{22}+b_{22} \amp a_{23}+b_{23}
             <li><p>
               The <term>scalar product</term> of a scalar <m>c</m> with a matrix <m>A</m> is obtained by scaling all entries of <m>A</m> by <m>c</m>:
               <md>
-<mrow>\def\mh{\textcolor{red}}
-                \mh{c\begin{pmatrix}}
+<mrow>\mh{c}\begin{pmatrix}
 a_{11} \amp a_{12} \amp a_{13} \\
 a_{21} \amp a_{22} \amp a_{23}
 \end{pmatrix} =
                 \begin{pmatrix}
- \amp ca_{11} \amp  \amp ca_{12} \amp  \amp ca_{13} \\
- \amp ca_{21} \amp  \amp ca_{22} \amp  \amp ca_{23}
+\mh{ca_{11}} \amp \mh{ca_{12}} \amp \mh{ca_{13}} \\
+\mh{ca_{21}} \amp \mh{ca_{22}} \amp \mh{ca_{23}}
 \end{pmatrix}</mrow>
 </md>
               In other words, the <m>i,j</m> entry of <m>cA</m> is <m>c</m> times the <m>i,j</m> entry of <m>A</m>.

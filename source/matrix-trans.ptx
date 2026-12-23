@@ -1422,15 +1422,13 @@ x_n
 5 \\
 7
 \end{pmatrix}
-              \;\xrightarrow{\parbox{\widthof{\small augmented}}
-              {\small\centering augmented matrix}}\;
+              \;\xrightarrow{\substack{\text{augmented}\\ \text{matrix}}}\;
               \left(\begin{array}{rr|r}
 1 \amp 1 \amp 7 \\
 0 \amp 1 \amp 5 \\
 1 \amp 1 \amp 7
 \end{array}\right)
-              \;\xrightarrow{\parbox{\widthof{\small reduce}}
-              {\small\centering row reduce}}\;
+              \;\xrightarrow{\substack{\text{row}\\ \text{reduce}}}\;
               \left(\begin{array}{rr|r}
 1 \amp 0 \amp 2 \\
 0 \amp 1 \amp 5 \\
@@ -1466,7 +1464,7 @@ x_n
 x \amp {}+{} \amp y \amp {}={} \amp 1 \amp {} \\
 {} \amp {} \amp y \amp {}={} \amp 2 \amp {} \\
 x \amp {}+{} \amp y \amp {}={} \amp 3, \amp {}
-\end{alignedat}\right</mrow>
+\end{alignedat}\right.</mrow>
 </md>.
             which is clearly inconsistent.
           </p></li>
@@ -1546,13 +1544,11 @@ y
             <md>
 <mrow>T\begin{pmatrix}
 e^7 \\
-2\pi \\
-n \\
+2\pi n \\
 e^7
 \end{pmatrix} = \begin{pmatrix}
 \ln(e^7) \\
-\cos(2\pi \\
-n) \\
+\cos(2\pi n) \\
 \ln(e^7)
 \end{pmatrix} = \begin{pmatrix}
 7 \\

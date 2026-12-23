@@ -519,8 +519,7 @@ x-2y
 2 \\
 2
 \end{pmatrix} = \begin{pmatrix}
-2\cdot \\
-2 \\
+2\cdot 2 \\
 2
 \end{pmatrix} = \begin{pmatrix}
 4 \\
@@ -533,8 +532,7 @@ x-2y
 1 \\
 1
 \end{pmatrix} = 2\begin{pmatrix}
-1\cdot \\
-1 \\
+1\cdot 1 \\
 1
 \end{pmatrix} = 2\begin{pmatrix}
 1 \\

@@ -505,14 +505,14 @@ y
         There is not a pivot in every column, so <m>T</m> is not one-to-one.  Therefore, we know from the <xref ref="matrix-trans-one-to-one"/> that <m>Ax=0</m> has nontrivial solutions.  If <m>v</m> is a nontrivial (i.e., nonzero) solution of <m>Av = 0</m>, then <m>T(v) = Av = 0 = A0 = T(0)</m>, so <m>0</m> and <m>v</m> are different vectors with the same output.  In order to find a nontrivial solution, we find the parametric form of the solutions of <m>Ax=0</m> using the reduced matrix above:
         <md>
 <mrow>\left\{\begin{alignedat}{4}
-x \amp {} \amp {} \amp {} \amp z \amp {}={} \amp 0 \amp {} \\
+x \amp {} \amp {} \amp {}-{} \amp z \amp {}={} \amp 0 \amp {} \\
 {} \amp {} \amp y \amp {}+{} \amp z \amp {}={} \amp 0 \amp {}
 \end{alignedat}\right.
         \quad\implies\quad
         \left\{\begin{alignedat}{2}
 x \amp {}={} \amp z \amp {} \\
 y \amp {}={} \amp -z \amp {}
-\end{alignedat}\right</mrow>
+\end{alignedat}\right.</mrow>
 </md>.
         The free variable is <m>z</m>.  Taking <m>z=1</m> gives the nontrivial solution
         <md>
