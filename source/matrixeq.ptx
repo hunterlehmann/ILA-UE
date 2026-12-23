@@ -340,10 +340,10 @@ r_mx
                   \begin{pmatrix}
         \begin{pmatrix}
         4 \amp 5 \amp 6
-        \end{pmatrix}\begin{pmatrix} \amp 1 \amp \\ \amp 2 \amp \\ \amp 3 \amp \end{pmatrix} \\
+        \end{pmatrix}\begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix} \\
         \begin{pmatrix}
         7 \amp 8 \amp 9
-        \end{pmatrix}\begin{pmatrix} \amp 1 \amp \\ \amp 2 \amp \\ \amp 3 \amp \end{pmatrix}
+        \end{pmatrix}\begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix}
         \end{pmatrix}
         </mrow>
         <mrow> \amp= \begin{pmatrix}

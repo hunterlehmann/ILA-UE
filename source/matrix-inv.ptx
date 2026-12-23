@@ -366,34 +366,57 @@ cd-cd
        <p>
          Now suppose that the reduced row echelon form of <m>(\,A\mid I_n\,)</m> has the form <m>(\,I_n\mid B\,)</m>.  In this case, all pivots are contained in the non-augmented part of the matrix, so the augmented part plays no role in the row reduction: the entries of the augmented part do not influence the choice of row operations used.  Hence, row reducing <m>(\,A\mid I_n\,)</m> is equivalent to solving the <m>n</m> systems of linear equations <m>Ax_1 = e_1,\,Ax_2=e_2,\,\ldots,Ax_n=e_n</m>, where <m>e_1,e_2,\ldots,e_n</m> are the <xref ref="defn-standard-coord-vectors" text="title">standard coordinate vectors</xref>:
          <md>
-<mrow>Ax_1 \amp= \o{e_1}: \qquad
-\hmat{1 0 4 \o1 \mhg{0} \mhg{0;} 0 1 2 \o0 \mhg{1} \mhg{0;} 0 -3 -4 \o0 \mhg{0} \mhg{1}}</mrow>
-<mrow>Ax_2 \amp= \o{e_2}: \qquad
-\hmat{1 0 4 \mhg{1} \o0 \mhg{0;} 0 1 2 \mhg{0} \o1 \mhg{0;} 0 -3 -4 \mhg{0} \o0 \mhg{1}}</mrow>
-<mrow>Ax_3 \amp= \o{e_3}: \qquad
-\hmat{1 0 4 \mhg{1} \mhg{0} \o0; 0 1 2 \mhg{0} \mhg{1} \o0; 0 -3 -4 \mhg{0} \mhg{0} \o1}</mrow>
+<mrow>Ax_1 \amp= \mhp{e_1}: \qquad
+\left(\begin{array}{rrr|rrr}
+1 \amp 0 \amp 4 \amp \mhp{1} \amp 0 \amp 0 \\
+0 \amp 1 \amp 2 \amp \mhp{0} \amp 1 \amp 0 \\
+0 \amp -3 \amp -4 \amp \mhp{0} \amp 0 \amp 1
+\end{array}\right)</mrow>
+<mrow>Ax_2 \amp= \mh{e_2}: \qquad
+\left(\begin{array}{rrr|rrr}
+1 \amp 0 \amp 4 \amp 1 \amp \mh{0} \amp 0 \\
+0 \amp 1 \amp 2 \amp 0 \amp \mh{1} \amp 0 \\
+0 \amp -3 \amp -4 \amp 0 \amp \mh{0} \amp 1
+\end{array}\right)</mrow>
+<mrow>Ax_3 \amp= \mhg{e_3}: \qquad
+\left(\begin{array}{rrr|rrr}
+1 \amp 0 \amp 4 \amp 1 \amp 0 \amp \mhg{0} \\
+0 \amp 1 \amp 2 \amp 0 \amp 1 \amp \mhg{0} \\
+0 \amp -3 \amp -4 \amp 0 \amp 0 \amp \mhg{1}
+\end{array}\right)</mrow>
 </md>.
          The columns <m>x_1,x_2,\ldots,x_n</m> of the matrix <m>B</m> in the row reduced form are the solutions to these equations:
          <md>
-<mrow>\def\gg{\color{green!70!black}}
-A\mhp{\begin{pmatrix}}
+<mrow>A\mhp{\begin{pmatrix}
 1 \\
 0 \\
 0
-\end{pmatrix} \amp= e_1: \qquad
-\hmat{1 0 0 \mhp{1} \mhg{-6} \mhg{-2;} 0 1 0 \mhp{0} \mhg{-2} \mhg{-1;} 0 0 1 \mhp{0} \mhg{3/2} \mhg{1/2}}</mrow>
-<mrow>A\mh{\begin{pmatrix}}
+\end{pmatrix}} \amp= e_1: \qquad
+\left(\begin{array}{rrr|rrr}
+1 \amp 0 \amp 0 \amp \mhp{1} \amp -6 \amp -2 \\
+0 \amp 1 \amp 0 \amp \mhp{0} \amp -2 \amp -1 \\
+0 \amp 0 \amp 1 \amp \mhp{0} \amp 3/2 \amp 1/2
+\end{array}\right)</mrow>
+<mrow>A\mh{\begin{pmatrix}
 -6 \\
 -2 \\
 3/2
-\end{pmatrix} \amp= e_2: \qquad
-\hmat{1 0 0 \mhg{1} \mh{-6} \mhg{-2;} 0 1 0 \mhg{0} \mh{-2} \mhg{-1;} 0 0 1 \mhg{0} \mh{3/2} \mhg{1/2}}</mrow>
-<mrow>A\gg\begin{pmatrix}
+\end{pmatrix}} \amp= e_2: \qquad
+\left(\begin{array}{rrr|rrr}
+1 \amp 0 \amp 0 \amp 1 \amp \mh{-6} \amp -2 \\
+0 \amp 1 \amp 0 \amp 0 \amp \mh{-2} \amp -1 \\
+0 \amp 0 \amp 1 \amp 0 \amp \mh{3/2} \amp 1/2
+\end{array}\right)</mrow>
+<mrow>A\mhg{\begin{pmatrix}
 -2 \\
 -1 \\
 1/2
-\end{pmatrix} \amp= e_3: \qquad
-\hmat{1 0 0 \mhg{1} \mhg{-6} \gg-2; 0 1 0 \mhg{0} \mhg{-2} \gg-1; 0 0 1 \mhg{0} \mhg{3/2} \gg1/2}</mrow>
+\end{pmatrix}} \amp= e_3: \qquad
+\left(\begin{array}{rrr|rrr}
+1 \amp 0 \amp 0 \amp 1 \amp -6 \amp \mhg{-2} \\
+0 \amp 1 \amp 0 \amp 0 \amp -2 \amp \mhg{-1} \\
+0 \amp 0 \amp 1 \amp 0 \amp 3/2 \amp \mhg{1/2}
+\end{array}\right)</mrow>
 </md>.
          By <xref ref="linear-trans-pick-columns"/>, the product <m>Be_i</m> is just the <m>i</m>th column <m>x_i</m> of <m>B</m>, so
          <md>
@@ -601,9 +624,9 @@ $\hmat{1 0 4 1 0 0; 0 1 2 0 1 0; 0 \r0 \r0 0 3 1}$.}
          <md>
 <mrow>\left\{\begin{alignedat}{4}
 2x_1 \amp {}+{} \amp 3x_2 \amp {}+{} \amp 2x_3 \amp {}={} \amp 1 \amp {} \\
-x_1 \amp {} \amp {} \amp {} \amp 3x_3 \amp {}={} \amp 1 \amp {} \\
+x_1 \amp {} \amp {} \amp {}+{} \amp 3x_3 \amp {}={} \amp 1 \amp {} \\
 2x_1 \amp {}+{} \amp 2x_2 \amp {}+{} \amp 3x_3 \amp {}={} \amp 1. \amp {}
-\end{alignedat}\right</mrow>
+\end{alignedat}\right.</mrow>
 </md>.
        </p>
      </statement>
@@ -700,9 +723,9 @@ x_3
          <md>
 <mrow>\left\{\begin{alignedat}{4}
 2x_1 \amp {}+{} \amp 3x_2 \amp {}+{} \amp 2x_3 \amp {}={} \amp b_1 \amp {} \\
-x_1 \amp {} \amp {} \amp {} \amp 3x_3 \amp {}={} \amp b_2 \amp {} \\
+x_1 \amp {} \amp {} \amp {}+{} \amp 3x_3 \amp {}={} \amp b_2 \amp {} \\
 2x_1 \amp {}+{} \amp 2x_2 \amp {}+{} \amp 3x_3 \amp {}={} \amp b_3, \amp {}
-\end{alignedat}\right</mrow>
+\end{alignedat}\right.</mrow>
 </md>.
          where <m>b_1,b_2,b_3</m> are unknowns, is
          <md>
